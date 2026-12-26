@@ -1,0 +1,4 @@
+# Configuration Cloudflare Pages pour Trame247 (100 % statique, zéro serveur)
+name = "trame247"
+compatibility_date = "2026-12-15"
+pages_build_output_dir = "dist"

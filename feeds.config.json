@@ -1,0 +1,1095 @@
+{
+  "maxArticles": 300,
+  "maxPerFeed": 4,
+  "minPerFeed": 1,
+  "feeds": [
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "source": "BBC News",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "source": "Al Jazeera",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "QA",
+      "language": "en"
+    },
+    {
+      "url": "https://www.france24.com/en/rss",
+      "source": "France 24 EN",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "FR",
+      "language": "en"
+    },
+    {
+      "url": "https://www.france24.com/fr/rss",
+      "source": "France 24 FR",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://rss.dw.com/rdf/rss-en-all",
+      "source": "DW World",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "DE",
+      "language": "en"
+    },
+    {
+      "url": "https://www.theguardian.com/world/rss",
+      "source": "The Guardian World",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.rfi.fr/fr/rss",
+      "source": "RFI Monde",
+      "category": "Habitudes",
+      "region": "World",
+      "topic": "world",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "source": "UN News",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "diplomacy",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://globalvoices.org/feed/",
+      "source": "Global Voices",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "society",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://theconversation.com/global/articles.atom",
+      "source": "The Conversation Global",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "research",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.project-syndicate.org/rss",
+      "source": "Project Syndicate",
+      "category": "Nouveautés",
+      "region": "World",
+      "topic": "economy",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://theintercept.com/feed/?rss",
+      "source": "The Intercept",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "investigations",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.democracynow.org/democracynow.rss",
+      "source": "Democracy Now!",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "politics",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.hrw.org/rss/news",
+      "source": "Human Rights Watch",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "human-rights",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.amnesty.org/en/feed/",
+      "source": "Amnesty International",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "human-rights",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.crisisgroup.org/rss.xml",
+      "source": "Crisis Group",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "geopolitics",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://restofworld.org/feed/",
+      "source": "Rest of World",
+      "category": "Nouveautés",
+      "region": "World",
+      "topic": "global-tech",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.monde-diplomatique.fr/rss/",
+      "source": "Le Monde diplomatique",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "geopolitics",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://theconversation.com/fr/articles.atom",
+      "source": "The Conversation FR",
+      "category": "Angles morts",
+      "region": "World",
+      "topic": "research",
+      "country": "FR",
+      "language": "fr"
+    },
+
+    {
+      "url": "https://www.francetvinfo.fr/titres.rss",
+      "source": "Franceinfo",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "news",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "source": "Le Monde",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "news",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.euronews.com/rss",
+      "source": "Euronews",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "europe",
+      "country": "EU",
+      "language": "en"
+    },
+    {
+      "url": "https://www.politico.eu/feed/",
+      "source": "Politico Europe",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "policy",
+      "country": "EU",
+      "language": "en"
+    },
+    {
+      "url": "https://www.spiegel.de/international/index.rss",
+      "source": "Der Spiegel International",
+      "category": "Nouveautés",
+      "region": "Europe",
+      "topic": "europe",
+      "country": "DE",
+      "language": "en"
+    },
+    {
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada",
+      "source": "El País English",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "europe",
+      "country": "ES",
+      "language": "en"
+    },
+    {
+      "url": "https://www.lesoir.be/rss2/2/cible_principale",
+      "source": "Le Soir",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "news",
+      "country": "BE",
+      "language": "fr"
+    },
+    {
+      "url": "https://basta.media/spip.php?page=backend",
+      "source": "Basta!",
+      "category": "Angles morts",
+      "region": "Europe",
+      "topic": "society",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://reporterre.net/spip.php?page=backend",
+      "source": "Reporterre",
+      "category": "Angles morts",
+      "region": "Europe",
+      "topic": "ecology",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.letemps.ch/feed",
+      "source": "Le Temps",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "news",
+      "country": "CH",
+      "language": "fr"
+    },
+    {
+      "url": "https://bonpourlatete.com/feed",
+      "source": "Bon pour la tête",
+      "category": "Angles morts",
+      "region": "Europe",
+      "topic": "society",
+      "country": "CH",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.euractiv.com/feed/",
+      "source": "Euractiv",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "policy",
+      "country": "EU",
+      "language": "en"
+    },
+    {
+      "url": "https://voxeurop.eu/fr/feed/",
+      "source": "Voxeurop FR",
+      "category": "Angles morts",
+      "region": "Europe",
+      "topic": "europe",
+      "country": "EU",
+      "language": "fr"
+    },
+    {
+      "url": "https://cphpost.dk/feed/",
+      "source": "Copenhagen Post",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "nordics",
+      "country": "DK",
+      "language": "en"
+    },
+    {
+      "url": "https://www.helsinkitimes.fi/?format=feed&type=rss",
+      "source": "Helsinki Times",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "nordics",
+      "country": "FI",
+      "language": "en"
+    },
+    {
+      "url": "https://feeds.thelocal.com/rss/se",
+      "source": "The Local Sweden",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "nordics",
+      "country": "SE",
+      "language": "en"
+    },
+    {
+      "url": "https://news.err.ee/rss",
+      "source": "ERR News",
+      "category": "Habitudes",
+      "region": "Europe",
+      "topic": "baltics",
+      "country": "EU",
+      "language": "en"
+    },
+    {
+      "url": "https://reflets.info/feeds/public",
+      "source": "Reflets.info",
+      "category": "Angles morts",
+      "region": "Europe",
+      "topic": "investigations",
+      "country": "FR",
+      "language": "fr"
+    },
+
+    {
+      "url": "https://ici.radio-canada.ca/rss/4159",
+      "source": "Radio-Canada",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "news",
+      "country": "CA",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.ledevoir.com/rss/manchettes.xml",
+      "source": "Le Devoir",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "news",
+      "country": "CA",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
+      "source": "The Globe and Mail",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "world",
+      "country": "CA",
+      "language": "en"
+    },
+    {
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "source": "NPR News",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "news",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "source": "PBS NewsHour",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "news",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.propublica.org/feeds/propublica/main",
+      "source": "ProPublica",
+      "category": "Angles morts",
+      "region": "North America",
+      "topic": "investigations",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://thetyee.ca/rss2.xml",
+      "source": "The Tyee",
+      "category": "Angles morts",
+      "region": "North America",
+      "topic": "investigations",
+      "country": "CA",
+      "language": "en"
+    },
+    {
+      "url": "https://thenarwhal.ca/feed/",
+      "source": "The Narwhal",
+      "category": "Angles morts",
+      "region": "North America",
+      "topic": "environment",
+      "country": "CA",
+      "language": "en"
+    },
+    {
+      "url": "https://www.motherjones.com/feed/",
+      "source": "Mother Jones",
+      "category": "Habitudes",
+      "region": "North America",
+      "topic": "politics",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://themarkup.org/feeds/rss.xml",
+      "source": "The Markup",
+      "category": "Angles morts",
+      "region": "North America",
+      "topic": "investigations",
+      "country": "US",
+      "language": "en"
+    },
+
+    {
+      "url": "https://www.middleeasteye.net/rss",
+      "source": "Middle East Eye",
+      "category": "Angles morts",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+      "source": "Haaretz",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "IL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "source": "The National UAE",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "AE",
+      "language": "en"
+    },
+    {
+      "url": "https://english.aawsat.com/feed",
+      "source": "Asharq Al-Awsat",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.africanews.com/feed/",
+      "source": "Africanews",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.rfi.fr/fr/afrique/rss",
+      "source": "RFI Afrique",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.dailymaverick.co.za/dmrss/",
+      "source": "Daily Maverick",
+      "category": "Angles morts",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "ZA",
+      "language": "en"
+    },
+    {
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "source": "AllAfrica",
+      "category": "Angles morts",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://theconversation.com/africa/articles.atom",
+      "source": "The Conversation Africa",
+      "category": "Angles morts",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.premiumtimesng.com/feed",
+      "source": "Premium Times Nigeria",
+      "category": "Habitudes",
+      "region": "Middle East & Africa",
+      "topic": "africa",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.madamasr.com/en/feed/",
+      "source": "Mada Masr",
+      "category": "Angles morts",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://newlinesmag.com/feed/",
+      "source": "New Lines Magazine",
+      "category": "Nouveautés",
+      "region": "Middle East & Africa",
+      "topic": "middle-east",
+      "country": "INTL",
+      "language": "en"
+    },
+
+    {
+      "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "source": "NHK World",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia",
+      "country": "JP",
+      "language": "en"
+    },
+    {
+      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "source": "Nikkei Asia",
+      "category": "Nouveautés",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia-economy",
+      "country": "JP",
+      "language": "en"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "source": "The Hindu",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "india",
+      "country": "IN",
+      "language": "en"
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "source": "ABC News Australia",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "oceania",
+      "country": "AU",
+      "language": "en"
+    },
+    {
+      "url": "https://thediplomat.com/feed/",
+      "source": "The Diplomat",
+      "category": "Angles morts",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia-policy",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://en.mercopress.com/rss",
+      "source": "MercoPress",
+      "category": "Angles morts",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "latin-america",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://brazilreports.com/feed/",
+      "source": "Brazil Reports",
+      "category": "Angles morts",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "latin-america",
+      "country": "BR",
+      "language": "en"
+    },
+    {
+      "url": "https://mexiconewsdaily.com/feed/",
+      "source": "Mexico News Daily",
+      "category": "Angles morts",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "latin-america",
+      "country": "MX",
+      "language": "en"
+    },
+    {
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "source": "Channel NewsAsia",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.koreatimes.co.kr/www/rss/rss.xml",
+      "source": "Korea Times",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.rappler.com/feed/",
+      "source": "Rappler",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "asia",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://www.batimes.com.ar/feed",
+      "source": "Buenos Aires Times",
+      "category": "Habitudes",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "latin-america",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://colombiareports.com/feed/",
+      "source": "Colombia Reports",
+      "category": "Angles morts",
+      "region": "Asia-Pacific & Latin America",
+      "topic": "latin-america",
+      "country": "INTL",
+      "language": "en"
+    },
+
+    {
+      "url": "https://ourworldindata.org/atom.xml",
+      "source": "Our World in Data",
+      "category": "Angles morts",
+      "region": "Science, Nature & Climate",
+      "topic": "science-data",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://lejournal.cnrs.fr/rss",
+      "source": "CNRS Le Journal",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://vert.eco/feed",
+      "source": "Vert le média",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "climate",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://bonpote.com/feed/",
+      "source": "Bon Pote",
+      "category": "Angles morts",
+      "region": "Science, Nature & Climate",
+      "topic": "climate",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.futura-sciences.com/rss/actualites.xml",
+      "source": "Futura Sciences",
+      "category": "Habitudes",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://api.quantamagazine.org/feed/",
+      "source": "Quanta Magazine",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.nature.com/nature.rss",
+      "source": "Nature News",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.sciencealert.com/feed",
+      "source": "ScienceAlert",
+      "category": "Habitudes",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "AU",
+      "language": "en"
+    },
+    {
+      "url": "https://eos.org/feed",
+      "source": "Eos AGU",
+      "category": "Angles morts",
+      "region": "Science, Nature & Climate",
+      "topic": "earth-science",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.carbonbrief.org/feed/",
+      "source": "Carbon Brief",
+      "category": "Angles morts",
+      "region": "Science, Nature & Climate",
+      "topic": "climate",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://grist.org/feed/",
+      "source": "Grist",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "climate",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://news.mongabay.com/feed/",
+      "source": "Mongabay",
+      "category": "Angles morts",
+      "region": "Science, Nature & Climate",
+      "topic": "biodiversity",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://theconversation.com/global/topics/science-11/articles.atom",
+      "source": "The Conversation Science",
+      "category": "Nouveautés",
+      "region": "Science, Nature & Climate",
+      "topic": "science",
+      "country": "INTL",
+      "language": "en"
+    },
+
+    {
+      "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "source": "Ars Technica",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "tech",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.technologyreview.com/feed/",
+      "source": "MIT Technology Review",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "tech",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "source": "IEEE Spectrum",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "engineering",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://linuxfr.org/news.atom",
+      "source": "LinuxFr",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "open-source",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://next.ink/feed/",
+      "source": "Next",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "digital-rights",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://solar.lowtechmagazine.com/feeds/all.atom.xml",
+      "source": "Low-Tech Magazine",
+      "category": "Angles morts",
+      "region": "Tech, Science & Sobriety",
+      "topic": "sobriety",
+      "country": "EU",
+      "language": "en"
+    },
+    {
+      "url": "https://www.numerama.com/feed/",
+      "source": "Numerama",
+      "category": "Habitudes",
+      "region": "Tech, Science & Sobriety",
+      "topic": "tech",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.laquadrature.net/feed/",
+      "source": "La Quadrature du Net",
+      "category": "Angles morts",
+      "region": "Tech, Science & Sobriety",
+      "topic": "digital-rights",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://framablog.org/feed/",
+      "source": "Framablog",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "open-source",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.eff.org/rss/updates.xml",
+      "source": "EFF Deeplinks",
+      "category": "Angles morts",
+      "region": "Tech, Science & Sobriety",
+      "topic": "digital-rights",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "source": "BleepingComputer",
+      "category": "Habitudes",
+      "region": "Tech, Science & Sobriety",
+      "topic": "cybersecurity",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.404media.co/rss/",
+      "source": "404 Media",
+      "category": "Nouveautés",
+      "region": "Tech, Science & Sobriety",
+      "topic": "tech-investigations",
+      "country": "US",
+      "language": "en"
+    },
+
+    {
+      "url": "https://www.theguardian.com/culture/rss",
+      "source": "The Guardian Culture",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "culture",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.theguardian.com/fashion/rss",
+      "source": "The Guardian Fashion",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "fashion",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.vogue.com/feed/rss",
+      "source": "Vogue",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "fashion",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.allure.com/feed/rss",
+      "source": "Allure",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "beauty",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.wallpaper.com/feeds/all",
+      "source": "Wallpaper*",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "design-lifestyle",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.radiofrance.fr/franceculture/rss",
+      "source": "France Culture",
+      "category": "Habitudes",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "culture",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.telerama.fr/rss/une.xml",
+      "source": "Télérama",
+      "category": "Habitudes",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "culture",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.madmoizelle.com/feed",
+      "source": "Madmoizelle",
+      "category": "Habitudes",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "lifestyle",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://usbeketrica.com/rss",
+      "source": "Usbek & Rica",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "ideas-society",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://www.dezeen.com/feed/",
+      "source": "Dezeen",
+      "category": "Nouveautés",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "design-architecture",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://goodonyou.eco/feed/",
+      "source": "Good On You",
+      "category": "Angles morts",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "sustainable-fashion",
+      "country": "AU",
+      "language": "en"
+    },
+    {
+      "url": "https://aeon.co/feed.rss",
+      "source": "Aeon",
+      "category": "Angles morts",
+      "region": "Culture, Fashion & Lifestyle",
+      "topic": "ideas-culture",
+      "country": "INTL",
+      "language": "en"
+    },
+
+    {
+      "url": "https://www.theguardian.com/food/rss",
+      "source": "The Guardian Food",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "food",
+      "country": "GB",
+      "language": "en"
+    },
+    {
+      "url": "https://www.bonappetit.com/feed/rss",
+      "source": "Bon Appétit",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "food",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.davidlebovitz.com/feed/",
+      "source": "David Lebovitz",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "cuisine",
+      "country": "FR",
+      "language": "en"
+    },
+    {
+      "url": "https://kffhealthnews.org/feed/",
+      "source": "KFF Health News",
+      "category": "Angles morts",
+      "region": "Food, Health & Wellness",
+      "topic": "health",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "source": "WHO News",
+      "category": "Angles morts",
+      "region": "Food, Health & Wellness",
+      "topic": "public-health",
+      "country": "INTL",
+      "language": "en"
+    },
+    {
+      "url": "https://presse.inserm.fr/feed/",
+      "source": "Inserm",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "medical-research",
+      "country": "FR",
+      "language": "fr"
+    },
+    {
+      "url": "https://sciencebasedmedicine.org/feed/",
+      "source": "Science-Based Medicine",
+      "category": "Angles morts",
+      "region": "Food, Health & Wellness",
+      "topic": "health",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://feeds.npr.org/1128/rss.xml",
+      "source": "NPR Health",
+      "category": "Habitudes",
+      "region": "Food, Health & Wellness",
+      "topic": "health",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.statnews.com/feed/",
+      "source": "STAT News",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "biomedicine",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://smittenkitchen.com/feed/",
+      "source": "Smitten Kitchen",
+      "category": "Habitudes",
+      "region": "Food, Health & Wellness",
+      "topic": "cuisine",
+      "country": "US",
+      "language": "en"
+    },
+    {
+      "url": "https://www.eater.com/rss/index.xml",
+      "source": "Eater",
+      "category": "Nouveautés",
+      "region": "Food, Health & Wellness",
+      "topic": "food",
+      "country": "US",
+      "language": "en"
+    }
+  ]
+}

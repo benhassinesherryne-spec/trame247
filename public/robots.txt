@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /data/articles.json
+
+Sitemap: https://trame247.com/sitemap.xml

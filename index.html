@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Site brand ("Trame247") and canonical URL -->
+    <title>Trame247 — News without the noise, sorted locally</title>
+    <meta
+      name="description"
+      content="Trame247 is a calm, browser-local news reader and static aggregator with no account, no ads, and no tracking. Browse habits, emerging stories, and blind spots."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta property="og:site_name" content="Trame247" />
+    <meta property="og:url" content="https://trame247.com/" />
+    <meta property="og:title" content="Trame247 — News without the noise, sorted locally" />
+    <meta
+      property="og:description"
+      content="Trame247 is a calm, browser-local news reader and static aggregator with no account, no ads, and no tracking. Browse habits, emerging stories, and blind spots."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:image" content="https://trame247.com/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Trame247 — News without the noise, sorted locally"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Trame247 — News without the noise, sorted locally" />
+    <meta
+      name="twitter:description"
+      content="Trame247 is a calm, browser-local news reader and static aggregator with no account, no ads, and no tracking. Browse habits, emerging stories, and blind spots."
+    />
+    <meta name="twitter:image" content="https://trame247.com/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Trame247 — News without the noise, sorted locally"
+    />
+    <!-- Canonical domain -->
+    <link rel="canonical" href="https://trame247.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://trame247.com/#website",
+            "name": "Trame247",
+            "url": "https://trame247.com",
+            "description": "Trame247 is a calm, browser-local news reader and static aggregator with no account, no ads, and no tracking. Browse habits, emerging stories, and blind spots.",
+            "inLanguage": ["en", "fr"],
+            "publisher": {
+              "@type": "Organization",
+              "name": "The App Lab",
+              "email": "theapplab2026@gmail.com"
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://trame247.com/#webpage",
+            "name": "Trame247 — News without the noise, sorted locally",
+            "url": "https://trame247.com/",
+            "isPartOf": {
+              "@id": "https://trame247.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://trame247.com/og-image.png",
+              "width": 1200,
+              "height": 630
+            },
+            "isAccessibleForFree": true,
+            "inLanguage": ["en", "fr"],
+            "about": [
+              "Habits",
+              "Emerging",
+              "Blind spots"
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/obsidian.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-wall">Skip to news wall</a>
+
+    <!-- Top Bar: 3 strict zones (Brand — 4 nav links — 1 action) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" id="brand-reset">Trame247</a>
+
+        <nav class="main-nav" aria-label="News categories">
+          <button type="button" class="nav-link is-active" data-category="all">
+            All stories
+          </button>
+          <button type="button" class="nav-link" data-category="habitudes">
+            Habits
+          </button>
+          <button type="button" class="nav-link" data-category="nouveautes">
+            Emerging
+          </button>
+          <button type="button" class="nav-link" data-category="angles-morts">
+            Blind spots
+          </button>
+        </nav>
+
+        <div class="header-action">
+          <button
+            type="button"
+            class="btn-drawer-trigger"
+            id="open-drawer-btn"
+            aria-haspopup="dialog"
+            aria-controls="local-drawer"
+          >
+            Local drawer
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container main-shell">
+      <!-- Editorial intro and quick controls (3-click rule) -->
+      <section class="editorial-intro" aria-label="Overview and filters">
+        <div class="intro-header">
+          <h1 class="intro-title">News without the noise, sorted locally.</h1>
+          <p class="intro-subtitle">
+            Three complementary lenses — your <strong>Habits</strong>,
+            <strong>Emerging</strong> topics, and overlooked <strong>Blind spots</strong>.
+            No account, no tracking.
+          </p>
+        </div>
+
+        <!-- Compact toolbar: search, region/language, sort, Calm Mode, duplicates -->
+        <div class="toolbar" role="region" aria-label="Quick filters and controls">
+          <div class="search-field">
+            <svg
+              class="search-icon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search a topic, keyword, or source..."
+              aria-label="Search a topic or source"
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="search-clear"
+              class="search-clear"
+              aria-label="Clear search"
+              hidden
+            >
+              Clear
+            </button>
+          </div>
+
+          <div class="toolbar-controls">
+            <label class="select-wrap">
+              <span class="sr-only">Country and language</span>
+              <select id="locale-select" class="control-select" aria-label="Country and language">
+                <option value="all">All regions · FR / EN</option>
+                <option value="FR-fr">France (FR)</option>
+                <option value="CH-BE-CA-fr">French-speaking · BE / CA</option>
+                <option value="EU-multi">Europe (FR / EN)</option>
+                <option value="INTL-en">International (EN)</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="sr-only">Sort order</span>
+              <select id="sort-select" class="control-select" aria-label="Sort order">
+                <option value="recommended">Sort: Local relevance</option>
+                <option value="recent">Sort: Most recent</option>
+                <option value="blindspots">Sort: Blind spots first</option>
+              </select>
+            </label>
+
+            <button
+              type="button"
+              id="calm-toggle"
+              class="control-toggle"
+              aria-pressed="false"
+            >
+              Calm Mode
+            </button>
+
+            <button
+              type="button"
+              id="cluster-toggle"
+              class="control-toggle is-active"
+              aria-pressed="true"
+            >
+              Group duplicates
+            </button>
+
+            <button
+              type="button"
+              id="saved-toggle"
+              class="control-toggle"
+              aria-pressed="false"
+            >
+              Saved (0)
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile category bar (visible below 768px) -->
+        <div class="mobile-category-bar" role="tablist" aria-label="Mobile categories">
+          <button type="button" class="mobile-cat-btn is-active" data-category="all">All</button>
+          <button type="button" class="mobile-cat-btn" data-category="habitudes">Habits</button>
+          <button type="button" class="mobile-cat-btn" data-category="nouveautes">Emerging</button>
+          <button type="button" class="mobile-cat-btn" data-category="angles-morts">Blind spots</button>
+        </div>
+
+        <!-- Subtle feed summary line -->
+        <div class="feed-meta-line" aria-live="polite">
+          <div class="feed-meta-summary">
+            <div class="feed-summary-row">
+              <span id="feed-summary">Static browser-side news edition</span>
+              <button
+                type="button"
+                id="kbd-hint-btn"
+                class="kbd-hint-btn"
+                aria-expanded="false"
+                aria-controls="kbd-hint-note"
+                aria-label="Keyboard shortcuts"
+                title="Shortcuts: J next story · K previous story · Esc close panels"
+              >
+                ?
+              </button>
+              <span id="kbd-hint-note" class="kbd-hint-note" hidden>
+                J next · K prev · Esc close
+              </span>
+            </div>
+            <span id="edition-transparency" class="edition-transparency"></span>
+          </div>
+          <div class="feed-meta-actions">
+            <button type="button" id="copy-digest-btn" class="digest-trigger-btn">
+              Copy digest
+            </button>
+            <button
+              type="button"
+              id="games-toggle-btn"
+              class="games-trigger-btn"
+              aria-expanded="false"
+              aria-controls="games-panel"
+            >
+              Daily games
+            </button>
+            <button type="button" id="share-site-btn" class="share-site-btn">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span>Share Trame247</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5-tier responsive news wall -->
+      <section id="main-wall" aria-label="News wall">
+        <section id="games-panel" class="games-panel" aria-label="Daily games" hidden></section>
+        <aside id="essential-read" class="essential-read" aria-label="Essential read" hidden></aside>
+        <noscript>
+          <div class="noscript-edition">
+            <h2 class="noscript-title">Editorial methodology &amp; static edition overview</h2>
+            <p class="noscript-copy">
+              Trame247 compiles up to 300 recent headlines from roughly 120 public French- and English-language RSS/Atom feeds every two hours, balanced across three lenses: <strong>Habits</strong> (familiar beats), <strong>Emerging</strong> (new shifts), and <strong>Blind spots</strong> (under-reported topics).
+            </p>
+            <p class="noscript-copy">
+              Sorting, multi-source duplicate clustering, Calm Mode headline softening, and Read later storage run exclusively inside your browser with zero accounts, zero tracking cookies, and direct outbound links to original publishers. Enable JavaScript to browse and filter the current edition.
+            </p>
+          </div>
+        </noscript>
+        <div id="news-grid" class="news-grid"></div>
+
+        <!-- Empty state -->
+        <div id="empty-state" class="empty-state" hidden>
+          <p class="empty-title">No articles match these filters.</p>
+          <p class="empty-desc">
+            Try broadening the region, adjusting a filter, or clearing your search.
+          </p>
+          <button type="button" id="reset-filters-btn" class="btn-secondary">
+            Show all stories
+          </button>
+        </div>
+
+        <!-- Progressive scroll sentinel + accessible load button -->
+        <div id="scroll-footer" class="scroll-footer">
+          <div id="scroll-sentinel" class="scroll-sentinel" aria-hidden="true"></div>
+          <p id="scroll-status" class="scroll-status"></p>
+          <button type="button" id="load-more-btn" class="btn-secondary" hidden>
+            Load more
+          </button>
+          <button type="button" id="renew-cap-btn" class="btn-primary-subtle" hidden>
+            300-article limit reached · Refresh edition
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note">
+          Trame247 · Static browser-side news reader · Direct links to original publishers.
+        </p>
+        <p class="footer-note footer-links">
+          <span>No ads · No trackers · 300 articles max per edition</span>
+          <span aria-hidden="true">·</span>
+          <button
+            type="button"
+            id="open-about-btn"
+            class="footer-link-btn"
+            aria-haspopup="dialog"
+            aria-controls="about-modal"
+          >
+            About &amp; Privacy / Sources
+          </button>
+          <span aria-hidden="true">·</span>
+          <button
+            type="button"
+            id="open-legal-btn"
+            class="footer-link-btn"
+            aria-haspopup="dialog"
+            aria-controls="legal-modal"
+          >
+            Legal Notice &amp; Terms
+          </button>
+          <span aria-hidden="true">·</span>
+          <a href="./mentions-legales.html" class="footer-link-btn">
+            Legal Notice
+          </a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Local Drawer (preferences, local signals, export/import, reset) -->
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+    <aside
+      id="local-drawer"
+      class="local-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title" class="drawer-title">Local drawer</h2>
+          <p class="drawer-subtitle">
+            Preferences and reading history stored only in this browser.
+          </p>
+        </div>
+        <button
+          type="button"
+          id="close-drawer-btn"
+          class="btn-icon-close"
+          aria-label="Close local drawer"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <p class="drawer-privacy-note">
+          All your data stays strictly on this device: no account, no tracking, and nothing sent to a server.
+        </p>
+
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Local indicators</h3>
+          <p class="drawer-section-desc">
+            Exact counters calculated in your browser from your actions.
+          </p>
+          <dl class="stats-list" id="drawer-stats"></dl>
+        </section>
+
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Active settings</h3>
+          <div class="drawer-toggles">
+            <label class="drawer-check">
+              <input type="checkbox" id="drawer-calm-checkbox" />
+              <span>
+                <strong>Calm Mode (anti-clickbait)</strong>
+                <small>Softens sensational headlines and reduces unnecessary noise.</small>
+              </span>
+            </label>
+            <label class="drawer-check">
+              <input type="checkbox" id="drawer-cluster-checkbox" />
+              <span>
+                <strong>Duplicate grouping</strong>
+                <small>Clusters stories covering the same event directly in your browser.</small>
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Read later</h3>
+          <p class="drawer-section-desc">
+            Articles saved in this browser for later reading (shortcut: J / K to move between stories).
+          </p>
+          <div id="drawer-saved-list" class="drawer-saved-list"></div>
+        </section>
+
+        <section class="drawer-section">
+          <h3 class="drawer-section-title">Backup and portability</h3>
+          <p class="drawer-section-desc">
+            Export your settings and reading signals as JSON to transfer them to another device.
+          </p>
+          <div class="drawer-actions-row">
+            <button type="button" id="export-profile-btn" class="btn-secondary">
+              Export profile
+            </button>
+            <label class="btn-secondary file-label">
+              <span>Import profile</span>
+              <input type="file" id="import-profile-input" accept="application/json,.json" hidden />
+            </label>
+          </div>
+          <p id="import-feedback" class="drawer-feedback" aria-live="polite"></p>
+        </section>
+
+        <section class="drawer-section drawer-danger">
+          <h3 class="drawer-section-title">Reset</h3>
+          <p class="drawer-section-desc">
+            Permanently clears your local reading history and saved preferences.
+          </p>
+          <div id="reset-confirm-area">
+            <button type="button" id="reset-profile-btn" class="btn-danger">
+              Reset profile
+            </button>
+          </div>
+          <div id="reset-confirm-prompt" class="reset-confirm-prompt" hidden>
+            <p class="reset-warning">
+              Confirm reset? Your local reading history and preferences will be permanently deleted.
+            </p>
+            <div class="drawer-actions-row">
+              <button type="button" id="confirm-reset-btn" class="btn-danger">
+                Confirm reset
+              </button>
+              <button type="button" id="cancel-reset-btn" class="btn-secondary">
+                Cancel
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </aside>
+
+    <!-- About & Privacy / Sources modal -->
+    <div id="about-backdrop" class="info-backdrop" hidden></div>
+    <section
+      id="about-modal"
+      class="info-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="about-title"
+      hidden
+    >
+      <div class="info-modal-header">
+        <h2 id="about-title" class="info-modal-title">About &amp; Privacy / Sources</h2>
+        <button
+          type="button"
+          id="close-about-btn"
+          class="btn-icon-close"
+          aria-label="Close About & Privacy dialog"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="info-modal-body">
+        <div class="info-block">
+          <h3>Link aggregator &amp; publisher attribution</h3>
+          <p>
+            Trame247 is a static news directory displaying short headlines, brief summaries, and direct outbound links to original publishers. Full third-party articles are never hosted or reproduced here.
+          </p>
+        </div>
+        <div class="info-block">
+          <h3>Privacy &amp; browser-local storage</h3>
+          <p>
+            This site runs with zero backend servers, zero user accounts, and zero advertising cookies or trackers. Reading preferences and local counters are stored solely on your device via <code>localStorage</code> and <code>IndexedDB</code>, and can be exported or erased anytime from the Local drawer.
+          </p>
+        </div>
+        <div class="info-block">
+          <h3>Public RSS/Atom sources &amp; removal requests</h3>
+          <p>
+            Feeds are compiled statically from public RSS/Atom endpoints listed in <code>feeds.config.json</code>. Publishers or rights holders wishing to update or remove a feed can contact the site maintainer at: <strong>theapplab2026@gmail.com</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal Notice & Terms modal -->
+    <div id="legal-backdrop" class="info-backdrop" hidden></div>
+    <section
+      id="legal-modal"
+      class="info-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="legal-title"
+      hidden
+    >
+      <div class="info-modal-header">
+        <h2 id="legal-title" class="info-modal-title">Legal Notice &amp; Terms</h2>
+        <button
+          type="button"
+          id="close-legal-btn"
+          class="btn-icon-close"
+          aria-label="Close Legal Notice & Terms dialog"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="info-modal-body">
+        <div class="info-block">
+          <h3>Legal Notice</h3>
+          <ul class="info-list">
+            <li><strong>Publisher:</strong> The App Lab</li>
+            <li><strong>Contact:</strong> theapplab2026@gmail.com</li>
+          </ul>
+          <p class="drawer-section-desc">
+            <a href="./mentions-legales.html" class="footer-link-btn">Open standalone Legal Notice page</a>
+          </p>
+        </div>
+        <div class="info-block">
+          <h3>Terms of Use</h3>
+          <ul class="info-list">
+            <li>
+              <strong>Service:</strong> Trame247 is a static news curation and aggregation interface providing direct outbound links to third-party sources, with no user accounts, no servers, and no advertisements in its current version.
+            </li>
+            <li>
+              <strong>Intellectual Property:</strong> Trame247 does not host full-text articles. Article titles, summaries, trademarks, and original content remain the property of their respective publishers.
+            </li>
+            <li>
+              <strong>Liability:</strong> The App Lab cannot be held responsible for the content, accuracy, or availability of external websites linked from the feed, nor for temporary interruptions or delays in feed updates.
+            </li>
+            <li>
+              <strong>Local Data:</strong> Preferences, reading history, and local counters are stored solely in the visitor's browser (<code>localStorage</code> / <code>IndexedDB</code>) and are not collected on a server by The App Lab.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discreet quick scroll navigation -->
+    <nav id="scroll-nav" class="scroll-nav" aria-label="Quick page navigation">
+      <button
+        type="button"
+        id="scroll-top-btn"
+        class="scroll-nav-btn"
+        aria-label="Back to top"
+        title="Back to top"
+      >
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </button>
+      <button
+        type="button"
+        id="scroll-bottom-btn"
+        class="scroll-nav-btn"
+        aria-label="Go to bottom"
+        title="Go to bottom"
+      >
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Quiet toast notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

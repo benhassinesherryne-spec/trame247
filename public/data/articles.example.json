@@ -1,0 +1,41 @@
+{
+  "articles": [
+    {
+      "id": "ext-01",
+      "title": "Réseau électrique européen : les batteries stationnaires atteignent 18 GW raccordés",
+      "summary": "Les opérateurs de transport confirment une hausse nette des capacités de stockage à l'échelle des postes sources pour lisser les pointes hivernales.",
+      "url": "https://example.org/cahiers-energie/batteries-stationnaires-18gw",
+      "source": "Cahiers d'Énergie",
+      "publishedAt": "2026-12-15T12:45:00Z",
+      "category": "Habitudes",
+      "country": "EU",
+      "language": "fr",
+      "calmMode": true
+    },
+    {
+      "id": "ext-02",
+      "title": "CHOC : Cet ordinateur modulaire RISC-V va TOUT changer pour les développeurs !!",
+      "summary": "Équipée de cartes mères remplaçables et d'un micrologiciel intégralement ouvert, cette machine vise les ateliers d'ingénierie.",
+      "url": "https://example.org/atelier-numerique/portables-riscv-modulaires",
+      "source": "Atelier Numérique",
+      "publishedAt": "2026-12-15T12:15:00Z",
+      "category": "Nouveautés",
+      "country": "FR",
+      "language": "fr",
+      "calmMode": false,
+      "calmTitle": "Ordinateurs portables RISC-V : une première série modulaire livrée aux développeurs"
+    },
+    {
+      "id": "ext-03",
+      "title": "Nappes phréatiques profondes : pourquoi la recharge hivernale reste inégale sous les calcaires",
+      "summary": "Au-delà des pluies de surface, les hydrogéologues alertent sur l'imperméabilisation des sols agricoles tassés qui freine l'infiltration.",
+      "url": "https://example.org/observatoire-climat/nappes-phreatiques-calcaires",
+      "source": "Observatoire Climat",
+      "publishedAt": "2026-12-15T11:30:00Z",
+      "category": "Angles morts",
+      "country": "FR",
+      "language": "fr",
+      "calmMode": true
+    }
+  ]
+}
