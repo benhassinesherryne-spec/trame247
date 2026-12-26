@@ -53,6 +53,8 @@ const state = {
   kbdIndex: -1,
   query: "",
   rawArticles: [],
+  feedUnavailable: false,
+  feedErrorMessage: "",
   editionKey: "",
   editionGeneratedAt: null,
   lastEssentialSpotlight: null,
@@ -84,6 +86,8 @@ const els = {
   essentialRead: document.getElementById("essential-read"),
   newsGrid: document.getElementById("news-grid"),
   emptyState: document.getElementById("empty-state"),
+  emptyTitle: document.querySelector("#empty-state .empty-title"),
+  emptyDesc: document.querySelector("#empty-state .empty-desc"),
   resetFiltersBtn: document.getElementById("reset-filters-btn"),
   scrollSentinel: document.getElementById("scroll-sentinel"),
   scrollStatus: document.getElementById("scroll-status"),
@@ -356,6 +360,16 @@ function formatEditionAgeLabel(isoString) {
 }
 
 function updateFeedSummary() {
+  if (state.feedUnavailable && !state.savedOnly) {
+    els.feedSummary.textContent = "Feed edition temporarily unavailable";
+    if (els.editionTransparency) {
+      els.editionTransparency.textContent = state.feedErrorMessage
+        ? `Could not load ./data/articles.json (${state.feedErrorMessage})`
+        : "Could not load ./data/articles.json";
+    }
+    return;
+  }
+
   const total = state.filteredArticles.length;
   const catLabel = state.savedOnly
     ? "Saved"
@@ -397,6 +411,25 @@ function updateFeedSummary() {
 function renderNextBatch() {
   const total = state.filteredArticles.length;
   if (total === 0) {
+    if (state.feedUnavailable && !state.savedOnly) {
+      if (els.emptyTitle) {
+        els.emptyTitle.textContent = "Feed edition temporarily unavailable.";
+      }
+      if (els.emptyDesc) {
+        els.emptyDesc.textContent =
+          "The latest static edition (./data/articles.json) could not be loaded. Check that the site is deployed from dist/ and try again.";
+      }
+      els.resetFiltersBtn.textContent = "Retry loading feed";
+    } else {
+      if (els.emptyTitle) {
+        els.emptyTitle.textContent = "No articles match these filters.";
+      }
+      if (els.emptyDesc) {
+        els.emptyDesc.textContent =
+          "Try broadening the region, adjusting a filter, or clearing your search.";
+      }
+      els.resetFiltersBtn.textContent = "Show all stories";
+    }
     els.emptyState.hidden = false;
     els.loadMoreBtn.hidden = true;
     els.renewCapBtn.hidden = true;
@@ -664,6 +697,15 @@ async function handleCopyDigest() {
   }
 }
 
+function applyFeedResult(feed) {
+  state.rawArticles = feed.articles;
+  state.feedUnavailable = feed.sourceType === "unavailable";
+  state.feedErrorMessage = feed.error || "";
+  state.editionGeneratedAt = feed.generatedAt || null;
+  state.editionKey = deriveEditionKey(feed);
+  state.sourceStatsMap = buildSourceStatsMap(state.rawArticles);
+}
+
 async function renewEdition() {
   state.prefs.editionSeed += 1;
   savePreferences(state.prefs);
@@ -671,13 +713,14 @@ async function renewEdition() {
     maxItems: MAX_ARTICLES_PER_REFRESH,
     editionSeed: state.prefs.editionSeed
   });
-  state.rawArticles = feed.articles;
-  state.editionGeneratedAt = feed.generatedAt || null;
-  state.editionKey = deriveEditionKey(feed);
-  state.sourceStatsMap = buildSourceStatsMap(state.rawArticles);
+  applyFeedResult(feed);
   recomputeFeed();
   window.scrollTo({ top: 0, behavior: "smooth" });
-  showToast(`Edition #${state.prefs.editionSeed} loaded (${state.rawArticles.length} articles max).`);
+  if (state.feedUnavailable) {
+    showToast("Feed edition is still unavailable.");
+  } else {
+    showToast(`Edition #${state.prefs.editionSeed} loaded (${state.rawArticles.length} articles max).`);
+  }
 }
 
 // Gestion du tiroir local
@@ -830,6 +873,10 @@ function bindEvents() {
   }
 
   els.resetFiltersBtn.addEventListener("click", () => {
+    if (state.feedUnavailable && !state.savedOnly) {
+      renewEdition();
+      return;
+    }
     state.prefs.category = "all";
     state.prefs.locale = "all";
     state.savedOnly = false;
@@ -954,10 +1001,7 @@ function bindEvents() {
         maxItems: MAX_ARTICLES_PER_REFRESH,
         editionSeed: state.prefs.editionSeed
       });
-      state.rawArticles = feed.articles;
-      state.editionGeneratedAt = feed.generatedAt || null;
-      state.editionKey = deriveEditionKey(feed);
-      state.sourceStatsMap = buildSourceStatsMap(state.rawArticles);
+      applyFeedResult(feed);
       syncControlsFromPrefs();
       recomputeFeed();
       els.importFeedback.textContent = "Profile imported and applied locally.";
@@ -993,10 +1037,7 @@ function bindEvents() {
       maxItems: MAX_ARTICLES_PER_REFRESH,
       editionSeed: state.prefs.editionSeed
     });
-    state.rawArticles = feed.articles;
-    state.editionGeneratedAt = feed.generatedAt || null;
-    state.editionKey = deriveEditionKey(feed);
-    state.sourceStatsMap = buildSourceStatsMap(state.rawArticles);
+    applyFeedResult(feed);
     syncControlsFromPrefs();
     recomputeFeed();
     els.resetConfirmPrompt.hidden = true;
@@ -1016,10 +1057,7 @@ async function init() {
     })
   ]);
   state.signals = signals;
-  state.rawArticles = feed.articles;
-  state.editionGeneratedAt = feed.generatedAt || null;
-  state.editionKey = deriveEditionKey(feed);
-  state.sourceStatsMap = buildSourceStatsMap(state.rawArticles);
+  applyFeedResult(feed);
   syncControlsFromPrefs();
   bindEvents();
   setupInfiniteScroll();

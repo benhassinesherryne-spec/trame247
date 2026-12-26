@@ -8,10 +8,18 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
   build-feed:
     runs-on: ubuntu-latest
+    outputs:
+      feed_changed: ${{ steps.publish.outputs.feed_changed }}
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -21,20 +29,64 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Collecter et générer ./data/articles.json
+      - name: Collecter et générer public/data/articles.json
         run: node scripts/build-feed.mjs --out public/data/articles.json
 
       - name: Mettre à jour <lastmod> dans public/sitemap.xml
         run: node scripts/update-sitemap.mjs
 
       - name: Publier la mise à jour si le flux a changé
+        id: publish
         run: |
           git config user.name "trame247-bot"
           git config user.email "actions@users.noreply.github.com"
           git add public/data/articles.json public/sitemap.xml
           if git diff --cached --quiet; then
             echo "Aucune modification du flux."
+            echo "feed_changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore: mise à jour automatique du flux statique"
             git push
+            echo "feed_changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+  deploy-pages:
+    needs: build-feed
+    if: needs.build-feed.outputs.feed_changed == 'true' || github.event_name == 'workflow_dispatch'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt à jour
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Installer les dépendances
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Construire le site statique (dist/)
+        run: npm run build
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Envoyer l'artefact ./dist
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

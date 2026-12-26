@@ -891,22 +891,38 @@ export function normalizeArticleRecord(raw, index = 0) {
   };
 }
 
+function isPlaceholderExampleUrl(rawUrl) {
+  try {
+    const hostname = new URL(rawUrl).hostname.toLowerCase();
+    return /^(?:www\.)?example\.(?:org|com|net)$/.test(hostname);
+  } catch {
+    return false;
+  }
+}
+
 /**
- * Tente de charger les articles depuis un fichier JSON statique externe (ex. ./data/articles.json),
- * puis bascule automatiquement sur les articles de démonstration en cas d'absence ou d'erreur.
+ * Charge les articles depuis un fichier JSON statique externe (ex. ./data/articles.json).
+ * En production, un échec retourne un état "unavailable" explicite (jamais de données démo
+ * répétitives ni de liens example.org), sauf si allowDemoFallback est activé explicitement.
  */
 export async function loadArticlesFeed({
   url = DEFAULT_ARTICLES_JSON_URL,
   maxItems = MAX_ARTICLES_PER_REFRESH,
-  editionSeed = 1
+  editionSeed = 1,
+  allowDemoFallback = false
 } = {}) {
   const cappedMax = Math.min(Math.max(1, maxItems), MAX_ARTICLES_PER_REFRESH);
+  let lastError = "Feed file unavailable";
 
   try {
     const response = await fetch(url, { cache: "no-store" });
-    if (response.ok) {
+    if (!response.ok) {
+      lastError = `HTTP ${response.status}`;
+    } else {
       const contentType = response.headers.get("content-type") || "";
-      if (!contentType.includes("text/html")) {
+      if (contentType.includes("text/html")) {
+        lastError = "Unexpected HTML response for feed JSON";
+      } else {
         const payload = await response.json();
         const rawList = Array.isArray(payload)
           ? payload
@@ -917,7 +933,7 @@ export async function loadArticlesFeed({
         const normalized = [];
         for (let i = 0; i < rawList.length && normalized.length < cappedMax; i++) {
           const item = normalizeArticleRecord(rawList[i], i);
-          if (item) {
+          if (item && !isPlaceholderExampleUrl(item.url)) {
             normalized.push(item);
           }
         }
@@ -927,20 +943,33 @@ export async function loadArticlesFeed({
             articles: normalized,
             generatedAt: typeof payload?.generatedAt === "string" ? payload.generatedAt : null,
             sourceType: "external",
-            url
+            url,
+            error: null
           };
         }
+        lastError = "Feed JSON contained no valid articles";
       }
     }
-  } catch {
-    // Fichier JSON absent, inaccessible ou invalide : bascule sur le jeu de secours
+  } catch (err) {
+    lastError = err instanceof Error ? err.message : "Network or parse error";
+  }
+
+  if (allowDemoFallback) {
+    return {
+      articles: buildEditionArticles(cappedMax, editionSeed),
+      generatedAt: null,
+      sourceType: "demo",
+      url: null,
+      error: lastError
+    };
   }
 
   return {
-    articles: buildEditionArticles(cappedMax, editionSeed),
+    articles: [],
     generatedAt: null,
-    sourceType: "demo",
-    url: null
+    sourceType: "unavailable",
+    url,
+    error: lastError
   };
 }
 
