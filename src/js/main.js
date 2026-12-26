@@ -364,8 +364,8 @@ function updateFeedSummary() {
     els.feedSummary.textContent = "Feed edition temporarily unavailable";
     if (els.editionTransparency) {
       els.editionTransparency.textContent = state.feedErrorMessage
-        ? `Could not load ./data/articles.json (${state.feedErrorMessage})`
-        : "Could not load ./data/articles.json";
+        ? `Could not load /data/articles.json (${state.feedErrorMessage})`
+        : "Could not load /data/articles.json";
     }
     return;
   }
@@ -417,7 +417,7 @@ function renderNextBatch() {
       }
       if (els.emptyDesc) {
         els.emptyDesc.textContent =
-          "The latest static edition (./data/articles.json) could not be loaded. Check that the site is deployed from dist/ and try again.";
+          "The latest static edition (/data/articles.json) could not be loaded. Check that the site is deployed from dist/ and try again.";
       }
       els.resetFiltersBtn.textContent = "Retry loading feed";
     } else {

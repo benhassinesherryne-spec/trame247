@@ -21,6 +21,19 @@ function normalizeLangAttr(rawLang) {
   return /^[a-z]{2,3}(-[a-z0-9]{2,8})*$/.test(clean) ? clean : "";
 }
 
+function applySafeExternalLink(anchor, rawUrl) {
+  const safeUrl = sanitizeHttpUrl(rawUrl);
+  if (safeUrl) {
+    anchor.href = safeUrl;
+    anchor.target = "_blank";
+    anchor.rel = "noopener";
+  } else {
+    anchor.removeAttribute("href");
+    anchor.setAttribute("aria-disabled", "true");
+  }
+  return safeUrl;
+}
+
 function stripExcerptBoilerplate(text) {
   let out = String(text || "").trim();
   if (!out) return "";
@@ -288,10 +301,9 @@ export function createArticleCard(article, options) {
   // Titre cliquable vers l'article d'origine (règle des 3 clics : 1 clic direct)
   const titleLink = document.createElement("a");
   titleLink.className = "card-title-link";
-  titleLink.href = article.url;
-  titleLink.target = "_blank";
-  titleLink.rel = "noopener";
-  titleLink.addEventListener("click", () => onOpenArticle(article));
+  if (applySafeExternalLink(titleLink, article.url)) {
+    titleLink.addEventListener("click", () => onOpenArticle(article));
+  }
 
   const articleLang = normalizeLangAttr(article.lang || article.language);
 
@@ -319,12 +331,11 @@ export function createArticleCard(article, options) {
     card.classList.add("has-thumb");
     const thumbLink = document.createElement("a");
     thumbLink.className = "card-thumb-link";
-    thumbLink.href = article.url;
-    thumbLink.target = "_blank";
-    thumbLink.rel = "noopener";
     thumbLink.tabIndex = -1;
     thumbLink.setAttribute("aria-hidden", "true");
-    thumbLink.addEventListener("click", () => onOpenArticle(article));
+    if (applySafeExternalLink(thumbLink, article.url)) {
+      thumbLink.addEventListener("click", () => onOpenArticle(article));
+    }
 
     const thumbImg = document.createElement("img");
     thumbImg.className = "card-thumb";
@@ -383,10 +394,9 @@ export function createArticleCard(article, options) {
       }
 
       const dupLink = document.createElement("a");
-      dupLink.href = dup.url;
-      dupLink.target = "_blank";
-      dupLink.rel = "noopener";
-      dupLink.addEventListener("click", () => onOpenArticle(dup));
+      if (applySafeExternalLink(dupLink, dup.url)) {
+        dupLink.addEventListener("click", () => onOpenArticle(dup));
+      }
 
       const dupSource = document.createElement("span");
       dupSource.className = "cluster-item-source";
@@ -413,9 +423,7 @@ export function createArticleCard(article, options) {
 
   const readLink = document.createElement("a");
   readLink.className = "card-read-link";
-  readLink.href = article.url;
-  readLink.target = "_blank";
-  readLink.rel = "noopener";
+  const safeReadUrl = applySafeExternalLink(readLink, article.url);
   const readLinkText = document.createElement("span");
   readLinkText.className = "card-read-link-text";
   readLinkText.textContent = `Read on ${article.source}`;
@@ -425,7 +433,9 @@ export function createArticleCard(article, options) {
   readLinkArrow.textContent = "↗";
   readLink.append(readLinkText, readLinkArrow);
   readLink.title = `Read on ${article.source}`;
-  readLink.addEventListener("click", () => onOpenArticle(article));
+  if (safeReadUrl) {
+    readLink.addEventListener("click", () => onOpenArticle(article));
+  }
 
   const footerActions = document.createElement("div");
   footerActions.className = "card-footer-actions";
@@ -591,10 +601,9 @@ export function renderEssentialRead(container, spotlight, options) {
 
   const titleLink = document.createElement("a");
   titleLink.className = "essential-title-link";
-  titleLink.href = article.url;
-  titleLink.target = "_blank";
-  titleLink.rel = "noopener";
-  titleLink.addEventListener("click", () => onOpenArticle(article));
+  if (applySafeExternalLink(titleLink, article.url)) {
+    titleLink.addEventListener("click", () => onOpenArticle(article));
+  }
 
   const titleEl = document.createElement("h2");
   titleEl.className = "essential-title";
@@ -619,11 +628,11 @@ export function renderEssentialRead(container, spotlight, options) {
 
   const readLink = document.createElement("a");
   readLink.className = "essential-read-link";
-  readLink.href = article.url;
-  readLink.target = "_blank";
-  readLink.rel = "noopener";
+  const safeEssentialReadUrl = applySafeExternalLink(readLink, article.url);
   readLink.textContent = `Read on ${article.source} ↗`;
-  readLink.addEventListener("click", () => onOpenArticle(article));
+  if (safeEssentialReadUrl) {
+    readLink.addEventListener("click", () => onOpenArticle(article));
+  }
 
   const saveBtn = document.createElement("button");
   saveBtn.type = "button";
@@ -713,15 +722,13 @@ export function renderDrawerSavedList(container, savedArticles, options = {}) {
 
     const link = document.createElement("a");
     link.className = "drawer-saved-link";
-    link.href = item.url;
-    link.target = "_blank";
-    link.rel = "noopener";
+    const safeSavedUrl = applySafeExternalLink(link, item.url);
     const itemLang = normalizeLangAttr(item.lang || item.language);
     if (itemLang) {
       link.lang = itemLang;
     }
     link.textContent = item.displayTitle || item.title;
-    if (onOpenArticle) {
+    if (onOpenArticle && safeSavedUrl) {
       link.addEventListener("click", () => onOpenArticle(item));
     }
 

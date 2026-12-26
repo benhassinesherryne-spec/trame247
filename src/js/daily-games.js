@@ -3,7 +3,7 @@
  * Auto-generated from loaded articles: Source Match, Lens Sort, Headline Gap, Freshness Duel.
  */
 
-import { CATEGORY_LABELS, getCanonicalSiteUrl } from "./articles-data.js";
+import { CATEGORY_LABELS, getCanonicalSiteUrl, sanitizeHttpUrl } from "./articles-data.js";
 
 const GAMES_SCORE_KEY = "trame247_games_score_v1";
 const TWO_HOURS_MS = 2 * 60 * 60 * 1000;
@@ -683,10 +683,13 @@ export function createDailyGamesController({ panelEl, triggerBtn, onOpenArticle,
 
       feedback.appendChild(status);
 
-      if (currentRound.revealArticle) {
+      const revealUrl = currentRound.revealArticle
+        ? sanitizeHttpUrl(currentRound.revealArticle.url)
+        : null;
+      if (currentRound.revealArticle && revealUrl) {
         const link = document.createElement("a");
         link.className = "games-reveal-link";
-        link.href = currentRound.revealArticle.url;
+        link.href = revealUrl;
         link.target = "_blank";
         link.rel = "noopener";
         link.textContent = `Read on ${currentRound.revealArticle.source} ↗`;

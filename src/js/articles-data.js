@@ -685,6 +685,7 @@ export function buildEditionArticles(maxItems = MAX_ARTICLES_PER_REFRESH, editio
 
   const curated = BASE_ARTICLES.map((item, idx) => ({
     ...item,
+    url: null,
     minutesAgo: item.minutesAgo + (idx % 3 === 0 ? 0 : offsetMinutes % 25)
   }));
 
@@ -717,7 +718,7 @@ export function buildEditionArticles(maxItems = MAX_ARTICLES_PER_REFRESH, editio
       localeGroup: tpl.localeGroup || region.localeGroup,
       topics: tpl.topics,
       minutesAgo: 310 + seq * 14 + (editionSeed % 5) * 3,
-      url: `https://example.org/edition-${editionSeed}/${cat}/${idNum}`
+      url: null
     });
     seq += 1;
   }
@@ -725,7 +726,13 @@ export function buildEditionArticles(maxItems = MAX_ARTICLES_PER_REFRESH, editio
   return articles.slice(0, cappedMax);
 }
 
-export const DEFAULT_ARTICLES_JSON_URL = "./data/articles.json";
+const VITE_BASE_URL =
+  typeof import.meta !== "undefined" && import.meta.env && typeof import.meta.env.BASE_URL === "string"
+    ? import.meta.env.BASE_URL
+    : "/";
+export const DEFAULT_ARTICLES_JSON_URL = `${
+  VITE_BASE_URL.endsWith("/") ? VITE_BASE_URL : `${VITE_BASE_URL}/`
+}data/articles.json`;
 
 function normalizeCategory(rawCategory) {
   const val = String(rawCategory || "")
@@ -771,10 +778,22 @@ function computeMinutesAgo(publishedAt, fallbackMinutes) {
   return 30;
 }
 
+export function isPlaceholderExampleUrl(rawUrl) {
+  try {
+    const hostname = new URL(String(rawUrl || "").trim()).hostname.toLowerCase();
+    return /^(?:www\.)?example\.(?:org|com|net)$/.test(hostname);
+  } catch {
+    return false;
+  }
+}
+
 export function sanitizeHttpUrl(rawUrl) {
   try {
     const parsed = new URL(String(rawUrl || "").trim());
-    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+    if (
+      (parsed.protocol === "http:" || parsed.protocol === "https:") &&
+      !isPlaceholderExampleUrl(parsed.toString())
+    ) {
       return parsed.toString();
     }
   } catch {
@@ -891,17 +910,8 @@ export function normalizeArticleRecord(raw, index = 0) {
   };
 }
 
-function isPlaceholderExampleUrl(rawUrl) {
-  try {
-    const hostname = new URL(rawUrl).hostname.toLowerCase();
-    return /^(?:www\.)?example\.(?:org|com|net)$/.test(hostname);
-  } catch {
-    return false;
-  }
-}
-
 /**
- * Charge les articles depuis un fichier JSON statique externe (ex. ./data/articles.json).
+ * Charge les articles depuis un fichier JSON statique externe (ex. /data/articles.json).
  * En production, un échec retourne un état "unavailable" explicite (jamais de données démo
  * répétitives ni de liens example.org), sauf si allowDemoFallback est activé explicitement.
  */
