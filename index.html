@@ -669,6 +669,95 @@
     <!-- Quiet toast notification -->
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
+    <!-- Cookie consent banner (GA4 loads only after clicking Accept) -->
+    <div
+      id="cookie-consent-banner"
+      class="cookie-banner"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Cookie consent"
+      hidden
+    >
+      <p class="cookie-banner-text">
+        This site uses Google Analytics to measure its audience anonymously.
+      </p>
+      <div class="cookie-banner-actions">
+        <button type="button" id="cookie-decline-btn" class="cookie-banner-btn">
+          Decline
+        </button>
+        <button
+          type="button"
+          id="cookie-accept-btn"
+          class="cookie-banner-btn cookie-banner-btn--accept"
+        >
+          Accept
+        </button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var STORAGE_KEY = "trame247_ga_consent_v1";
+        var GA_ID = "G-34R16LRVQM";
+        var banner = document.getElementById("cookie-consent-banner");
+        var acceptBtn = document.getElementById("cookie-accept-btn");
+        var declineBtn = document.getElementById("cookie-decline-btn");
+
+        function readChoice() {
+          try {
+            return window.localStorage.getItem(STORAGE_KEY);
+          } catch (_) {
+            return null;
+          }
+        }
+
+        function saveChoice(value) {
+          try {
+            window.localStorage.setItem(STORAGE_KEY, value);
+          } catch (_) {
+            // Strict private browsing
+          }
+        }
+
+        function loadGoogleAnalytics() {
+          if (window.__trame247GaLoaded) return;
+          window.__trame247GaLoaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function gtag() {
+            window.dataLayer.push(arguments);
+          };
+          window.gtag("js", new Date());
+          window.gtag("config", GA_ID, { anonymize_ip: true });
+          var script = document.createElement("script");
+          script.async = true;
+          script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+          document.head.appendChild(script);
+        }
+
+        var choice = readChoice();
+        if (choice === "accepted") {
+          loadGoogleAnalytics();
+        } else if (choice !== "declined" && banner) {
+          banner.hidden = false;
+        }
+
+        if (acceptBtn) {
+          acceptBtn.addEventListener("click", function () {
+            saveChoice("accepted");
+            if (banner) banner.hidden = true;
+            loadGoogleAnalytics();
+          });
+        }
+
+        if (declineBtn) {
+          declineBtn.addEventListener("click", function () {
+            saveChoice("declined");
+            if (banner) banner.hidden = true;
+          });
+        }
+      })();
+    </script>
+
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>
