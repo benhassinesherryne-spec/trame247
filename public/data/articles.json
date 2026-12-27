@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T21:30:24.524Z",
+  "generatedAt": "2026-12-27T01:16:30.985Z",
   "maxArticles": 300,
   "totalArticles": 300,
   "articles": [
     {
-      "id": "hab-833192845dd8",
-      "title": "'Surgery shouldn't be a prerequisite': Transgender lawyer takes fight to Supreme Court",
-      "summary": "Transgender lawyer Park Han-hee applied to change her legal gender two years ago, seeking to have her designation changed from male to female. The court rejected her request, citing the fact that she had not undergone sterilization and…",
-      "url": "https://www.koreatimes.co.kr/southkorea/20261227/surgery-shouldnt-be-a-prerequisite-transgender-lawyer-takes-fight-to-supreme-court",
-      "source": "Korea Times",
-      "publishedAt": "2026-12-26T21:27:02.000Z",
+      "id": "hab-c8ea8eb3ede4",
+      "title": "My uncle is a farmer, and he buys rice to feed his family",
+      "summary": "If only the government cared enough for the farmers, they who feed the country would not end up selling rice fields nor harvesting nothing but husks",
+      "url": "https://www.rappler.com/people/neighbors/nueva-ecija-farmers-debts-lack-government-support/",
+      "source": "Rappler",
+      "publishedAt": "2026-12-27T01:15:00.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -17,25 +17,6 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/22/22df9cfa-1566-4077-b83b-7bb71308788f.jpeg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-2c0143fa1eb1",
-      "title": "Ex-Microsoft AI developer shares how to raise children and stay human in AI era",
-      "summary": "“Mom, why do I have to study English when I can just have artificial intelligence (AI) translate for me?” It is a question this reporter has faced as a parent. And honestly, the child has a point. We already carry AI in our pockets…",
-      "url": "https://www.koreatimes.co.kr/southkorea/20261227/ex-microsoft-ai-developer-shares-how-to-raise-children-and-stay-human-in-ai-era",
-      "source": "Korea Times",
-      "publishedAt": "2026-12-26T21:27:02.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/22/c830bc64-55b8-444f-a75a-7cabe54778a5.jpeg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -45,7 +26,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
       "source": "Vogue",
-      "publishedAt": "2026-12-26T21:26:32.000Z",
+      "publishedAt": "2026-12-27T01:13:56.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -63,7 +44,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
       "source": "Vogue",
-      "publishedAt": "2026-12-26T21:26:32.000Z",
+      "publishedAt": "2026-12-27T01:13:56.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -76,30 +57,12 @@
       "calmScore": 0
     },
     {
-      "id": "hab-5daf2f1791a9",
-      "title": "Locals, visitors urged to leave Wimmera before catastrophic fire day",
-      "summary": "Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.",
-      "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-26T21:25:37.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/fc5fa94cbc474b05a93528bda24f126a?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-810217953a9c",
-      "title": "Suspected Russian drone crashes in southeast Poland",
-      "summary": "\"Most likely, this drone was disabled by electronic interceptors and, as a result of being disabled, changed its flight path,\" say local authorities.",
-      "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-26T21:25:23.000Z",
+      "id": "hab-f474715a34f0",
+      "title": "Will Democrats move to undermine judicial independence?",
+      "summary": "The country will soon find out how far Democrats will go with their new congressional majorities. Ending the Senate filibuster? Two new blue-leaning states? Compulsory unionism? Price controls? A government takeover of health care? Those…",
+      "url": "https://www.koreatimes.co.kr/opinion/20261227/will-democrats-move-to-undermine-judicial-independence",
+      "source": "Korea Times",
+      "publishedAt": "2026-12-27T01:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -107,15 +70,934 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--YgZ8WCOX--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-09T204459Z_1_LYNXMPEMB822D_RTROPTP_3_UKRAINE-CRISIS-POLAND.JPG?itok=CCFYlggU",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-f84c5a71cefa",
-      "title": "Un drone « probablement russe » pénètre dans l’espace aérien de la Pologne",
-      "summary": "Un drone « probablement russe » a pénétré samedi soir l’espace aérien polonais près de la frontière ukrainienne. L’armée de Pologne estime qu’il a dévié après l’usage de moyens de guerre électronique ukrainiens.",
-      "url": "https://www.lesoir.be/790422/article/2026-12-26/un-drone-probablement-russe-penetre-dans-lespace-aerien-de-la-pologne",
+      "id": "hab-5e34364181be",
+      "title": "From wealth taxes to tariffs, we're doomed to repeat bad policy",
+      "summary": "We live in a time of terrible economic policy ideas: tariffs, wealth taxes, caps on interest rates and price controls. These have been tried in the past and discarded for being, at best, ineffective and, at worst, harmful to the broader…",
+      "url": "https://www.koreatimes.co.kr/opinion/20261227/from-wealth-taxes-to-tariffs-were-doomed-to-repeat-bad-policy",
+      "source": "Korea Times",
+      "publishedAt": "2026-12-27T01:12:03.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/22/98a7acac-fdcd-4afa-bad6-a1d12581df6f.jpeg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9549c79e6b10",
+      "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
+      "summary": "PORTO BELO, Brazil — A fire broke out in a retirement home in southern Brazil, killing 14 people, officials said Saturday. The blaze, which has now been extinguished, broke out at approximately 7:30 p.m. local time Friday in Lirios do…",
+      "url": "https://www.koreatimes.co.kr/world/20261227/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say",
+      "source": "Korea Times",
+      "publishedAt": "2026-12-27T01:12:03.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/27/aff4cbdb-9f84-40db-8b6d-a1da66920a28.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-05561b99a4f9",
+      "title": "SK hynix begins mass production of HBM4E",
+      "summary": "SK hynix said Sunday it will begin mass production of next-generation high-bandwidth memory 4E (HBM4E) for artificial intelligence (AI) accelerators ahead of its original schedule of early next year to proactively respond to changing…",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "source": "Korea Times",
+      "publishedAt": "2026-12-27T01:12:03.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/27/b5554638-a849-414a-ad83-db312ca4ff05.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-fbacc4d8657c",
+      "title": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
+      "summary": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
+      "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+      "source": "ABC News Australia",
+      "publishedAt": "2026-12-27T01:00:35.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d559ee91e0eaf449664469b128a85d9d?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=144&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-5f455f3c70fb",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T00:40:13.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-c5d5f22876ec",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T00:38:41.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-95b5c7f4ceba",
+      "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+      "summary": "The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.",
+      "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+      "source": "ABC News Australia",
+      "publishedAt": "2026-12-27T00:38:00.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/b9cb1f6b8f62d45400783db3cdf2b6e7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-5bba6129a112",
+      "title": "'Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
+      "summary": "A new study reveals how Hebrew Wikipedia editors erased references to destroyed Palestinian villages, replaced the term 'Palestinians' with 'Arabs' and voted down academic sources",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
+      "source": "Haaretz",
+      "publishedAt": "2026-12-27T00:27:42.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://gif.haarets.co.il/bs/000001a2-a382-dcd0-adbf-bf97c4650001/7d/56/560d889f444cb3b4e3f2074cc9a2/video.gif?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-be8294ac6bb2",
+      "title": "EPL: Ajayi enjoys Liverpool draw; Iwobi, Bassey suffer Boxing Day defeat",
+      "summary": "Semi Ajayi helped Hull City extend their unbeaten home run with a draw against Liverpool. Meanwhile, Alex Iwobi and Calvin Bassey endured a difficult afternoon as Fulham lost heavily to Brighton The post EPL: Ajayi enjoys Liverpool draw;…",
+      "url": "https://www.premiumtimesng.com/news/more-news/935032-epl-ajayi-enjoys-liverpool-draw-iwobi-bassey-suffer-boxing-day-defeat.html",
+      "source": "Premium Times Nigeria",
+      "publishedAt": "2026-12-27T00:15:24.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-1f9fc2bd21d8",
+      "title": "Feeling awkward or embarrassed? This simple life skill can help",
+      "summary": "If you can laugh at yourself, other people will feel more at ease around you, experts say.",
+      "url": "https://www.channelnewsasia.com/lifestyle/wellness/laugh-humor-self-acceptance-6715591",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-27T00:14:28.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--ZmA67QsM--/c_crop,h_1125,w_2000,x_0,y_104/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/21/smarter-living-awkward-moments-0.jpg?itok=O1Xy9E7B",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-b4cb9149d32f",
+      "title": "When is an insect bite more than just an itch? 5 signs of a skin infection you shouldn't ignore",
+      "summary": "That mosquito bite or minor scratch may seem harmless but if the redness starts spreading or the pain gets worse, it could be a sign of a bacterial skin infection. A family physician explains when you should see a doctor.",
+      "url": "https://www.channelnewsasia.com/lifestyle/wellness/insect-bite-skin-infection-cellulitis-warning-signs-6709306",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-27T00:13:22.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--tTMnTTkc--/c_crop,h_1125,w_2000,x_0,y_209/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/11/insect-bite-skin-infection-cellulitis-warning-signs_1.jpg?itok=l-Nudlks",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-13fa21ba6d89",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T00:12:17.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-be2a3f8d50a8",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-27T00:12:14.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--kcl813sC--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-27T001214Z_1_LYNXMPEMBQ002_RTROPTP_3_SK-HYNIX-JAPAN.JPG?itok=i04i00IT",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "ang-49befdfad100",
+      "title": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in",
+      "summary": "Lebanese airline cancels more than 30 flights due to Hezbollah sit-in Lebanon's Middle East Airlines said it had cancelled more than 30 flights scheduled for Sunday because of protests during Hezbollah's longest sit-in yet outside the…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-27T00:10:51.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-d81f0275f8ed",
+      "title": "VP Shettima revisits Plateau attack victims, says FG to begin reconstruction",
+      "summary": "The vice-president says President Tinubu has directed the North Central Development Commission to commence reconstruction of communities destroyed by violence within weeks The post VP Shettima revisits Plateau attack victims, says FG to…",
+      "url": "https://www.premiumtimesng.com/news/top-news/935031-vp-shettima-revisits-plateau-attack-victims-says-fg-to-begin-reconstruction.html",
+      "source": "Premium Times Nigeria",
+      "publishedAt": "2026-12-27T00:10:03.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-8f9808e6c2fb",
+      "title": "US military repositions key aircraft near Cuba",
+      "summary": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
+      "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+      "source": "ABC News Australia",
+      "publishedAt": "2026-12-27T00:07:02.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/c316f4bb5ddf5720d7f4ecde242b3f6c?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=182&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-cf5d8372fa4f",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T00:03:03.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a7a5556211c1",
+      "title": "Helicopter flights in 47C heat no stress for these new rangers",
+      "summary": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
+      "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+      "source": "ABC News Australia",
+      "publishedAt": "2026-12-27T00:00:27.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/2510f1fce58a4ddae8e8d6bca1d9e3f0?impolicy=wcms_crop_resize&cropH=856&cropW=1522&xPos=230&yPos=138&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-94e8203624ed",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T00:00:02.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-8b01eaa6db12",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-72e3235bc829",
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-26T23:53:03.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-db4fd59928d9",
+      "title": "L’armée américaine repositionne des avions plus près de Cuba",
+      "summary": "Vingt-deux avions ravitailleurs ont été repositionnés en Floride depuis vendredi.",
+      "url": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba",
+      "source": "Radio-Canada",
+      "publishedAt": "2026-12-26T23:46:07.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/b52-etats-unis-iran-guerre.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2ce7e1768bf6",
+      "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+      "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été…",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+      "source": "Le Monde",
+      "publishedAt": "2026-12-26T23:45:21.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/26/922/0/5532/2766/644/322/60/0/47f08d2_ftp-1-a2z53q3jqh86-d68636c13b934f8896ea8bc4531503a1-0-685037608ae94b36b17f93a9608075cb.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-578f37bcc501",
+      "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+      "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+      "source": "The Guardian World",
+      "publishedAt": "2026-12-26T23:44:34.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-87ed67ca083c",
+      "title": "Israel says it targeted Hezbollah chief of staff in strike south of Beirut",
+      "summary": "Israel says it targeted Hezbollah chief of staff in strike south of Beirut The Israeli army said on Saturday that it targeted the head of Hezbollah's military wing in an air strike south of the Lebanese capital Beirut, with an army source…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-26T23:31:44.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9facb0b4c8dc",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "source": "NPR News",
+      "publishedAt": "2026-12-26T23:30:51.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-834ec0f11565",
+      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "summary": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
+      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-26T23:28:00.000Z",
+      "category": "Habitudes",
+      "country": "DE",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ec510df2aba2",
+      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are…",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "source": "The Guardian World",
+      "publishedAt": "2026-12-26T23:24:00.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a0e16d402e5f3e869fcd5980e01e4d7",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-2e94d89ed1f8",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fire",
+      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fire Israel's police said 31 officers were wounded on Saturday evening and 29 people were arrested in Tel Aviv during clashes with protesters. Former Israeli Prime Minister Benjamin…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-26T23:18:05.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-099949bc7d3e",
+      "title": "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
+      "summary": "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office At least 102 Palestinians have been killed by Israel since the new Prime Minister Gadi Eisenkot took office on 10 December, according to an online tracker.…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-26T23:09:53.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-010722a2e124",
+      "title": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+      "summary": "Ce samedi 26 décembre, Israël a ciblé un chef d'état-major du Hezbollah, dans la région de Dohat al-Hoss, au centre du Liban. Dans un communiqué, l'armée israélienne indique avoir « frappé un haut responsable terroriste de la branche…",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-26T23:06:45.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/49a390c8-017e-11f2-a954-93f4f5b28d02/w:1024/p:16x9/AFP-20261226-AA-26122026-3099890-v1-HighRes-IsraeliAirstrikeDamagesApartmentInM.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-71e63040e1f2",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T23:06:43.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-ca7ad0eb9b2c",
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "summary": "",
+      "url": "https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-26T23:05:06.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--iwoIRJg4--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-26T230506Z_1_LYNXMPEMBP0DM_RTROPTP_3_FINTECH-CRYPTO-COINBASE-CREDIT-CARD.JPG?itok=4mSTerZd",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1f3580038d7b",
+      "title": "Le film «La Bataille de Gaulle» projeté dans les salles de cinéma chinoises",
+      "summary": "Le général de Gaulle à la conquête des salles obscures chinoises. L’Âge de fer, premier volet de La Bataille de Gaulle, est sorti sur 10 000 écrans en Chine. Un pays où le général jouit d’une popularité particulière depuis sa décision, en…",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261226-le-film-la-bataille-de-gaulle-projet%C3%A9-dans-les-salles-de-cin%C3%A9ma-chinoises",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-26T23:00:04.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/1ed64536-014a-11f2-b49b-93f4f5b28d02/w:1024/p:16x9/charles-de-gaulle.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-09e8318abeed",
+      "title": "Du tilcayo aux marsupiaux «ressuscités», ces animaux qui ont été découverts en 2026",
+      "summary": "Des marsupiaux « ressuscités », un singe congolais ou encore un petit chat mignon : ce sont quelques-unes des nouvelles espèces animales identifiées cette année.",
+      "url": "https://www.rfi.fr/fr/podcasts/c-est-dans-ta-nature/20261226-du-tilcayo-aux-marsupiaux-ressuscit%C3%A9s-ces-animaux-qui-ont-%C3%A9t%C3%A9-d%C3%A9couverts-en-2026",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-26T23:00:03.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/a9d3dd98-0144-11f2-ad80-93f4f5b28d02/w:1024/p:16x9/maruspial.jpeg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-5f7467fe114d",
+      "title": "Espace année zéro, où le risque d'une militarisation nucléaire en orbite",
+      "summary": "La Russie s'apprêterait à placer une arme nucléaire dans l'espace. L'information a été révélée en novembre par des médias allemands se fondant sur des éléments produits par les services de renseignement de la République fédérale. Ce…",
+      "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261226-espace-ann%C3%A9e-z%C3%A9ro-o%C3%B9-le-risque-d-une-militarisation-nucl%C3%A9aire-en-orbite",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-26T23:00:01.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/bdfcfb3e-6d6b-11ef-b432-005056bf30b7/w:1024/p:16x9/ngtu_06.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a4f9b7a91403",
+      "title": "Three people die in ICE custody in December, marking grim record",
+      "summary": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "source": "The Guardian World",
+      "publishedAt": "2026-12-26T22:44:23.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/9a40f2b12fd9ccc1094c625df01ad07e56914ae1/316_0_3288_2632/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=b3a568c6c7341cd81bc34dff52dd9692",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-fd646da02a0c",
+      "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
+      "summary": "En République démocratique du Congo (RDC), les pluies diluviennes qui se sont abattues cette semaine sur Kinshasa ont provoqué des débordements de rivières et des effondrements de maisons, principalement dans l'ouest de la capitale. Alors…",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+      "source": "RFI Afrique",
+      "publishedAt": "2026-12-26T22:41:35.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/e830e950-ffe1-11f1-9441-dda51d11c6f2/w:1024/p:16x9/AP26358424667523.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-f16e65f92fb4",
+      "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
+      "summary": "Kwanzaa was founded 60 years ago this month by Maulana Karenga, an author, activist and professor. Running from the day after Christmas through New Year's Day, Kwanzaa emerged from the Black Freedom Movement of the 1960s.",
+      "url": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
+      "source": "PBS NewsHour",
+      "publishedAt": "2026-12-26T22:35:30.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26360683193298-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ff2d816f88f9",
+      "title": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
+      "summary": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en…",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-26T22:28:44.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://www.franceinfo.fr/pictures/MB0k0g3sPhXiRYBgOIKMKI6JZAk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b30175f645a1983089685.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-218bb996bbae",
+      "title": "La Victoire subit un troisième revers de suite",
+      "summary": "Le match s’est tenu devant une salle comble de 10 172 spectateurs.",
+      "url": "https://www.ledevoir.com/sports/1034924/victoire-subit-troisieme-revers-suite",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-26T22:14:28.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-44d8eaa43c2b",
+      "title": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
+      "summary": "Nationwide, women and children accounted for nearly six of every 10 migrants who crossed the border and were released into the U.S. from October 2018 to July 2025, according to federal data obtained and analyzed exclusively by The…",
+      "url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
+      "source": "PBS NewsHour",
+      "publishedAt": "2026-12-26T22:10:08.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26351795303814-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9715e25388c4",
+      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+      "summary": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
+      "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-26T22:07:30.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://www.franceinfo.fr/pictures/97B-jEwrBjCL6TPWsfBAjuxd9RU/0x485:4656x3104/432x243/filters:format(jpg)/2026/12/26/6b301e28539ec967367082.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9a58703f68cd",
+      "title": "Des quantités de neige «significatives» pourraient tomber sur le Québec",
+      "summary": "Dès lundi après-midi, le sud et le centre du Québec pourrait recevoir d’importantes quantités de neige.",
+      "url": "https://www.ledevoir.com/actualites/environnement/1034921/quantites-neige-significatives-pourraient-tomber-quebec",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-26T22:06:30.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ec4f26037bd9",
+      "title": "Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
+      "summary": "The IDF and Shin Bet said Shakeeb Owewi, released in the 2011 Gilad Shalit prisoner exchange, was involved in attacks that killed seven Israeli civilians",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israel-says-it-killed-head-of-hamas-west-bank-headquarters-in-gaza-strike/000001a2-b45b-da8c-a9e3-feffbf7b0000",
+      "source": "Haaretz",
+      "publishedAt": "2026-12-26T22:01:42.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-b4ed-df37-aff6-bfffb9e80000/ad/3e/8ffc63664ebf95d2a8dc6950cfb8/585287.jpg?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-9a28ad6818d7",
+      "title": "MND Tutor | Christmas markets",
+      "summary": "Christmas markets are a unique feature of the holiday season in Mexico. Learn more about them with MND Tutor. The post MND Tutor | Christmas markets appeared first on Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/mnd-tutor/mnd-tutor-christmas-markets/",
+      "source": "Mexico News Daily",
+      "publishedAt": "2026-12-26T22:00:34.000Z",
+      "category": "Angles morts",
+      "country": "MX",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "latin-america"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-dfe693acedab",
+      "title": "Un outil utilisé par de nombreux étudiants hors service : le site désactivé jusqu’à dimanche soir, une enquête en cours",
+      "summary": "Le site internet de la plateforme Blackboard LMS restera hors ligne au moins jusqu’à dimanche soir après un incident de sécurité. La plateforme enquête encore et n’a pas précisé combien de clients sont touchés.",
+      "url": "https://www.lesoir.be/790425/article/2026-12-26/un-outil-utilise-par-de-nombreux-etudiants-hors-service-le-site-desactive-jusqua",
+      "source": "Le Soir",
+      "publishedAt": "2026-12-26T21:57:22.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/09/07/node_790425/33725536/public/2026/09/07/100605276.jpeg?itok=TegzlNNX1798322463",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-141654d2644e",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near…",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "source": "The Guardian World",
+      "publishedAt": "2026-12-26T21:51:28.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a2e8f1027774",
+      "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+      "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+      "source": "Le Monde",
+      "publishedAt": "2026-12-26T21:50:29.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/26/426/0/3777/1888/644/322/60/0/4b780db_ftp-1-mwrqjdjathnd-afp-e3fb4ct.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-81cbb92a3b0e",
+      "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+      "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-26T21:42:31.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e915c4f81f39",
+      "title": "Le cynisme et la maîtrise de l’Union ont eu raison de l’abnégation du Standard",
+      "summary": "Les Rouches ont craqué en fin de match face au leader bruxellois. Les hommes de David Hubert enchaînent avec une huitième victoire à l’extérieur.",
+      "url": "https://www.lesoir.be/790423/article/2026-12-26/le-cynisme-et-la-maitrise-de-lunion-ont-eu-raison-de-labnegation-du-standard",
+      "source": "Le Soir",
+      "publishedAt": "2026-12-26T21:41:45.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/26/node_790423/33949673/public/2026/12/26/121917163.jpeg?itok=5eNtXJvJ1798323202",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-eda930107d14",
+      "title": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+      "summary": "En République démocratique du Congo, l'épidémie d’Ebola vient de franchir les 7000 morts sur près de 14 000 cas confirmés, soit un taux de létalité d'environ 50 %, selon les dernières données des autorités de santé congolaises. Déclarée…",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+      "source": "RFI Afrique",
+      "publishedAt": "2026-12-26T21:33:03.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/f297665e-fb5d-11f1-b4f1-93f4f5b28d02/w:1024/p:16x9/2026-12-09T100055Z-1709023852-RC23HLAQGH63-RTRMADP-3-YEAR-END-2026-PHOTOS-STORIES.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-3f2906d6a414",
+      "title": "Un drone « très probablement russe » pénètre dans l’espace aérien de la Pologne",
+      "summary": "Un drone « très probablement russe » a pénétré samedi soir l’espace aérien polonais près de la frontière ukrainienne. L’armée de Pologne estime qu’il a dévié après l’usage de moyens de guerre électronique ukrainiens.",
+      "url": "https://www.lesoir.be/790422/article/2026-12-26/un-drone-tres-probablement-russe-penetre-dans-lespace-aerien-de-la-pologne",
       "source": "Le Soir",
       "publishedAt": "2026-12-26T21:12:37.000Z",
       "category": "Habitudes",
@@ -125,7 +1007,7 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/03/27/node_790422/33370779/public/2026/03/27/70777912.jpeg?itok=UWCftXfZ1798320433",
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/03/27/node_790422/33370779/public/2026/03/27/70777912.jpeg?itok=UWCftXfZ1798320522",
       "calmMode": true,
       "calmScore": 0
     },
@@ -144,42 +1026,6 @@
         "world"
       ],
       "imageUrl": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-c03cb0a5ec0b",
-      "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
-      "summary": "The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.",
-      "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-26T21:10:42.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/06078e04affeea76963ce3de5b2ce42e?impolicy=wcms_crop_resize&cropH=563&cropW=1000&xPos=0&yPos=52&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-4ffc558c34b7",
-      "title": "Fire experts warn of dangers lurking in popular Christmas gifts",
-      "summary": "Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.",
-      "url": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-26T21:09:19.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d85c67da8bd124ac9ae2ff734c374f24?impolicy=wcms_crop_resize&cropH=2065&cropW=3671&xPos=0&yPos=260&width=862&height=485",
       "calmMode": true,
       "calmScore": 0
     },
@@ -273,42 +1119,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-0fa4fdbd1876",
-      "title": "Bunnings facial recognition rollout on track despite data breaches",
-      "summary": "Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.",
-      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-26T21:02:18.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/6de124e0990b9ab4001d78e7c0192de7?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=281&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6cd82c4c11eb",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-      "summary": "Israel Police \"will not tolerate public disturbances, unlawful road blockages or any actions that endanger human life,\" a statement from the police said.",
-      "url": "https://www.channelnewsasia.com/world/israel-protest-clash-police-set-fire-6737851",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-26T21:00:49.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--w6oU7QO4--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/APTOPIX_Israel_Protest_76334.jpg?itok=nlt6uocw",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-989e1af640da",
       "title": "Ketamine May Ease Long COVID Brain Fog And Fatigue, Early Trial Finds",
       "summary": "The promising first results are in. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
@@ -360,25 +1170,8 @@
       "calmScore": 0
     },
     {
-      "id": "hab-95fa5344a8e6",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T20:47:28.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6e6cb6708a2a",
-      "title": "Comment ont été reçus les deux premiers épisodes de la série «Harry Potter»?",
+      "id": "hab-267ba22f9afc",
+      "title": "Comment ont été reçus les premiers épisodes de la série «Harry Potter»?",
       "summary": "Lancée à Noël et marquée par la controverse, elle a pour l’instant réussi à charmer les adeptes comme les critiques.",
       "url": "https://www.ledevoir.com/culture/ecrans/1034915/premiers-episodes-nouvelle-serie-harry-potter-enchantent-public",
       "source": "Le Devoir",
@@ -390,42 +1183,6 @@
       "topics": [
         "news"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-e3189b2aa285",
-      "title": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
-      "summary": "Des avions ont été déployés samedi 26 décembre sur la base aérienne de MacDill en Floride, non loin de Cuba, sur lequel Donald Trump fait peser la menace d'une opération militaire. La semaine dernière, le président avait déclaré lors…",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-26T20:45:41.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/3addedee-016b-11f2-9319-dda51d11c6f2/w:1024/p:16x9/AFP-20260413-A7KZ79E-v3-HighRes-TopshotUsIsraelIranWar.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-7b6ab7aefbb4",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T20:45:16.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -446,24 +1203,6 @@
       "imageUrl": "https://www.theglobeandmail.com/resizer/v2/L5IECLSKOBHGTEFUUP6GE47VOU.JPG?auth=2b57e4fe22de251cca5b922a1e9fd9bddb7253c0a8d7198646e3b108e621a202&smart=true&width=6000&height=4000",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-7b0312875d14",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T20:33:37.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "hab-4593c2c1b9e6",
@@ -501,28 +1240,10 @@
       "calmScore": 0
     },
     {
-      "id": "hab-db4fd59928d9",
-      "title": "L’armée américaine repositionne des avions plus près de Cuba",
-      "summary": "Vingt avions ravitailleurs ont été repositionnés en Floride depuis vendredi.",
-      "url": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba",
-      "source": "Radio-Canada",
-      "publishedAt": "2026-12-26T20:30:16.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/b52-etats-unis-iran-guerre.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-230aa54cbfdf",
-      "title": "Syrian mother and toddler daughter deported from Germany",
+      "id": "hab-b17aba9319b7",
+      "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
       "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
-      "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
       "source": "DW World",
       "publishedAt": "2026-12-26T20:30:00.000Z",
       "category": "Habitudes",
@@ -531,40 +1252,6 @@
       "region": "World",
       "topics": [
         "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-73075bdadf97",
-      "title": "Liverpool angered by Gomez call in 1-1 draw with Hull",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/sport/liverpool-angered-gomez-call-in-1-1-draw-hull-6737831",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-26T20:29:20.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-36d9792fc8ea",
-      "title": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah",
-      "summary": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah Iran's foreign ministry said on Saturday the deadlock between the Iraqi government and Kataeb Hezbollah should be resolved through dialogue. \"It is expected…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-26T20:26:30.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -584,23 +1271,6 @@
         "news"
       ],
       "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-02-15T125330Z_1465058307_RC2CKS9917AN_RTRMADP_3_UKRAINE-CRISIS-OSCE-2-1024x677.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-d2fc67bd2bbf",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T20:22:46.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -641,24 +1311,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-9715e25388c4",
-      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-      "summary": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
-      "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-26T20:07:12.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://www.franceinfo.fr/pictures/97B-jEwrBjCL6TPWsfBAjuxd9RU/0x485:4656x3104/432x243/filters:format(jpg)/2026/12/26/6b301e28539ec967367082.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-534a952a4cd5",
       "title": "Dans la série «Harry Potter», contre toute attente, la magie opère encore",
       "summary": "Vingt-cinq ans après avoir conquis le cinéma, la saga du sorciver revient avec deux épisodes dévoilés sur HBO. Très critiquée avant sa diffusion, la série démontre, derrière ses ambitions commerciales, un soin remarquable du détail et un…",
@@ -672,24 +1324,6 @@
       "topics": [
         "news"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-f1c1ff0b59b8",
-      "title": "Israel attempts to assassinate Hezbollah's military chief deep inside Lebanon",
-      "summary": "The IDF said it struck Bilal Abu Issa at a hideout in Lebanon's northern Bekaa Valley. The military is preparing for possible retaliation by Hezbollah or Iran but said no new emergency guidelines have been issued",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-26T20:05:33.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-b40f-df37-aff6-bfbf4cdc0001/8f/8d/9807c97345f09938054058ad5965/hezbollahs-chief-of-staff-bilal-abu-issa.jpeg?width=108&height=81",
       "calmMode": true,
       "calmScore": 0
     },
@@ -708,24 +1342,6 @@
         "world"
       ],
       "imageUrl": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-9098d3a1463b",
-      "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
-      "summary": "The sometimes violent demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as…",
-      "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-26T20:01:29.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T190716Z_1066178699_RC2VFPAIHN44_RTRMADP_3_ISRAEL-PROTESTS-1024x683.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -854,41 +1470,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-6887166b4f5a",
-      "title": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
-      "summary": "Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le champion olympique de judo doit…",
-      "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-26T19:47:11.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://www.franceinfo.fr/pictures/eHEV8H0bh9wfoUuWecL5zfXvGh4/432x243/filters:format(jpg)/2026/12/26/6b2fd7983c877653853606.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-05f40322e8cd",
-      "title": "Israeli military says it struck senior Hezbollah member",
-      "summary": "Israeli military says it struck senior Hezbollah member The Israeli military said on Saturday it struck a senior Hezbollah member in the Mount Lebanon area of Lebanon \"to remove an immediate threat.” It did not yet provide any details…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-26T19:42:31.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-3aeaba1e4dd3",
       "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
       "summary": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
@@ -942,29 +1523,12 @@
       "calmScore": 0
     },
     {
-      "id": "hab-4b8885fa1722",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T19:31:34.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-f5740510c9af",
       "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
-      "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction…",
+      "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette…",
       "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
       "source": "Le Monde",
-      "publishedAt": "2026-12-26T19:31:12.000Z",
+      "publishedAt": "2026-12-26T19:31:07.000Z",
       "category": "Habitudes",
       "country": "FR",
       "language": "fr",
@@ -972,7 +1536,7 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://img.lemde.fr/2026/12/25/544/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
+      "imageUrl": "https://img.lemde.fr/2026/12/25/805/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1031,36 +1595,18 @@
       "calmScore": 0
     },
     {
-      "id": "hab-cbfdd6626782",
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "summary": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later.",
-      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-26T19:14:07.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-26T092116Z_1584738392_RC2KFPAK2XWB_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-3ec07628251a",
-      "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
-      "summary": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures",
-      "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-26T19:07:14.000Z",
-      "category": "Habitudes",
-      "country": "IN",
+      "id": "nou-04ac3a7b7fd1",
+      "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+      "summary": "",
+      "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-26T19:16:23.799Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "india"
+        "asia-economy"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -1070,33 +1616,16 @@
       "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
       "summary": "L'année 2026 restera, pour sûr, une année dorée pour le Mamelodi Sundowns sur la scène internationale. Le club de Pretoria, propriété du patron de la CAF, Patrice Motsepe, et coaché par le tacticien portugais Miguel Cardoso, a retrouvé le…",
       "url": "https://www.rfi.fr/fr/afrique-foot/20261226-r%C3%A9trospective-2026-ce-que-nous-avons-accompli-c-est-immense-l-ann%C3%A9e-inoubliable-du-mamelodi-sundowns",
-      "source": "RFI Monde",
+      "source": "RFI Afrique",
       "publishedAt": "2026-12-26T19:04:38.000Z",
       "category": "Habitudes",
       "country": "FR",
       "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/5952bd34-fa24-11f1-bb57-b345180e84f4/w:1024/p:16x9/AP26350659891553.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-02c957b08323",
-      "title": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
-      "summary": "At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public…",
-      "url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
-      "source": "Premium Times Nigeria",
-      "publishedAt": "2026-12-26T19:04:33.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
       "region": "Middle East & Africa",
       "topics": [
         "africa"
       ],
+      "imageUrl": "https://s.rfi.fr/media/display/5952bd34-fa24-11f1-bb57-b345180e84f4/w:1024/p:16x9/AP26350659891553.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1119,58 +1648,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-b703d732f2e7",
-      "title": "Can the US block China’s access to AI chips?",
-      "summary": "Trump says he will sign a bill tightening export controls.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T19:04:00.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-8030e050a503",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T19:03:59.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "ang-6addf740e37d",
-      "title": "Israel kills freed Palestinian prisoner in Gaza strike, reports say",
-      "summary": "Israel kills freed Palestinian prisoner in Gaza strike, reports say Israel killed Shakib al-Awiwi, a freed Palestinian prisoner, in a strike on Gaza City, Al Jazeera reported, citing local sources. Originally from Hebron in the occupied…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-26T19:01:54.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-5882468f8569",
       "title": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
       "summary": "Un homme de 77 ans a consulté son médecin traitant pour des douleurs thoraciques et un essoufflement important à l’effort. Les premiers examens médicaux ont d'abord fait suspecter une tumeur au poumon. Mais ce dont souffrait ce patient…",
@@ -1189,6 +1666,23 @@
       "calmScore": 0
     },
     {
+      "id": "hab-0fa526d2bc14",
+      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+      "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
+      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-26T19:00:00.000Z",
+      "category": "Habitudes",
+      "country": "DE",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
       "id": "hab-6702b7033b4b",
       "title": "Aux Belles Poules : rencontre avec Caroline Sénot, Mara de Nudée, Danielle Orhan et Marie Baret",
       "summary": "Dans le cadre rénové d'une maison de tolérance de la rue Blondel, Mauvais Genres évoque le quotidien et l'univers des travailleuses du sexe de la Belle époque au XXIe siècle.",
@@ -1203,23 +1697,6 @@
         "culture"
       ],
       "imageUrl": "https://www.radiofrance.fr/pikapi/images/eb09f962-4bab-4f77-ba44-46ae3b98151a/720x405?webp=false",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-0fa526d2bc14",
-      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-      "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
-      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-      "source": "DW World",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "category": "Habitudes",
-      "country": "DE",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -1275,55 +1752,19 @@
       "calmScore": 0
     },
     {
-      "id": "hab-e20d6eebccd3",
-      "title": "Tchad: des hommages aux soldats tchadiens après les affrontements meurtriers contre Boko Haram",
-      "summary": "Au Tchad, l’émotion est vive au lendemain de l’annonce par l’armée du lourd bilan humain à l’issue de l’attaque du groupe jihadiste Boko Haram. Survenus le 24 décembre dans la région du lac Tchad, les affrontements ont, selon…",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-26T18:53:04.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/72e08c64-015d-11f2-a3ef-dda51d11c6f2/w:1024/p:16x9/AFP-20251201-86P84R4-v1-HighRes-ChadNigeriaCameroonArmyJihadismConflict.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-544bf77ac69f",
-      "title": "Bauchi Stampede: Governor declares three-day mourning, to cover burial costs",
-      "summary": "The governor commiserated with the bereaved families and prayed that God would grant them the strength to bear the loss and show mercy to the deceased The post Bauchi Stampede: Governor declares three-day mourning, to cover burial costs…",
-      "url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
-      "source": "Premium Times Nigeria",
-      "publishedAt": "2026-12-26T18:50:31.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
+      "id": "nou-d00c53e06035",
+      "title": "Footloose in north Bali: Taking the less-traveled path",
+      "summary": "",
+      "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-26T18:51:23.799Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "Middle East & Africa",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "africa"
+        "asia-economy"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a45e24b94a1a",
-      "title": "Standard – Union : Sylla ouvre le score pour les Saint-Gillois dans le dernier quart d’heure (direct, 0-1)",
-      "summary": "Leaders invaincus du championnat, les Saint-Gillois terminent l’année par un déplacement à Sclessin.",
-      "url": "https://www.lesoir.be/790415/article/2026-12-26/standard-union-sylla-ouvre-le-score-pour-les-saint-gillois-dans-le-dernier-quart",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-26T18:50:11.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/26/node_790415/33949656/public/2026/12/26/121915271.jpeg?itok=-2lCxhlK1798320253",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1346,24 +1787,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-9433105dc7c0",
-      "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
-      "summary": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
-      "source": "Le Monde",
-      "publishedAt": "2026-12-26T18:40:51.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2025/07/30/108/0/6000/3000/644/322/60/0/4c7934d_ftp-import-images-1-5i2fvw3wzxud-5531908-01-06.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "hab-e2b4d2c84622",
       "title": "Zelensky appelle à la « désescalade », des milliers d’immeubles sans chauffage à Kiev",
       "summary": "Dès la fin de la trêve vendredi soir, la capitale ukrainienne a été frappée par des missiles russes.",
@@ -1382,74 +1805,21 @@
       "calmScore": 0
     },
     {
-      "id": "hab-220bed187e01",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-26T18:27:47.000Z",
-      "category": "Habitudes",
-      "country": "GB",
+      "id": "nou-68d9beca4e5c",
+      "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-26T18:26:23.799Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "World",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-e64667d3cf14",
-      "title": "Gulf states condemn Riyadh missile attack that killed two women",
-      "summary": "Gulf states condemn Riyadh missile attack that killed two women Kuwait , Qatar , and the Gulf Cooperation Council (GCC) condemned the missile attack in Saudi Arabia 's capital, Riyadh, which caused the deaths of two women and wounded…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-26T18:27:24.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
+        "asia-economy"
       ],
       "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-23ce78bce47d",
-      "title": "Nigeria: des dizaines de morts après des mouvements de foule lors de distributions alimentaires",
-      "summary": "Au moins 21 personnes sont mortes dans une bousculade dans l’État de Bauchi au nord-est du Nigeria samedi 26 décembre, un bilan qui s’ajoute aux 19 autres personnes décédées la veille à Calabar dans l’est, dans les mêmes circonstances.…",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-nigeria-des-dizaines-de-morts-apr%C3%A8s-des-mouvements-de-foule-lors-de-distributions-alimentaires",
-      "source": "RFI Afrique",
-      "publishedAt": "2026-12-26T18:27:11.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/af0a4476-0155-11f2-a050-93f4f5b28d02/w:1024/p:16x9/AFP-20260529-AA-29052026-2803708-v1-HighRes-TdvDeliversMeatTo400000PeopleInNige.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-3c3932dc8ab1",
-      "title": "L’auteur-compositeur et interprète Régis Simard est décédé d’un cancer",
-      "summary": "C’est sa sœur, l’artiste Nathalie Simard, qui en a fait l’annonce sur les réseaux sociaux.",
-      "url": "https://www.ledevoir.com/culture/musique/1034909/auteur-compositeur-interprete-regis-simard-est-decede-cancer",
-      "source": "Le Devoir",
-      "publishedAt": "2026-12-26T18:22:00.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
+      "calmScore": 14
     },
     {
       "id": "hab-60712a48c2e6",
@@ -1487,38 +1857,19 @@
       "calmScore": 0
     },
     {
-      "id": "hab-c43e9f00add7",
-      "title": "Four arrested in separate incidents targeting Eisenkot coalition MK and minister",
-      "summary": "Two men were arrested on suspicion of threatening Yashar MK Yonatan Shalev and a third of assaulting him. In a separate incident, a man allegedly warned Public Security Minister Yair Golan he would soon get 'a bullet in the head'",
-      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-26/ty-article/.premium/three-arrested-after-threatening-assaulting-eisenkot-coalition-lawmaker/000001a2-b333-de81-a5e2-b33b70050000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-26T18:10:45.000Z",
-      "category": "Habitudes",
-      "country": "IL",
+      "id": "nou-4efcd0861eeb",
+      "title": "Foreign buyers snap up Japan companies at record pace in 2026",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-26T18:01:23.799Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "Middle East & Africa",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "middle-east"
+        "asia-economy"
       ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-b349-da8c-a9e3-fbff32180000/c2/c0/dea83b86481a83a86a9132b4f9f8/362191-2.jpg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5aadc35368ef",
-      "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
-      "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-      "source": "Le Monde",
-      "publishedAt": "2026-12-26T18:09:50.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/314e68c_upload-1-cfgmolza4emd-frame-977.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1647,24 +1998,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-1eddc922bc80",
-      "title": "Deux policiers interpellés à Bruxelles",
-      "summary": "Les deux agents interpellés ce samedi appartiendraient à la zone de police Bruxelles-Midi, selon les informations de Belga.",
-      "url": "https://www.lesoir.be/790411/article/2026-12-26/deux-policiers-interpelles-bruxelles",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-26T17:33:05.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2024/12/17/node_790411/33796363/public/2024/12/17/31326399.jpeg?itok=a1kV_s_M1798306394",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-658c3da8b6e0",
       "title": "La revente des cadeaux bat déjà son plein au lendemain de Noël, une pratique en vogue face à la baisse du pouvoir d'achat",
       "summary": "Comme chaque année, les plateformes de revente en ligne enregistrent un regain d’activité après Noël. La tendance se démocratise encore davantage dans la période actuelle où, inflation oblige, de nombreux consommateurs se servent des…",
@@ -1700,24 +2033,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-90c07f50abc5",
-      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-      "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-26T17:24:42.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-8d7df1751c0d",
       "title": "Fox Hunts Are a Contentious Post-Christmas Tradition in Britain",
       "summary": "",
@@ -1732,23 +2047,6 @@
         "middle-east"
       ],
       "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1926080.jpeg.webp?VersionId=wkqPE8PCEmeRjT1ytup.XZqJXx7V7GAS",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-1d8772abae44",
-      "title": "Two women killed in Riyadh as Yemen fighting escalates",
-      "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
-      "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-      "source": "DW World",
-      "publishedAt": "2026-12-26T17:20:00.000Z",
-      "category": "Habitudes",
-      "country": "DE",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -1911,24 +2209,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-affc989c261c",
-      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-      "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-26T16:50:08.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-e53829b9101d",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
@@ -1944,24 +2224,6 @@
       ],
       "calmMode": true,
       "calmScore": 14
-    },
-    {
-      "id": "hab-4ca972a439e9",
-      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail…",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-26T16:44:55.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=140&quality=85&auto=format&fit=max&s=fb83c6ec6e2564018a13dbe36d83ab0e",
-      "calmMode": true,
-      "calmScore": 0
     },
     {
       "id": "hab-cca09f63c081",
@@ -2016,24 +2278,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-d7592298cdc1",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city…",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-26T16:23:08.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-2ce46f1db299",
       "title": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave",
       "summary": "Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
@@ -2066,23 +2310,6 @@
         "africa"
       ],
       "imageUrl": "http://images.euronews.com/articles/stories/10/04/87/80/640x360_cmsv2_2cb4ea2d-57a9-58e4-ad56-38f825ccfc23-10048780.jpg?1798262486",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-8ca5215aa5f0",
-      "title": "Sun, fire and milpa: How Indigenous communities mark December in Mexico",
-      "summary": "From solstice celebrations to milpa prayers and Yoreme Niño Dios, Tracy L. Barnett walks us through just a few of the many December traditions in Indigenous Mexican cultures. The post Sun, fire and milpa: How Indigenous communities mark…",
-      "url": "https://mexiconewsdaily.com/culture/indigenous-mexico-december-traditions/",
-      "source": "Mexico News Daily",
-      "publishedAt": "2026-12-26T16:00:18.000Z",
-      "category": "Angles morts",
-      "country": "MX",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -2175,23 +2402,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-68d9beca4e5c",
-      "title": "Middle East LNG shipping recovers to 50% of precrisis level",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-26T15:30:18.976Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "hab-8f1bd55fc271",
       "title": "Journal. Anthologie 1914-1929",
       "summary": "Autrice précoce et toxicomane sans le sou, cette forte tête mourut en 1932, à 33 ans seulement. Et disparut des mémoires, avant qu’on ne retrouve ses carnets intimes dans un grenier, soixante-dix ans après. Ceux de 1914-1929 sont…",
@@ -2257,23 +2467,6 @@
       "region": "Food, Health & Wellness",
       "topics": [
         "health"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "nou-4efcd0861eeb",
-      "title": "Foreign buyers snap up Japan companies at record pace in 2026",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-26T15:05:18.976Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -2365,23 +2558,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-ae32c174b272",
-      "title": "NATO sounds out Japan on joint procurement pact for defense equipment",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-26T14:40:18.976Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "hab-6f4e916e9de5",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
@@ -2431,23 +2607,6 @@
         "africa"
       ],
       "imageUrl": "http://images.euronews.com/articles/stories/10/04/90/40/640x360_cmsv2_b5d2ab86-9f29-5101-8c6c-577db5c3eb66-10049040.jpg?1798284915",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "nou-b2f00c42c6b9",
-      "title": "Myanmar property boom at crossroads as construction delays sap confidence",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-26T14:15:18.976Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -2595,41 +2754,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-b9079fe4fbce",
-      "title": "Perspective: Another year, another chat with the man in the big red suit",
-      "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-      "source": "NPR News",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-f857fa77ef1c",
-      "title": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
-      "summary": "Iraq's Kataib Hezbollah militia said on Saturday that several of its members had been arrested by the government, with the group threatening to attack the US embassy in Baghdad. A security official confirmed the arrests to The National ,…",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
-      "source": "The National UAE",
-      "publishedAt": "2026-12-26T12:57:39.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/R3Q6RLT257S4XU4EXALI5DQHOI.jpg?auth=20ec847c4648b575fa9bb35829ff4611030981c3f969c5b6e74b7ee5f8733b1f&smart=true&width=7008&height=3944",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-c0e8f66ec0ec",
       "title": "Milei predicts 'inevitable end' to inflation in Argentina",
       "summary": "\"We are entering the most important year in our country's history,\" declares President in Christmas message. Leer más",
@@ -2666,24 +2790,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-d3c871f6662c",
-      "title": "National Artist for Music Alfredo Buenaventura dies at 98",
-      "summary": "The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists",
-      "url": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
-      "source": "Rappler",
-      "publishedAt": "2026-12-26T12:36:48.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://www.rappler.com/tachyon/2026/09/national-artists-2026.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-bd649eb1ade1",
       "title": "Hero of 2026: André Janones",
       "summary": "The staff of Mother Jones is, once again, rounding up the heroes and monsters of the past year. This is a non-exhaustive and totally subjective list, giving our team a chance to write about something that brought joy, discontent, or…",
@@ -2699,40 +2805,6 @@
       ],
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-f7e9e3b3c6ea",
-      "title": "Hero of 2026: Resale Platforms",
-      "summary": "The staff of Mother Jones is, once again, rounding up the heroes and monsters of the past year. This is a non-exhaustive and totally subjective list, giving our team a chance to write about something that brought joy, discontent, or…",
-      "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-resale-platforms/",
-      "source": "Mother Jones",
-      "publishedAt": "2026-12-26T12:30:00.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "politics"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-7b821dfd3f3c",
-      "title": "Harry Potter : où revoir la saga des films en France avant la série HBO ?",
-      "summary": "La série Harry Potter de HBO arrive ce vendredi 25 décembre à 9 heures sur HBO Max, avec ses deux premiers épisodes. Pour un marathon complet ou pour comparer les films à la nouvelle adaptation, les huit longs-métrages sont disponibles en…",
-      "url": "https://www.numerama.com/pop-culture/2407329-harry-potter-ou-revoir-la-saga-des-film-en-france-avant-la-serie-hbo.html",
-      "source": "Numerama",
-      "publishedAt": "2026-12-26T12:24:00.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Tech, Science & Sobriety",
-      "topics": [
-        "tech"
-      ],
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "hab-1068bb96a60f",
@@ -2753,23 +2825,6 @@
       "calmScore": 14
     },
     {
-      "id": "hab-716ce592e32c",
-      "title": "Sarah Geronimo, Matteo Guidicelli celebrate first Christmas as parents",
-      "summary": "The couple shares their first Christmas photos with their newborn",
-      "url": "https://www.rappler.com/people/sarah-geronimo-matteo-guidicelli-celebrate-first-christmas-parents/",
-      "source": "Rappler",
-      "publishedAt": "2026-12-26T12:06:06.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-3ef9ec0c4345",
       "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
@@ -2784,23 +2839,6 @@
         "diplomacy"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-News-Dubai-Aid-Hub-04.jpg/image560x340cropped.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-0b799f0a4b02",
-      "title": "Boko Haram attack kills dozens of Chadian soldiers",
-      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-      "source": "NPR News",
-      "publishedAt": "2026-12-26T11:32:03.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -2859,24 +2897,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-4fde054d6ec5",
-      "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
-      "summary": "Two more oil tankers caught fire on Friday night after hitting mines in the waters west of the Strait of Hormuz, according to the navy of Iran's revolutionary guards.",
-      "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
-      "source": "Africanews",
-      "publishedAt": "2026-12-26T10:42:39.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "http://images.euronews.com/articles/stories/10/04/87/82/640x360_cmsv2_4254b5d5-2ab0-51b8-97db-235dcc93f1cf-10048782.jpg?1798262901",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "nou-9abfc8566de4",
       "title": "The best hotels of 2026",
       "summary": "The latest in our series of 2026 reviews looks at the most popular and striking hotels we published this year, from a hotel embedded into a Greek cliffside to rammed-earth villas on a remote Japanese island. The post The best hotels of…",
@@ -2891,24 +2911,6 @@
         "design-architecture"
       ],
       "imageUrl": "https://static-2026.dezeen.com/uploads/2026/04/not-a-hotel-setouchi-big-architecture-hotels-villas-japan-rammed-earth_dezeen_2364_sq2-411x411.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-63d1203d2ea3",
-      "title": "DOTr investigates holiday fare surges on ride-hailing apps",
-      "summary": "To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services",
-      "url": "https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/",
-      "source": "Rappler",
-      "publishedAt": "2026-12-26T09:25:02.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://www.rappler.com/tachyon/2026/03/tnvs-dswd-cash-assistance-oil-price-hike-march-24-2026-007-scaled.jpg",
       "calmMode": true,
       "calmScore": 0
     },
