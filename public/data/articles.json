@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:45:25.844Z",
+  "generatedAt": "2027-01-01T01:16:07.457Z",
   "maxArticles": 300,
   "totalArticles": 300,
   "articles": [
@@ -9,7 +9,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
       "source": "Vogue",
-      "publishedAt": "2026-12-31T19:43:45.000Z",
+      "publishedAt": "2027-01-01T01:14:44.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -27,7 +27,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
       "source": "Vogue",
-      "publishedAt": "2026-12-31T19:43:45.000Z",
+      "publishedAt": "2027-01-01T01:14:44.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -40,47 +40,12 @@
       "calmScore": 0
     },
     {
-      "id": "hab-026b277367fa",
-      "title": "Le Nouvel An perturbé : des feux d’artifice annulés",
-      "summary": "La nuit de Saint-Sylvestre s’annonce sous surveillance renforcée, avec plus de 3.000 policiers mobilisés. Par prévention, plusieurs feux d’artifice ont été annulés à cause des conditions météorologiques.",
-      "url": "https://www.lesoir.be/791138/article/2026-12-31/le-nouvel-perturbe-des-feux-dartifice-annules",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-31T19:42:58.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/31/node_791138/33958241/public/2026/12/31/122740236.jpeg?itok=n9Cuu-671798746213",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-6711cd224941",
-      "title": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
-      "summary": "Iran warns it is 'locked and loaded' as US weighs renewed attacks Submitted by MEE staff on Thu, 12/31/2026 - 17:29 A New York Times report indicates that while Israel initiated the war earlier this year, Trump is now the one taking the…",
-      "url": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-31T19:42:23.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-e23d7c51a758",
-      "title": "N. Korean leader's goodwill toward Trump signals little change in nuclear stance: experts",
-      "summary": "WASHINGTON — North Korean leader Kim Jong-un's latest expression of goodwill toward U.S. President Donald Trump signals little change in Pyongyang's stance on its nuclear weapons program, experts said. Kim said he still had \"good…",
-      "url": "https://www.koreatimes.co.kr/world/20270101/n-korean-leaders-goodwill-toward-trump-signals-little-change-in-nuclear-stance-experts",
+      "id": "hab-7fad599b6abf",
+      "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+      "summary": "President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist Party and that free…",
+      "url": "https://www.koreatimes.co.kr/world/20270101/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law",
       "source": "Korea Times",
-      "publishedAt": "2026-12-31T19:42:02.000Z",
+      "publishedAt": "2027-01-01T01:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -88,17 +53,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/1882ee1e-a87d-4261-88da-368e026f118f.jpg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/3f8a44cb-7d93-47dc-bcf8-3a70d9295d9a.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-757614b7ccdf",
-      "title": "Trump hits refined copper imports with 15% tariff",
-      "summary": "U.S. President Donald Trump imposed a 15 percent tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United…",
-      "url": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff",
+      "id": "hab-3b89fd093754",
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "summary": "WASHINGTON — President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets.…",
+      "url": "https://www.koreatimes.co.kr/world/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move",
       "source": "Korea Times",
-      "publishedAt": "2026-12-31T19:42:02.000Z",
+      "publishedAt": "2027-01-01T01:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -106,17 +71,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/77ee372f-da54-46cc-bd23-3300fd367a2d.jpg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/a46f4907-19ed-4cff-ba15-9e2e9bf350db.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-69297b8582c3",
-      "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-      "summary": "Gold was on track to post its worst annual loss in more than a decade despite gaining on Thursday, as persistent inflation stemming from the Middle East war fuelled expectations of tighter monetary policy, weighing on prospects for a…",
-      "url": "https://www.koreatimes.co.kr/world/20270101/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013",
+      "id": "hab-fb14ec62ea64",
+      "title": "Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+      "summary": "South Korea's exports more than doubled from a year earlier to a new record monthly high of $141.3 billion in December, driven by a surge in chip shipments, data showed Friday. Semiconductor exports jumped 258 percent on-year to $74.45…",
+      "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
       "source": "Korea Times",
-      "publishedAt": "2026-12-31T19:42:02.000Z",
+      "publishedAt": "2027-01-01T01:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -124,17 +89,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/b7a4cddc-c923-43fa-b6f0-651c2c497709.jpg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/33c3d406-b153-4ec7-b4d2-cf608ae16b4e.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-58f599d191f1",
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-      "summary": "WASHINGTON — U.S. intelligence assessments do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States, three people familiar with the findings told Reuters. Speaking to…",
-      "url": "https://www.koreatimes.co.kr/world/20270101/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say",
+      "id": "hab-0ad63ef7bb51",
+      "title": "FTC chief vows to foster fair market environment to narrow disparities",
+      "summary": "The head of South Korea's antitrust watchdog on Friday stressed the need to create a fair market environment to narrow persistent disparities among businesses while addressing the dual structure of the labor market. Ju Biung-ghi,…",
+      "url": "https://www.koreatimes.co.kr/economy/20270101/ftc-chief-vows-to-foster-fair-market-environment-to-narrow-disparities",
       "source": "Korea Times",
-      "publishedAt": "2026-12-31T19:42:02.000Z",
+      "publishedAt": "2027-01-01T01:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -142,35 +107,53 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/51e7553f-a7be-4689-abf6-72c7bbb0efb0.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6ceec07c82e1",
-      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
-      "summary": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
-      "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T19:33:34.000Z",
-      "category": "Habitudes",
-      "country": "IN",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "india"
-      ],
-      "imageUrl": "https://th-i.thgim.com/public/business/Economy/5qdjyf/article32252114.ece/alternates/LANDSCAPE_1200/PCMODY",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/01/36e21b15-1560-44a6-9e39-80a1571af37d.jpg",
       "calmMode": true,
       "calmScore": 14
     },
     {
-      "id": "hab-5bd5b32869e6",
-      "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-      "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+      "id": "hab-80cd7a301e58",
+      "title": "L’année 2027 arrive en Europe",
+      "summary": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
+      "url": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
+      "source": "Radio-Canada",
+      "publishedAt": "2027-01-01T01:10:38.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paris-nouvel-an-61571.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-12619ab5edbb",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T01:08:55.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-81767b97fb14",
+      "title": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
+      "summary": "The acquisition involved the purchase of L&T’s entire equity stake for ₹1,461.47 crore and the proposed refinancing of outstanding debt amounting to ₹13,538.53 crore — details yet to be made public",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
       "source": "The Hindu",
-      "publishedAt": "2026-12-31T19:30:32.000Z",
+      "publishedAt": "2027-01-01T01:06:57.000Z",
       "category": "Habitudes",
       "country": "IN",
       "language": "en",
@@ -178,17 +161,71 @@
       "topics": [
         "india"
       ],
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "J&K avalanche Live: 31 people dead, 25 missing; rescue efforts continue in Gurez"
+      "imageUrl": "https://th-i.thgim.com/public/incoming/v0dzb0/article71876301.ece/alternates/LANDSCAPE_1200/Eight-years-onGIEF7PLM9.4.jpg.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-fee2e879f336",
+      "title": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
+      "summary": "From brick kilns and construction sites to makeshift labour camps, bonded workers in Telangana are being rescued from years of exploitation. But the numbers tell a complicated story: of the 357 workers rescued between 2023 and 2026, only…",
+      "url": "https://www.thehindu.com/news/national/telangana/the-crisis-of-bonded-labour-in-telangana-breaking-free-falling-through-the-cracks/article71877826.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T01:05:03.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "imageUrl": "https://th-i.thgim.com/public/incoming/kkv3wq/article71877850.ece/alternates/LANDSCAPE_1200/Spot.jpg",
+      "calmMode": true,
+      "calmScore": 24
+    },
+    {
+      "id": "hab-01c51d89e696",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-01T01:02:27.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-83d62cd46421",
+      "title": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
+      "summary": "Weight rooms echo with piped-in rock 'n' roll and aerobics classes throb with picked-by-the-instructor club music, but research points to extra psychological and physiological effects when the person exercising sets their own playlist.",
+      "url": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T00:51:15.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2018-06-11T100239Z_1680106077_RC153A6180E0_RTRMADP_3_USA-HEALTHCARE-EMPLOYERS-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 0
     },
     {
       "id": "hab-a1144903df6a",
       "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
-      "summary": "",
+      "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
       "url": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
       "source": "The Hindu",
-      "publishedAt": "2026-12-31T19:27:34.000Z",
+      "publishedAt": "2027-01-01T00:43:52.000Z",
       "category": "Habitudes",
       "country": "IN",
       "language": "en",
@@ -201,30 +238,30 @@
       "calmScore": 0
     },
     {
-      "id": "hab-8003b31b5dfb",
-      "title": "Post-custody program for women aims to tackle 'dirty little secret'",
-      "summary": "Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.",
-      "url": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-31T19:26:47.000Z",
+      "id": "hab-5a8645fa8168",
+      "title": "Daily Cartoon, January 1, 2027",
+      "summary": "",
+      "url": "https://www.haaretz.com/opinion/daily-cartoon/2027-01-01/ty-article-opinion/daily-cartoon-january-1-2027/000001a2-ceaf-de77-a7e7-febf77030000",
+      "source": "Haaretz",
+      "publishedAt": "2027-01-01T00:40:28.000Z",
       "category": "Habitudes",
-      "country": "AU",
+      "country": "IL",
       "language": "en",
-      "region": "Asia-Pacific & Latin America",
+      "region": "Middle East & Africa",
       "topics": [
-        "oceania"
+        "middle-east"
       ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/13a3eff2c956c0b50b73fa1c25e17e98?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485",
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-ceb0-d304-a5e7-fff72ca40001/b0/d3/589643f44d66b207305cc816036b/cartoon.jpg?width=108&height=81",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-c916f88caf26",
-      "title": "Le monde célèbre l’arrivée de 2027",
-      "summary": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
-      "url": "https://ici.radio-canada.ca/info/en-direct/1014773/nouvel-an-2027",
+      "id": "hab-1b27c94ca88a",
+      "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
+      "summary": "La trêve était entrée en vigueur mercredi pour l'arrivée de la nouvelle année.",
+      "url": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
       "source": "Radio-Canada",
-      "publishedAt": "2026-12-31T19:25:29.000Z",
+      "publishedAt": "2027-01-01T00:35:41.000Z",
       "category": "Habitudes",
       "country": "CA",
       "language": "fr",
@@ -232,17 +269,35 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-yogyakarta-prambanan-indonesie.jpg",
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-ae927fa7a453",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "id": "hab-f36d757d07e9",
+      "title": "Iran Accused of Equipping Hezbollah to Shoot Down Israeli Civilian Aircraft",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5359081",
+      "source": "Asharq Al-Awsat",
+      "publishedAt": "2027-01-01T00:34:09.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1932101_0.jpeg.webp?VersionId=_28TIb2mbmbn0YWE05XRilpEeDioEJkK",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ffb43c8841ba",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "summary": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T19:25:01.000Z",
+      "publishedAt": "2027-01-01T00:32:37.000Z",
       "category": "Habitudes",
       "country": "QA",
       "language": "en",
@@ -254,12 +309,156 @@
       "calmScore": 0
     },
     {
-      "id": "hab-92a037d24ee8",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "id": "ang-57e4a7fe443c",
+      "title": "Mongabay’s most-read Australia stories of 2026",
+      "summary": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as highlighting conservation efforts led by First…",
+      "url": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+      "source": "Mongabay",
+      "publishedAt": "2027-01-01T00:30:06.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Science, Nature & Climate",
+      "topics": [
+        "biodiversity"
+      ],
+      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061207/Little-Pygmy-Possum-Cercartetus-lepidus-1-768x512.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-496206fb8ad1",
+      "title": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
+      "summary": "Donald Trump a annoncé mercredi 30 décembre 2026 des droits de douane en deux vagues, qui commenceront à entrer en vigueur le 1er janvier, concernant les importations de cuivre raffiné aux États-Unis. Depuis l'annonce, les cours du cuivre…",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
+      "source": "RFI Monde",
+      "publishedAt": "2027-01-01T00:29:37.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/070561b8-0577-11f2-a1cd-dda51d11c6f2/w:1024/p:16x9/AFP-20261230-E3M637Z-v1-HighRes-UsPoliticsDiplomacyTrump.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-cc691f2a7f88",
+      "title": "Nouvel An à Bruxelles: 50.000 personnes assistent au feu d’artifice, des pompiers agressés",
+      "summary": "Une équipe d’ambulanciers a été agressée en intervention dans la capitale tandis qu’une autopompe des pompiers a été la cible de tirs de feux d’artifice lors des célébrations du passage à 2027.",
+      "url": "https://www.lesoir.be/791147/article/2027-01-01/nouvel-bruxelles-50000-personnes-assistent-au-feu-dartifice-des-pompiers",
+      "source": "Le Soir",
+      "publishedAt": "2027-01-01T00:23:35.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/01/node_791147/33958492/public/2027/01/01/122772018.jpeg?itok=xTbzmcee1798763272",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2750d42e4ecc",
+      "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+      "summary": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de la…",
+      "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
+      "source": "RFI Afrique",
+      "publishedAt": "2027-01-01T00:22:40.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-b7d76ebb83d5",
+      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+      "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T00:22:07.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T112637Z_1760597681_RC2YIPALSU57_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x576.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-b68a2cd63c54",
+      "title": "Four men in custody over alleged New Year's assault at Devonport",
+      "summary": "Four men are in police custody after a man was allegedly assaulted in one of several incidents under investigation after a night of revelry on New Year's Eve.",
+      "url": "https://www.abc.net.au/news/2027-01-01/tas-nye-assault-leaves-man-in-serious-condition-0101/107549376",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-01T00:21:12.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/7cada614561f50f268ea6cc3b4e88c9d?impolicy=wcms_crop_resize&cropH=1361&cropW=2420&xPos=0&yPos=6&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-b2091779c383",
+      "title": "Railways (Amendment) Act gets presidential assent",
+      "summary": "The law provides a legal framework for construction, operation, maintenance, financing, safety and dispute resolution of high-speed railway systems and punishment for damaging railway property",
+      "url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-01T00:20:40.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "imageUrl": "https://th-i.thgim.com/public/incoming/bjtq4f/article71877862.ece/alternates/LANDSCAPE_1200/20261231244L.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-0a78ccd06d24",
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-01T00:19:54.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-8362b062bdfd",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T19:24:50.000Z",
+      "publishedAt": "2027-01-01T00:17:15.000Z",
       "category": "Habitudes",
       "country": "QA",
       "language": "en",
@@ -271,12 +470,651 @@
       "calmScore": 0
     },
     {
-      "id": "hab-da838d2c07b2",
-      "title": "As threatened, Trump imposes 15% tariff on another category of copper imports",
-      "summary": "The administration had already imposed 50-per-cent levies on copper products such as pipes and wire",
-      "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-imposes-15-per-cent-tariff-on-another-copper-category/",
+      "id": "hab-a54b6275cfe4",
+      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+      "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T00:16:17.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e73b9ea1660d",
+      "title": "Law Creating 'Smoke-free Generation' Enters Into Force in UK",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5359078",
+      "source": "Asharq Al-Awsat",
+      "publishedAt": "2027-01-01T00:15:12.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1932098_0.jpeg.webp?VersionId=XcVPJ5Bn7RxYsEJezqGc0gE6NR0jkqdS",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-572bec513085",
+      "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
+      "summary": "Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military base on Monday.",
+      "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T00:11:59.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2022-11-23T165230Z_1410419989_RC29NX9XSXR3_RTRMADP_3_CUBA-ELECTIONS-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-d761c411b4bb",
+      "title": "Breaking: Victorian authorities to investigate Jarman Impey's death on Murray River",
+      "summary": "The 31-year-old Hawthorn Football Club player went missing after his boat capsized on Monday on the Murray River at Moama.",
+      "url": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-01T00:10:05.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/c7e39163cc4104481628b8685f818a3e?impolicy=wcms_crop_resize&cropH=743&cropW=1320&xPos=0&yPos=329&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 24
+    },
+    {
+      "id": "hab-d52dc4c45e5d",
+      "title": "Danes brave icy North Sea for New Year’s Eve swim",
+      "summary": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T00:06:57.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-107819f808a7",
+      "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+      "summary": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own.",
+      "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T00:06:35.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T022721Z_481490956_RC22QOAKX91X_RTRMADP_3_APEC-SUMMIT-CEO-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a0d7d7338cec",
+      "title": "Trump Boosts Tariff on Autos from Canada to 35% from 25%",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5359067",
+      "source": "Asharq Al-Awsat",
+      "publishedAt": "2027-01-01T00:03:28.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1932095_0.jpeg.webp?VersionId=74v.j2csOdufQg7Xe4OgXHIUn0dJhbQS",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6b7b0880e368",
+      "title": "Community garden digs deep to ease cost-of-living pressures",
+      "summary": "At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it",
+      "url": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-01T00:01:53.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/0162f7291bf42108553137eec6026f69?impolicy=wcms_crop_resize&cropH=2583&cropW=4592&xPos=0&yPos=0&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-45886e1c4b83",
+      "title": "New Traitors contestants include professional poker player and wrestler",
+      "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series…",
+      "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-01T00:01:04.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/205439783c293852da92c0e1654c1c214be40756/637_0_3010_2410/master/3010.jpg?width=140&quality=85&auto=format&fit=max&s=da34d777c109910ccab5b151161cef0c",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-fcb250f73892",
+      "title": "Cartoon for January 1, 2027",
+      "summary": "",
+      "url": "https://www.thenationalnews.com/opinion/cartoon/2027/01/01/new-year-2027-hope/",
+      "source": "The National UAE",
+      "publishedAt": "2027-01-01T00:01:00.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/OZVXEA54CNHIXDREOTWTZGCVZ4.jpg?auth=c0fb5e5d5e86b904a16ca609551021339e364c48a69e38559f3f4883ee23300f&smart=true&width=2242&height=1311",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-0ab865738300",
+      "title": "RDC: nouveau bilan des inondations, le gouvernement prépare une deuxième phase d’assistance",
+      "summary": "À Kinshasa, capitale de la République démocratique du Congo (RDC), les inondations continuent de semer la mort et de laisser des familles dans l’angoisse. Le bilan s’alourdit : 123 morts, huit disparus. Face à cette tragédie, le…",
+      "url": "https://www.rfi.fr/fr/afrique/20261231-rdc-nouveau-bilan-des-inondations-le-gouvernement-pr%C3%A9pare-une-deuxi%C3%A8me-phase-d-assistance",
+      "source": "RFI Afrique",
+      "publishedAt": "2026-12-31T23:59:21.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/ce1f19b2-00b1-11f2-927d-b345180e84f4/w:1024/p:16x9/AP26359547811939.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "ang-1d0c8740a466",
+      "title": "Yemeni government forces renew amnesty offer for Houthi defectors",
+      "summary": "Yemeni government forces renew amnesty offer for Houthi defectors Yemeni government forces have renewed their September call on Houthi fighters to abandon the group amid intense fighting in Taiz governorate. The spokesperson of the…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-31T23:58:09.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-8320a58ff2ff",
+      "title": "Real Madrid Forward Endrick Has a Left Foot Fracture and Will Undergo Surgery",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5359065",
+      "source": "Asharq Al-Awsat",
+      "publishedAt": "2026-12-31T23:54:38.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1932092_0.jpeg.webp?VersionId=Xh3GMJGv9YWFb.ZeSxIUO1wWf8t2QPzV",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-254e2c4bf465",
+      "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+      "summary": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis de conduire.",
+      "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-31T23:53:06.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/5f48beda-056b-11f2-8586-dda51d11c6f2/w:1024/p:16x9/AP26364311227898.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ba1a27de0c2c",
+      "title": "Les grands disparus canadiens de 2026",
+      "summary": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
+      "url": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
+      "source": "Radio-Canada",
+      "publishedAt": "2026-12-31T23:51:36.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-5de9dbd589de",
+      "title": "Twice’s Tzuyu officially leaves JYP Entertainment",
+      "summary": "The Taiwanese singer is now the fourth member of Twice to officially leave the South Korean agency.",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/tzuyu-officially-leaves-jyp-6745161",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-31T23:50:44.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--V46eXFhM--/c_crop,h_843,w_1500,x_0,y_188/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/01/16179.jpg?itok=FmqsOsa7",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-83514a694b99",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T23:49:15.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-c01732c4841d",
+      "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+      "summary": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+      "source": "Le Monde",
+      "publishedAt": "2026-12-31T23:41:17.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/31/107/0/6278/3139/644/322/60/0/88da5c0_ftp-1-smnlwsia6yru-afp-e3qw3r6.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3889065ce607",
+      "title": "Struggling to keep your New Year’s resolutions? Try these 4 approaches",
+      "summary": "From setting annual themes to finding ways to stay accountable, four Singaporeans share how they approach their goals, while a wellness coach explains how these strategies can help.",
+      "url": "https://www.channelnewsasia.com/lifestyle/wellness/how-new-year-resolutions-6608391",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-31T23:38:18.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--q5xN-Hgn--/c_crop,h_1125,w_2000,x_0,y_95/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/07/new_year_resolututions_istock.jpg?itok=TJainhDZ",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e42ae0536f34",
+      "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+      "summary": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays…",
+      "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-31T23:35:20.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/d97c5e20-0564-11f2-b0c6-c96e65c7c051/w:1024/p:16x9/AP26365754520671.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1f426c5a14c8",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis…",
+      "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "source": "The Guardian World",
+      "publishedAt": "2026-12-31T23:30:03.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-12442ece4013",
+      "title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
+      "summary": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees Iran will host a regional summit in Tehran next week, Iran’s foreign ministry spokesman Esmaeil Baghaei said on Friday. The foreign ministers of Qatar,…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-31T23:29:15.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-b22a731ea40d",
+      "title": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+      "summary": "Les 300 premiers soldats ivoiriens sont arrivés en Haïti pour renforcer la Force de répression des gangs. Cette mission multinationale autorisée par le Conseil de sécurité de l'ONU en Haïti. En tout, ce sont 700 militaires ivoiriens qui…",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s",
+      "source": "RFI Monde",
+      "publishedAt": "2026-12-31T23:27:47.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/ac7b2846-031d-11f2-8e40-93f4f5b28d02/w:1024/p:16x9/AFP-20251017-796H69E-v1-MidRes-IcoastBurkinaUnrest.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2be4219389db",
+      "title": "Produits africains et fêtes de fin d'année: les dattes du Maghreb s'adaptent pour s'exporter toute l'année [5/5]",
+      "summary": "Rondes, sucrées, séchées ou fourrées à la pâte d'amande, il y a des dattes pour tous les goûts. Longtemps associées à la consommation pendant le Ramadan, les dattes d'Afrique du Nord ont désormais trouvé leur place sur les tables des…",
+      "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261231-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-les-dattes-du-maghreb-s-adaptent-pour-s-exporter-toute-l-ann%C3%A9e-5-5",
+      "source": "RFI Afrique",
+      "publishedAt": "2026-12-31T23:23:43.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/4c7f00e4-15f3-11ea-ade7-005056a99247/w:1024/p:16x9/bionoor_dattes_images_001_0.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-62b8283cfcb6",
+      "title": "1996 cabinet records show NT grappling with same issues as today",
+      "summary": "Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.",
+      "url": "https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134",
+      "source": "ABC News Australia",
+      "publishedAt": "2026-12-31T23:18:27.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/cb8440f2c7eff176e01986d205fcf0d3?impolicy=wcms_crop_resize&cropH=269&cropW=479&xPos=0&yPos=9&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6d214b077536",
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR News",
+      "publishedAt": "2026-12-31T23:16:36.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-ce79c13e3b7f",
+      "title": "Global Jewish population reaches 15.9 million in 2026, study finds",
+      "summary": "A broader count of people eligible under Israel's Law of Return, including those who do not identify as Jewish, puts the number at 24.78 million – far above the study's 'core Jewish population'",
+      "url": "https://www.haaretz.com/jewish/2027-01-01/ty-article/.premium/global-jewish-population-reaches-15-9-million-in-2026-study-finds/000001a2-ccdb-d607-a7ff-fedf592c0000",
+      "source": "Haaretz",
+      "publishedAt": "2026-12-31T23:13:02.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-ce5e-dc56-a5ef-df7ff3d60001/b8/49/795eeae140028552aa6a92e3e5ef/screenshot-2026-12-31-at-15-10-48.png?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e02164be12b3",
+      "title": "Le Canadien finit 2026 en beauté en l’emportant face au Lightning",
+      "summary": "Cole Caufield et Lane Hutson ont amassé chacun un but et une aide lors de la partie.",
+      "url": "https://www.ledevoir.com/sports/1035773/canadien-finit-2026-beaute-emportant-face-lightning",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-31T23:04:00.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-46902e80cdfd",
+      "title": "Les prix du pétrole ont bondi de plus de 40 % en 2026",
+      "summary": "La mise à contribution des stocks stratégiques de pétrole, entre autres, a permis au marché mondial de tenir.",
+      "url": "https://ici.radio-canada.ca/article/info/2310718/prix-petrole-plus-40-pour-cent-2026",
+      "source": "Radio-Canada",
+      "publishedAt": "2026-12-31T22:59:14.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/augmentation-prix-petrole-guerre-etats-unis-iran-detroit-ormuz--72957.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1c98c23281a9",
+      "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+      "summary": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+      "source": "Le Monde",
+      "publishedAt": "2026-12-31T22:54:56.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG",
+      "calmMode": false,
+      "calmScore": 28,
+      "calmTitle": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois"
+    },
+    {
+      "id": "ang-5a0ad237cfbb",
+      "title": "Palestinian US citizen detained by Israel begins hunger strike, family says",
+      "summary": "Palestinian US citizen detained by Israel begins hunger strike, family says A Palestinian American detained by Israel has begun a hunger strike to demand his immediate release and faces a 4 January hearing before an Israeli military…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-us-citizen-detained-israel-begins-hunger-strike-family-says",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-31T22:54:43.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1b8643bfda86",
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR News",
+      "publishedAt": "2026-12-31T22:52:55.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-1a849895890c",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "source": "NPR News",
+      "publishedAt": "2026-12-31T22:50:49.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-7e102d047ebb",
+      "title": "Santé Canada enquête sur une plainte concernant le masque facial LED «Shark CryoGlow»",
+      "summary": "Les masques LED utilisent des lumières rouges, bleues et infrarouges pour traiter certains problèmes de peau.",
+      "url": "https://www.ledevoir.com/actualites/sante/1035770/sante-canada-enquete-plainte-concernant-masque-facial-led-shark-cryoglow",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-31T22:11:39.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-b71c639b32a6",
+      "title": "Anything but a war of attrition",
+      "summary": "Israel must set limited goals for any new campaign against Iran and agree with Washington on how to end the war before it begins",
+      "url": "https://www.haaretz.com/opinion/2027-01-01/ty-article-opinion/.premium/anything-but-a-war-of-attrition/000001a2-cd8b-dc56-a5ef-dfbb885c0000",
+      "source": "Haaretz",
+      "publishedAt": "2026-12-31T22:09:08.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-cd9e-d607-a7ff-ff9fff8f0000/4f/0a/10cf7718486a9aba508c264e7d1f/67624215.JPG?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-21b867536998",
+      "title": "US Exim Bank reauthorised for 5 years with critical minerals in focus",
+      "summary": "The US Export-Import Bank has been reauthorised for five years after President Donald Trump signed a bill into law that also prevents him and his family from profiting off any transactions. The law, signed on Wednesday, keeps the Exim…",
+      "url": "https://www.thenationalnews.com/news/us/2026/12/31/us-exim-bank-reauthorised-for-5-years-with-critical-minerals-in-focus/",
+      "source": "The National UAE",
+      "publishedAt": "2026-12-31T22:06:48.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/QCOYWWSMJ6FLVAYGWXSKTMUJJA.jpg?auth=cbd0a3ff5ccb64483465d02cbc2e47ff91f7bff5e8749d38fcccd31be38bbfba&smart=true&width=4000&height=2667",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e49435c178ab",
+      "title": "Cuba signals potential for dialogue, increases military presence in Havana after U.S. strikes",
+      "summary": "U.S. escalated its pressure campaign on Cuba Monday, launching air strikes on a naval shipyard in Cuba’s capital",
+      "url": "https://www.theglobeandmail.com/world/article-cuban-military-presence-havana-days-after-us-strikes/",
       "source": "The Globe and Mail",
-      "publishedAt": "2026-12-31T19:24:14.000Z",
+      "publishedAt": "2026-12-31T22:05:52.000Z",
       "category": "Habitudes",
       "country": "CA",
       "language": "en",
@@ -284,17 +1122,494 @@
       "topics": [
         "world"
       ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/PX4Z7UNOABEQZJDQ5HTKQPAXYA.JPG?auth=eb0f4ff3fc011ecd0ade44970f71ba98680c1de5e43b97f1eec146b1225d5ea6&smart=true&width=4000&height=2667",
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/4AFBU5GSRFHBBEMH2ZYNGNOGCA.jpg?auth=938d327cd4a99f2f30fbbf67381e929eec39d7830b84729b0e3408877fa6f14a&smart=true&width=6301&height=4201",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-1551d5d00b8c",
+      "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+      "summary": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+      "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+      "source": "France 24 FR",
+      "publishedAt": "2026-12-31T22:05:03.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-e71c1f8e0250",
-      "title": "\"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux du Nouvel An",
+      "id": "hab-428708154677",
+      "title": "Where to drink in Tokyo: 9 cocktail bars worth adding to your next trip",
+      "summary": "At one bar, a bartender stirs cocktails with a juniper branch. At another, your drink arrives in a mechanical flower that blooms at the table.",
+      "url": "https://www.channelnewsasia.com/luxury/experiences/where-drink-tokyo-cocktail-bars-6737501",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-31T22:02:00.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--lCKesdi---/c_crop,h_543,w_966,x_11,y_195/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/26/hero-bar-benfiddich_punch-room.jpg?itok=JhPpZ-fy",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-063354b749fb",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T22:01:34.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9df1b067edb1",
+      "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+      "summary": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-31T22:01:31.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e9124e47694c",
+      "title": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing",
+      "summary": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
+      "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--3o7f5QiU--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2025/12/17/money_cash_singapore_dollar_bills.jpg?itok=6q32elkA",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-a3bd60a0bbde",
+      "title": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
+      "summary": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat The Saudi-led coalition said its forces have intercepted and destroyed a cruise missile, two drones and an explosive-laden boat launched by the…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
+      "source": "Middle East Eye",
+      "publishedAt": "2026-12-31T21:58:05.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-0ba19a75de77",
+      "title": "Israel's police chief has failed Arab citizens. He mustn't fail Tel Aviv too",
+      "summary": "Danny Levy has yet to curb crime in the Arab community. This Saturday night, he must protect both the right to protest and the residents of Tel Aviv",
+      "url": "https://www.haaretz.com/opinion/editorial/2026-12-31/ty-article-opinion/israels-police-chief-has-failed-arab-citizens-he-mustnt-fail-tel-aviv-too/000001a2-cdfc-d295-a7ef-dffd40230000",
+      "source": "Haaretz",
+      "publishedAt": "2026-12-31T21:56:08.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-b3e6-dba8-a5f6-bffed6b30000/02/ea/6cf6edef48c9a06e33f50db0a752/590955.jpg?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-fd3aad5eb779",
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to…",
+      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "source": "France 24 EN",
+      "publishedAt": "2026-12-31T21:51:20.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-332aca638c23",
+      "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+      "summary": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en…",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+      "source": "France 24 FR",
+      "publishedAt": "2026-12-31T21:46:37.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/2ecf5cea-0562-11f2-a8bc-c96e65c7c051/w:1024/p:16x9/capture-1e80242f-1.png",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-b4a61a380b94",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T21:46:27.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1b1832b9b516",
+      "title": "Tesla's Optimus Gen 3 Robots can play football against each other",
+      "summary": "Elon Musk 's Tesla spent the last moments of 2026 introducing the third generation of its Optimus humanoid robots - and they were playing football. In a video posted to social media, an Optimus engineer speaks about two of the robots the…",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/31/tesla-optimus-gen-3-robot-football-soccer/",
+      "source": "The National UAE",
+      "publishedAt": "2026-12-31T21:35:30.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/JA6I7JRJBRG6LEOO62PILU5INM.png?auth=cc637c08fd78680f3eba475a806203e07f1efd9f721c01dc6dbc7a10a2584320&smart=true&width=1588&height=892",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a69a7a749d0d",
+      "title": "Le monde accueille 2027 entre espoir et incertitudes",
+      "summary": "Le prix du carburant, l’intelligence artificielle, la crise climatique et les conflits ont marqué l’année 2026.",
+      "url": "https://www.ledevoir.com/monde/1035767/monde-accueille-2027-entre-espoir-incertitudes",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-31T21:29:59.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-8b43bc14c949",
+      "title": "Mexico is set to miss its 2026 tax target despite higher revenue",
+      "summary": "A surge in revenue from IVA, Mexico's value-added sales tax, helped offset weaker income tax and fuel tax collection through November. The post Mexico is set to miss its 2026 tax target despite higher revenue appeared first on Mexico News…",
+      "url": "https://mexiconewsdaily.com/business/mexico-tax-revenue-2026-grows-but-misses-target/",
+      "source": "Mexico News Daily",
+      "publishedAt": "2026-12-31T21:26:03.000Z",
+      "category": "Angles morts",
+      "country": "MX",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "latin-america"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6a0255e1c958",
+      "title": "US dollar posts best year in more than a decade",
+      "summary": "The US dollar closed out its best year in more than a decade, and the yield on the 10-year Treasury ended the year above 5 per cent for the first time since 2001, as traders assessed the likelihood of further interest rate increases from…",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/",
+      "source": "The National UAE",
+      "publishedAt": "2026-12-31T21:15:06.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/XRQKRPY3T73MHJ7ML6GKH5235E.jpg?auth=fac8a26dc996cba23a2f722462e93fc75ba6853544b35a740c468672a0fbd17e&smart=true&width=4000&height=2667",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-aef7ca159abe",
+      "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+      "summary": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+      "source": "France 24 FR",
+      "publishedAt": "2026-12-31T21:12:12.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3292800d1f7f",
+      "title": "Pays-Bas : un mort dans un accident lié à des feux d’artifice",
+      "summary": "L’identité de la victime n’a pas encore été révélée.",
+      "url": "https://www.lesoir.be/791143/article/2026-12-31/pays-bas-un-mort-dans-un-accident-lie-des-feux-dartifice",
+      "source": "Le Soir",
+      "publishedAt": "2026-12-31T21:07:19.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2023/11/18/node_791143/33853292/public/2023/11/18/8249120.jpeg?itok=5YPCNqfp1798751254",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-86526bcf3561",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+      "source": "DW World",
+      "publishedAt": "2026-12-31T21:01:00.000Z",
+      "category": "Habitudes",
+      "country": "DE",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2600ef2bd8b3",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T20:56:54.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "Tech, Science & Sobriety",
+      "topics": [
+        "cybersecurity"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-43607d445c29",
+      "title": "En images – De Sydney à Dubaï en passant par Pyongyang, le monde est entré dans l’année 2027",
+      "summary": "L’Asie a déjà basculé dans la nouvelle année. Le tour des célébrations dans quelques villes",
+      "url": "https://www.letemps.ch/monde/asie-oceanie/en-images-de-sydney-a-dubai-en-passant-par-pyongyang-le-monde-est-entre-dans-l-annee-2027",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-31T20:51:08.000Z",
+      "category": "Habitudes",
+      "country": "CH",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-e79c6225b619",
+      "title": "Rwanda defies Trump peace deal by sending 2,700 troops into Congo, UN says",
+      "summary": "Soldiers are supporting rebel militia formerly known as M23, even operating on the front lines in M23 uniforms",
+      "url": "https://www.theglobeandmail.com/world/article-rwanda-troops-congo-trump-peace-deal/",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-31T20:50:32.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/NUJ7MLXRNVB6TPMQK3OWQFER2Q.jpg?auth=93cc55c29f50e2d8fa8340453f52db7524fdeba604a842b2807741cc114628ce&smart=true&width=5964&height=3976",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-d51a81aa2474",
+      "title": "Indexation des salaires de nombreux Belges à partir du 1er janvier : voici les personnes concernées",
+      "summary": "Une indexation de 4,35 % est prévue à partir du 1er janvier pour plus d’un demi-million de salariés du privé relevant de la CP 200, malgré la mesure fédérale sur les centimes.",
+      "url": "https://www.lesoir.be/791141/article/2026-12-31/indexation-des-salaires-de-nombreux-belges-partir-du-1er-janvier-voici-les",
+      "source": "Le Soir",
+      "publishedAt": "2026-12-31T20:32:08.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/31/node_791141/33958285/public/2026/12/31/122745742.jpeg?itok=-OT94flR1798749156",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ba1eb15dcde4",
+      "title": "Photomaton vivant, haie de drapeaux et Swatch exclusive: à La Chaux-de-Fonds, l'artiste Tobias Gutmann a puisé la sève d’une ville de caractère",
+      "summary": "Des 36 oriflammes qui accueillent les visiteurs, inspirés du «style sapin», à une montre aux couleurs de la Capitale culturelle dévoilée ce 2 janvier, le Zurichois est parti à la rencontre de la cité horlogère et de ses habitants – pour…",
+      "url": "https://www.letemps.ch/culture/photomaton-vivant-haie-de-drapeaux-et-swatch-exclusive-a-la-chaux-de-fonds-l-artiste-tobias-gutmann-a-puise-la-seve-d-une-ville-de-caractere",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-31T20:23:01.000Z",
+      "category": "Habitudes",
+      "country": "CH",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ffe7bd084c90",
+      "title": "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
+      "summary": "La densité carcérale s'élève à 144,3% dans la France entière, rapporte France Inter.",
+      "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-31T20:19:29.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-9a1eae0347ef",
+      "title": "Federal authorities arrest alleged Chapitos operator tied to Mazatlán killings",
+      "summary": "Meanwhile, President Sheinbaum has sent over 3,000 additional troops to the embattled port city after homicides surged in late December. The post Federal authorities arrest alleged Chapitos operator tied to Mazatlán killings appeared…",
+      "url": "https://mexiconewsdaily.com/news/mazatlan-killings-arrest-chapitos-sinaloa-violence/",
+      "source": "Mexico News Daily",
+      "publishedAt": "2026-12-31T20:15:50.000Z",
+      "category": "Angles morts",
+      "country": "MX",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "latin-america"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-bf4064427540",
+      "title": "Dans ses derniers vœux, Emmanuel Macron défend son bilan et pave la voie à un avenir politique",
+      "summary": "Le président français a consacré une dizaine de minutes à dresser le bilan de ses deux mandats, tout en laissant planer l’hypothèse, en creux, d’un retour à l’Élysée en 2032. À 49 ans, il affirme sa «fidélité» à la France Attention, ce ne…",
+      "url": "https://www.letemps.ch/monde/france/dans-ses-derniers-voeux-emmanuel-macron-defend-son-bilan-et-pave-la-voie-a-un-avenir-politique",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-31T20:13:48.000Z",
+      "category": "Habitudes",
+      "country": "CH",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-230645fcf13b",
+      "title": "Chutes de neiges attendues dans les prochains jours : une cellule de crise est activée",
+      "summary": "D’ici samedi, une couche de neige de 10 centimètres pourrait s’accumuler.",
+      "url": "https://www.lesoir.be/791140/article/2026-12-31/chutes-de-neiges-attendues-dans-les-prochains-jours-une-cellule-de-crise-est",
+      "source": "Le Soir",
+      "publishedAt": "2026-12-31T20:13:09.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/02/17/node_791140/33287138/public/2026/02/17/63401142.jpeg?itok=l8mVOlNC1798748484",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-de62cc29a9e9",
+      "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "summary": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\".",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+      "source": "Franceinfo",
+      "publishedAt": "2026-12-31T20:07:54.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://www.franceinfo.fr/pictures/Tu1crJrkQ15b8Tq0AU7KxdcdEoA/0x70:1024x646/432x243/filters:format(jpg)/2026/12/31/6b36b350804bd566540446.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-29563dc7a190",
+      "title": "\"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
       "summary": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
       "source": "Franceinfo",
-      "publishedAt": "2026-12-31T19:22:19.000Z",
+      "publishedAt": "2026-12-31T20:02:45.000Z",
       "category": "Habitudes",
       "country": "FR",
       "language": "fr",
@@ -307,83 +1622,82 @@
       "calmScore": 0
     },
     {
-      "id": "hab-3afb91f2db05",
-      "title": "New Year celebrations LIVE: India rings in 2027",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-31T19:21:17.000Z",
-      "category": "Habitudes",
-      "country": "IN",
+      "id": "ang-41c2a5f75a15",
+      "title": "MND Local CDMX: Art Week, Lunar New Year and ballet",
+      "summary": "The New Year promises plenty of things to see and do in Mexico City, from Latin America's largest art fair and a Lunar New Year celebration to an iconic ballet in an outdoor setting. The post MND Local CDMX: Art Week, Lunar New Year and…",
+      "url": "https://mexiconewsdaily.com/mexico-city-plus/mnd-local-cdmx-art-week/",
+      "source": "Mexico News Daily",
+      "publishedAt": "2026-12-31T20:00:36.000Z",
+      "category": "Angles morts",
+      "country": "MX",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "india"
+        "latin-america"
       ],
-      "calmMode": true,
-      "calmScore": 14
+      "calmMode": false,
+      "calmScore": 28,
+      "calmTitle": "MND Local Cdmx: Art Week, Lunar New Year and ballet"
     },
     {
-      "id": "hab-7ea385b12053",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T19:18:22.000Z",
+      "id": "hab-e57ad3799737",
+      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+      "summary": "Hong Kong welcomed 2027 with more than 50,000 fireworks over Victoria Harbour, in what organisers called the city's largest-ever New Year's Eve display.",
+      "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T19:59:20.000Z",
       "category": "Habitudes",
-      "country": "QA",
+      "country": "EU",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3f3cf65dabb1",
+      "title": "Le Jukebox de décembre 2026: Léa Doffey, Sufjan Stevens, Morphine...",
+      "summary": "Tous les mois, les mélomanes de la rédaction vous proposent leur sélection des dernières sorties. Décembre aura été le mois du grand écart, entre l'album rescapé du trio rock Morphine et le tout premier disque de la Biennoise Léa Doffey,…",
+      "url": "https://www.letemps.ch/culture/musiques/le-jukebox-de-decembre-2026-lea-doffey-sufjan-stevens-morphine",
+      "source": "Le Temps",
+      "publishedAt": "2026-12-31T19:58:10.000Z",
+      "category": "Habitudes",
+      "country": "CH",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3a6e41c5c9f8",
+      "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "summary": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the…",
+      "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+      "source": "France 24 EN",
+      "publishedAt": "2026-12-31T19:54:04.000Z",
+      "category": "Habitudes",
+      "country": "FR",
       "language": "en",
       "region": "World",
       "topics": [
         "world"
       ],
+      "imageUrl": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg",
       "calmMode": true,
       "calmScore": 14
     },
     {
-      "id": "hab-da65f39fb16e",
-      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-31T19:17:33.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--jl8O6kEi--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T192018Z_1_LYNXMPEMBU0W4_RTROPTP_3_AI-TECHNOLOGY.JPG?itok=VtDtzyLm",
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports"
-    },
-    {
-      "id": "hab-752b2d42c5f1",
-      "title": "America's religious left is rising. It's time for rabbis to run for office.",
-      "summary": "After a decade of Trumpism, Americans are hungry for moral leadership. Liberal rabbis are uniquely qualified to help a disillusioned nation reimagine its future. Who will be the Jewish Talarico?",
-      "url": "https://www.haaretz.com/opinion/2026-12-31/ty-article-opinion/.premium/americas-religious-left-is-rising-its-time-for-rabbis-to-run-for-office/000001a2-ccfe-de77-a7e7-feff23730000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-31T19:15:05.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-9eb6-da91-afeb-febfd76f0000/39/e6/d84078fe4f7db944bb38b983337a/150354.jpg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-497ecff9b19c",
-      "title": "Les grands disparus de 2026 à l'international",
-      "summary": "De Clint Eastwood à Bonnie Tyler, de nombreuses personnalités qui ont marqué le monde entier nous ont quittés en 2026.",
-      "url": "https://ici.radio-canada.ca/videos/1-10845760/grands-disparus-2026-a-international",
-      "source": "Radio-Canada",
-      "publishedAt": "2026-12-31T19:14:21.000Z",
+      "id": "hab-c85f946d407d",
+      "title": "Enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen",
+      "summary": "Nathanaël Combary a porté plainte pour intimidation et menaces de mort à connotation raciste et homophobe.",
+      "url": "https://www.ledevoir.com/monde/europe/1035764/enquetes-ouvertes-apres-menaces-mort-contre-leader-mouvement-lyceen",
+      "source": "Le Devoir",
+      "publishedAt": "2026-12-31T19:46:00.000Z",
       "category": "Habitudes",
       "country": "CA",
       "language": "fr",
@@ -391,79 +1705,41 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/dolly-parton-chanteuse-guitare-73270.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-c0343245992c",
-      "title": "« En dix ans, nous avons changé de monde » : Emmanuel Macron adresse à la France ses vœux d’adieu",
-      "summary": "Le président français a adressé ses vœux pour 2027 à ses compatriotes, la dernière fois sous la casquette de président de la République.",
-      "url": "https://www.lesoir.be/791137/article/2026-12-31/en-dix-ans-nous-avons-change-de-monde-emmanuel-macron-adresse-la-france-ses",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-31T19:13:08.000Z",
+      "id": "hab-9bbb4064e92c",
+      "title": "U.S. plans to hike tariffs on Canadian-made passenger vehicles and auto parts to 35%",
+      "summary": "Ottawa reviewing latest round of tariffs, which will ‘harm the entire North American automotive industry,’ Carney says",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-imposes-15-per-cent-tariff-on-another-copper-category/",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-31T19:24:14.000Z",
       "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/31/node_791137/33958240/public/2026/12/31/122740060.jpeg?itok=O-XJDrym1798746064",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-405be65c98a4",
-      "title": "Base jumper's video will accepted in 'unusual' court ruling",
-      "summary": "South Australia’s Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.",
-      "url": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-31T19:11:55.000Z",
-      "category": "Habitudes",
-      "country": "AU",
+      "country": "CA",
       "language": "en",
-      "region": "Asia-Pacific & Latin America",
+      "region": "North America",
       "topics": [
-        "oceania"
+        "world"
       ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/fbe4a83b95337d190cb0c68c657fa3be?impolicy=wcms_crop_resize&cropH=1662&cropW=2954&xPos=0&yPos=161&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-cc1d3b8eafbc",
-      "title": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron à propos de l’élection présidentielle : « Pour nos enfants, préférons l’avenir aux rancœurs du passé et aux colères du présent »",
-      "summary": "« Il y a des fonctions qui cessent, mais des fidélités qui restent », a aussi déclaré le chef de l’Etat avant la prochaine élection, à laquelle il ne peut se présenter.",
-      "url": "https://www.lemonde.fr/les-envies-du-monde/live/2026/12/31/en-direct-nouvel-an-2027-emmanuel-macron-reconnait-lors-de-ses-derniers-voeux-aux-francais-n-avoir-pas-tout-reussi-en-dix-ans-et-estime-que-l-histoire-jugera-son-bilan_6826987_6024727.html",
-      "source": "Le Monde",
-      "publishedAt": "2026-12-31T19:09:43.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2026/12/31/0/0/2880/1440/644/322/60/0/c92f499_upload-1-xmwnv6ysmaop-capture-d-e-cran-2026-12-31-a-20-01-15.png",
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/3KUTUOYKBFFG3NTVLDYV44CAIQ.JPG?auth=a0313b5fa1a4a5f3ab10832beffaef594e54c0041fb661af47f6de0826fa765c&smart=true&width=7527&height=5020",
       "calmMode": true,
       "calmScore": 14
     },
     {
-      "id": "hab-4e35b334752e",
-      "title": "Iran 'ready for war' as Trump weighs fresh military action",
-      "summary": "Oil prices rose 6 per cent following news the US president was considering a return to military action.",
-      "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-31T19:09:38.000Z",
-      "category": "Habitudes",
-      "country": "AU",
+      "id": "nou-4b7b9d6c1d2c",
+      "title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-31T19:15:41.362Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "oceania"
+        "asia-economy"
       ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/7ad6eab2a07bb94d42821e35d90a06a4?impolicy=wcms_crop_resize&cropH=2523&cropW=4486&xPos=0&yPos=0&width=862&height=485",
       "calmMode": true,
       "calmScore": 0
     },
@@ -486,41 +1762,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-83163ca6afe6",
-      "title": "FCC approves second US data centre project in space",
-      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T19:05:20.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-614f0405864f",
-      "title": "Huge crowds brave the rain for Sydney’s New Year celebrations",
-      "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some…",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-31T19:04:51.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/905c3020abab44c9725a7de1542b59fa62b33805/62_0_3667_2935/master/3667.jpg?width=140&quality=85&auto=format&fit=max&s=096b3c3bd05e5ded74bcc1192ba85874",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-de82369380c2",
       "title": "Run a red light in Mexico City and you could end up walking rescue dogs",
       "summary": "Traffic violators can also pay their dues by planting trees or painting schools, but some prefer spending their holidays with canine company. The post Run a red light in Mexico City and you could end up walking rescue dogs appeared first…",
@@ -538,28 +1779,10 @@
       "calmScore": 0
     },
     {
-      "id": "hab-d7a33e06ddef",
-      "title": "Tel Aviv University bars left-wing student group from screening Gaza film 'NAZA'",
-      "summary": "The Venice Prize-winning documentary draws on accounts from 24 Israeli soldiers and military intelligence personnel. The university's student union showed a film billed as a rebuttal to the documentary at an event for reservists",
-      "url": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/tel-aviv-university-bars-left-wing-student-group-from-screening-gaza-film-naza/000001a2-ccd5-de77-a7e7-fef5a9290000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-31T19:02:44.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-980a-d9ec-afe7-d9fe620d0001/86/4e/722a0cd644d5899510a6723fe823/whatsapp-image-2026-12-21-at-11-58-11-am.jpeg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-8d3192d53ef6",
-      "title": "Covid cases in Italy now outnumber seasonal flu amid PJ.2.1 spread",
-      "summary": "The data on Covid cases and ordinary seasonal flu were reported in a bulletin from the Italian National Institute of Health.",
-      "url": "https://www.euronews.com/2026/12/31/covid-cases-in-italy-now-outnumber-seasonal-flu-amid-pj21-spread",
+      "id": "hab-36ee0e04e34c",
+      "title": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
+      "summary": "Data on Covid cases for the Perijove variant exceed those of normal seasonal flu, according to the bulletin from the Italian National Institute of Health.",
+      "url": "https://www.euronews.com/2026/12/31/italys-perijove-covid-variant-more-frequent-than-seasonal-flu-data-show",
       "source": "Euronews",
       "publishedAt": "2026-12-31T19:00:11.000Z",
       "category": "Habitudes",
@@ -570,7 +1793,7 @@
         "europe"
       ],
       "calmMode": true,
-      "calmScore": 14
+      "calmScore": 0
     },
     {
       "id": "nou-d6e66cf81135",
@@ -587,59 +1810,6 @@
         "engineering"
       ],
       "imageUrl": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-ea2edbef9bf9",
-      "title": "UK's 'generational' smoking ban amid a raft of new rules to ring in 2027",
-      "summary": "Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.",
-      "url": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
-      "source": "ABC News Australia",
-      "publishedAt": "2026-12-31T18:59:40.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8f336df17bb3df61ed55752a42986756?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-1932382662a6",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T18:59:27.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-62f79950107c",
-      "title": "UK Supreme Court to rule on Palestine Action ban on 6 January",
-      "summary": "UK Supreme Court to rule on Palestine Action ban on 6 January The UK Supreme Court will rule on 6 January on an appeal against the government’s decision to proscribe direct action protest group Palestine Action as a terrorist…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-31T18:59:14.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -678,58 +1848,21 @@
       "calmScore": 0
     },
     {
-      "id": "hab-63c3031d323c",
-      "title": "Israeli army officers questioned over Gaza human shield allegations",
-      "summary": "Israeli authorities have never acknowledged the practice, but have said they opened several investigations in the past following such allegations.",
-      "url": "https://www.channelnewsasia.com/world/israeli-army-officers-questioned-over-gaza-human-shield-allegations-6745196",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-31T18:57:14.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
+      "id": "nou-56f6271785a3",
+      "title": "Japan's top banks rethink customer data retention as AI threats grow",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-31T18:50:41.362Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "asia"
+        "asia-economy"
       ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--ENuWC4N0--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/mideast_wars_human_shields_89404.jpg?itok=dEJRn_K0",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-adb850819576",
-      "title": "\"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
-      "summary": "La candidate du RN estime que l'élection présidentielle doit permettre à la France \"de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé\".\"",
-      "url": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-31T18:53:44.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://www.franceinfo.fr/pictures/pfiMeAjsr2kc-VW2bDH01RJLe9s/0x62:1200x737/432x243/filters:format(jpg)/2026/12/31/6b36a4af44149997431403.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-47a9fcac7bf8",
-      "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-      "summary": "🇸🇩 Les tensions montent entre le Soudan et l’Éthiopie. Khartoum accuse Addis-Abeba de faciliter les incursions des paramilitaires des Forces de soutien rapide sur son territoire. Une escalade qui fait craindre une extension régionale du…",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
-      "source": "France 24 FR",
-      "publishedAt": "2026-12-31T18:47:59.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "hab-ebf4d1a64de7",
@@ -746,95 +1879,6 @@
         "africa"
       ],
       "imageUrl": "http://images.euronews.com/articles/stories/10/05/42/20/640x360_cmsv2_6543c6fe-f2a8-5a09-acdc-bd8962a1f45f-10054220.jpg?1798732581",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-31a70fa003e6",
-      "title": "Unemployment benefit applications rise slightly but stay near historic lows",
-      "summary": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%.",
-      "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-31T18:39:13.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-523418300-1024x682.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-eb626f509c30",
-      "title": "Une idée pour cette soirée de Réveillon: se marrer devant les «Têtes à claques», qui fêtent leurs 20 ans",
-      "summary": "En 2006, avant les téléphones intelligents et les réseaux sociaux, un dragueur bien lourd, des pilotes d’avion hystériques et un exaspérant vendeur d’éplucheur de patates envahissaient le web. Des capsules québécoises avant-gardistes qui…",
-      "url": "https://www.letemps.ch/culture/ecrans/une-idee-pour-cette-soiree-de-reveillon-se-marrer-devant-les-tetes-a-claques-qui-fetent-leurs-20-ans",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-31T18:33:44.000Z",
-      "category": "Habitudes",
-      "country": "CH",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6855269d1402",
-      "title": "What Israel could learn from Diaspora Jews in 2027",
-      "summary": "How does the Judaism young Israelis grow up with compare to the Jewish experience in the Diaspora?",
-      "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-31/ty-article/.highlight/what-israel-could-learn-from-diaspora-jews-in-2027/000001a2-cc34-dc56-a5ef-df35a9010000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-31T18:31:59.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-cd58-dc56-a5ef-df797c830000/c8/d3/b78b32d94bfe997428d1ffee9be7/625865.jpg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-55ec1f2113c0",
-      "title": "Pneus enflammés et quartiers paralysés: à Beyrouth, le Hezbollah poursuit ses blocages",
-      "summary": "Au Liban, le mouvement populaire déclenché par le Hezbollah le 1er décembre pour protester contre des décisions judiciaires le visant a bouclé ce jeudi son premier mois de protestations et de pression sur le pouvoir politique et…",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261231-%C3%A0-beyrouth-le-hezbollah-provoque-blocages-et-embouteillages-pour-le-r%C3%A9veillon",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-31T18:31:08.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/4587c14a-053d-11f2-8424-595a5dbdf734/w:1024/p:16x9/AP26365329234506.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-393c41282c6a",
-      "title": "Protesters block the entrance to Jerusalem as anti-government rallies set across Israel",
-      "summary": "Demonstrators are also gathering in Tel Aviv, Be'er Sheva and Haifa, and outside the home of Public Security Minister Yair Golan",
-      "url": "https://www.haaretz.com/israel-news/2026-12-31/ty-article/.premium/anti-government-protesters-block-jerusalem-entrance-rallies-set-across-israel/000001a2-cd3c-daf2-affe-dfbd70c40000",
-      "source": "Haaretz",
-      "publishedAt": "2026-12-31T18:30:10.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-cd6c-dc56-a5ef-df7d76380000/34/ae/1c3d5cd345d88dc93a8993267f0f/625892.jpg?width=108&height=81",
       "calmMode": true,
       "calmScore": 0
     },
@@ -874,75 +1918,21 @@
       "calmScore": 0
     },
     {
-      "id": "hab-0c829be3c754",
-      "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois",
-      "summary": "La Chine a exprimé jeudi sa ferme opposition à la décision de Washington.",
-      "url": "https://www.ledevoir.com/economie/1035758/trump-signe-projet-loi-interdisant-importation-vehicules-chinois",
-      "source": "Le Devoir",
-      "publishedAt": "2026-12-31T18:29:51.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-902b7bb6f7e3",
-      "title": "Un \"même acteur malveillant\" se trouve derrière les cyberattaques au préjudice de Parcoursup, l'Assemblée, l'ANTS et du cadastre",
-      "summary": "Le mis en cause \"0xRuby\" a notamment revendiqué les attaques de l'Assemblée nationale et du site du cadastre. L'Office anti-cybercriminalité de la police nationale enquête notamment pour \"entrave au fonctionnement d'un système de…",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-meme-acteur-malveillant-se-trouve-derriere-les-cyberattaques-au-prejudice-de-parcoursup-l-assemblee-l-ants-et-du-cadastre_8351765.html",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-31T18:29:10.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://www.franceinfo.fr/pictures/SZf4bzLDbF8UB6t1vUqaE_25994/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b369dca6a2fa274345816.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a75b232cf298",
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified…",
-      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-31T18:24:38.000Z",
-      "category": "Habitudes",
-      "country": "GB",
+      "id": "nou-5f6b02db7538",
+      "title": "Global plastic waste treaty could exclude manufacturing curbs",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-31T18:25:41.362Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "World",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "world"
+        "asia-economy"
       ],
-      "imageUrl": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-f7d599fef414",
-      "title": "DIRECT - «Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
-      "summary": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix…",
-      "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-31T18:22:37.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/e03908de-0551-11f2-93a4-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3QW3R6-v1-HighRes-FrancePoliticsGovernmentParliamentMedia-1.jpg",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "hab-61f2e2e494ac",
@@ -962,59 +1952,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-cbd769120443",
-      "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
-      "summary": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
-      "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-31T18:16:15.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-a0e460bf5207",
-      "title": "Mexico in Numbers: From pyramids to pesos, our 2026 data stories revisited",
-      "summary": "In 2026, we measured pyramids, counted World Cup crowds and tracked billions in exports. Here are the stories readers couldn't stop talking about. The post Mexico in Numbers: From pyramids to pesos, our 2026 data stories revisited…",
-      "url": "https://mexiconewsdaily.com/news/mexico-in-numbers-2026-data-stories/",
-      "source": "Mexico News Daily",
-      "publishedAt": "2026-12-31T18:15:48.000Z",
-      "category": "Angles morts",
-      "country": "MX",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-bb42c9a33ac5",
-      "title": "Real Madrid's Endrick to undergo foot surgery, club says",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/sport/real-madrids-endrick-undergo-foot-surgery-club-says-6745176",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-31T18:13:29.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--ph9rZ36A--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T181329Z_1_LYNXMPEMBU0UO_RTROPTP_3_SOCCER-CLUB-PSG-RMA.JPG?itok=aoeKIGHX",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-5b37ce3be6ba",
       "title": "France takes down ID and passport website as a precaution after hacks",
       "summary": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day…",
@@ -1029,95 +1966,6 @@
         "world"
       ],
       "imageUrl": "https://s.france24.com/media/display/9b322ba2-04f8-11f2-9425-595a5dbdf734/w:1024/p:16x9/a88bfdbfde67410a511bfc423f81c8d2d16c858b.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-39503a780342",
-      "title": "Pourquoi le boycott de la série Harry Potter en soutien aux personnes transgenres n’a pas pris",
-      "summary": "La nouvelle adaptation aurait attiré 46,8 millions de spectateurs dans le monde en trois jours, selon les chiffres de HBO. Un carton d’audience qui n’a pas été entamé par les appels au boycott en raison des positions transphobes de…",
-      "url": "https://www.lesoir.be/791133/article/2026-12-31/pourquoi-le-boycott-de-la-serie-harry-potter-en-soutien-aux-personnes",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-31T18:12:19.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/12/31/node_791133/33958170/public/2026/12/31/122692651.jpeg?itok=2vbhkyRZ1798740746",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-e7f564b6bd3b",
-      "title": "Hezbollah supporters block Beirut roads in fresh disarmament protest",
-      "summary": "Hezbollah supporters block Beirut roads in fresh disarmament protest Hezbollah supporters blocked roads in and around Beirut on Thursday in a fresh protest against plans by Lebanese authorities to disarm the group after a month of…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-31T18:11:01.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-792454e80002",
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90%…",
-      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-31T18:09:38.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-9df1b067edb1",
-      "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
-      "summary": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
-      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html",
-      "source": "Franceinfo",
-      "publishedAt": "2026-12-31T18:09:18.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-9414b2fcc448",
-      "title": "Saudi Arabia and Egypt Discuss Coordination on Regional Developments",
-      "summary": "",
-      "url": "https://english.aawsat.com/node/5359007",
-      "source": "Asharq Al-Awsat",
-      "publishedAt": "2026-12-31T18:08:14.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1931995.jpeg.webp?VersionId=cXWpywrdfHKaZg5TbKQzH5ylxyZ4qNuV",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1158,39 +2006,21 @@
       "calmScore": 0
     },
     {
-      "id": "hab-c36932088780",
-      "title": "Sécurité, énergie, Europe: revivez l’année écoulée sous l’œil des chroniqueurs du «Temps»",
-      "summary": "OPINION. Ils prennent régulièrement rendez-vous dans les pages Débat du «Temps» et sur notre site web pour y livrer leur regard sur l’actualité. De l’accord sur le Mercosur à la présidentielle française en passant par le Palais fédéral,…",
-      "url": "https://www.letemps.ch/opinions/securite-energie-europe-revivez-l-annee-ecoulee-sous-l-oeil-des-chroniqueurs-du-temps",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-31T18:00:57.000Z",
-      "category": "Habitudes",
-      "country": "CH",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-4e8bf0f37af3",
-      "title": "Hope for 2027 must be grounded in pragmatism",
-      "summary": "A new year often invites hope and following the events of 2026, there is an understandable desire for peace and stability. But the reality is of course that the arrival of January does not end a war, resolve a political crisis or provide…",
-      "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/31/uae-middle-east-isis-microsoft/",
-      "source": "The National UAE",
-      "publishedAt": "2026-12-31T18:00:00.000Z",
-      "category": "Habitudes",
-      "country": "AE",
+      "id": "nou-6f48b06a1067",
+      "title": "At 60, a divided ASEAN is still Southeast Asia's best bet",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-31T18:00:41.362Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "Middle East & Africa",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "middle-east"
+        "asia-economy"
       ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/YIDYQJUO5NAIRFRDQO7NDWIX3M.jpg?auth=32e06c26c06dd2f627252e650554cdfa1a33d7e0ae2e65e8ce8de497e00202ee&smart=true&width=6720&height=4480",
       "calmMode": true,
-      "calmScore": 0
+      "calmScore": 14
     },
     {
       "id": "hab-21f2eee50e54",
@@ -1227,130 +2057,22 @@
       "calmScore": 0
     },
     {
-      "id": "hab-5308b4877875",
-      "title": "Hackers breached Datadog system and accessed sensitive data, The Information reports",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/business/hackers-breached-datadog-system-and-accessed-sensitive-data-information-reports-6745171",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2026-12-31T17:57:13.000Z",
+      "id": "hab-da846551e40d",
+      "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+      "summary": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus…",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+      "source": "Le Monde",
+      "publishedAt": "2026-12-31T17:50:22.000Z",
       "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-87e37767d35c",
-      "title": "Diables rouges : l’Union belge de football met en garde contre un faux site de vente de billets",
-      "summary": "L’Union belge de football confirme que les billets officiels pour le match Belgique – Allemagne du 25 mars 2027 ne sont pas encore en vente.",
-      "url": "https://www.lesoir.be/791131/article/2026-12-31/diables-rouges-lunion-belge-de-football-met-en-garde-contre-un-faux-site-de",
-      "source": "Le Soir",
-      "publishedAt": "2026-12-31T17:57:03.000Z",
-      "category": "Habitudes",
-      "country": "BE",
+      "country": "FR",
       "language": "fr",
       "region": "Europe",
       "topics": [
         "news"
       ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/11/15/node_791131/33876764/public/2026/11/15/113841194.jpeg?itok=8Bfv8eyg1798739850",
+      "imageUrl": "https://img.lemde.fr/2023/05/31/297/0/5472/2736/644/322/60/0/e08daaf_1685535640242-000-1pj90d.jpg",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-6797f58466dd",
-      "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-      "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one…",
-      "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-31T17:55:31.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-46217779279f",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T17:53:40.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-f35303ab939a",
-      "title": "Israel’s North Lebanon Strike Signal New Phase of Confrontation",
-      "summary": "",
-      "url": "https://english.aawsat.com/node/5359005",
-      "source": "Asharq Al-Awsat",
-      "publishedAt": "2026-12-31T17:50:41.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1931975.jpeg.webp?VersionId=Op03r8OfIrtw0FYJTVm9qsTC_Y7_1pxl",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5d3f6a1fe848",
-      "title": "La menace d’une nouvelle salve tarifaire plane sur le Canada à la veille du 1er janvier",
-      "summary": "Donald Trump a menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
-      "url": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
-      "source": "Radio-Canada",
-      "publishedAt": "2026-12-31T17:47:33.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/industrie-auto-canada-etats-unis-796.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-8103229da061",
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-      "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
-      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-      "source": "PBS NewsHour",
-      "publishedAt": "2026-12-31T17:46:35.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg",
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers"
     },
     {
       "id": "ang-536261a5d273",
@@ -1424,58 +2146,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-14ea76acd1c9",
-      "title": "Israel Gives Board of Peace Until April to Disarm Hamas in Gaza",
-      "summary": "",
-      "url": "https://english.aawsat.com/node/5358999",
-      "source": "Asharq Al-Awsat",
-      "publishedAt": "2026-12-31T17:26:44.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1931966.jpeg.webp?VersionId=YxG_o53iTTpQtoHGimK7Py0ZQYV3aae9",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-764c8e66e686",
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "source": "NPR News",
-      "publishedAt": "2026-12-31T17:24:51.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-68a8d01ac9a2",
-      "title": "Israel to return Palestinian detainee’s body after 18 months",
-      "summary": "Israel to return Palestinian detainee’s body after 18 months Israeli authorities have agreed to return the body of a Palestinian detainee from the occupied West Bank after withholding it for about 18 months. The authorities are set to…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months",
-      "source": "Middle East Eye",
-      "publishedAt": "2026-12-31T17:24:49.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-3ea4d921e7ec",
       "title": "King Frederik highlights European unity over Greenland in New Year’s speech",
       "summary": "In his annual New Year’s address, the Danish monarch reflected on a year of diplomatic tensions with the United States and stressed the importance of European solidarity. The diplomatic dispute over Greenland featured prominently in King…",
@@ -1528,42 +2198,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-7897c5b6d3fb",
-      "title": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
-      "summary": "Si Miguel Díaz-Canel préside Cuba depuis 2018, son prédécesseur, Raul Castro, frère de Fidel Castro, continue en réalité de prendre les décisions stratégiques sur le plan diplomatique, politique et économique. C'est même avec la famille…",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-31T17:16:16.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/8d8e5f4a-0537-11f2-9733-59ec80bf33d0/w:1024/p:16x9/AP26140641854121.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-734b138b8d32",
-      "title": "What is post-quantum cryptography and why has the US issued 'urgent' new guidelines?",
-      "summary": "US officials are asking businesses to act with an “increased sense of urgency” to avoid the possibility of a massive data leak due to rapid advancements in AI and quantum computer technology. The National Security Agency on Wednesday…",
-      "url": "https://www.thenationalnews.com/future/technology/2026/12/31/what-is-post-quantum-cryptography/",
-      "source": "The National UAE",
-      "publishedAt": "2026-12-31T17:15:10.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/EUF3MA5SHVAY3OTYXG6MNAGKNM?auth=5552fbba4568046833af3f2b5c98af17ea26a0f481091de7b8abe5e0a7d38a40&smart=true&width=3000&height=1688",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-2a1433fd45f6",
       "title": "Des peluches dopées à l'IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs",
       "summary": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l'effet de ces nouveaux « compagnons IA » sur le cerveau et la socialisation des enfants. Il sont…",
@@ -1578,24 +2212,6 @@
         "ecology"
       ],
       "imageUrl": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20251225__xxjpbee000448_20251225_pepfn0a001__v1__highres__chinaguangdongaitoyin-9e218.jpg?1798737027",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-fd66cb73a2ca",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T17:09:13.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1636,24 +2252,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-521245f6bef9",
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the…",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "source": "The Guardian World",
-      "publishedAt": "2026-12-31T17:05:15.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=6654824e05f32405c0c52a6e1db5121f",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-599dc76cca07",
       "title": "Former Liberia VP back in prison after house arrest over drug charges",
       "summary": "Liberia's former vice president Jewel Howard-Taylor returned to prison on Wednesday, following several months of house arrest. In August, she was charged with alleged involvement in an international drug trafficking network.",
@@ -1672,26 +2270,9 @@
       "calmScore": 0
     },
     {
-      "id": "hab-7941a36c6586",
-      "title": "Crans-Montana: se souvenir, c’est rester proche",
-      "summary": "OPINION. Face au drame du Constellation, la vraie solidarité ne se mesure pas dans l’élan initial qu’il a suscité, mais dans l’accompagnement des proches et des familles sur la durée, lorsque l’attention s’estompe, écrit la présidente de…",
-      "url": "https://www.letemps.ch/opinions/crans-montana-se-souvenir-c-est-rester-proche",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-31T17:02:13.000Z",
-      "category": "Habitudes",
-      "country": "CH",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-6d1294c6c8bc",
-      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
-      "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn't add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why appeared first on The…",
+      "id": "ang-46ae7aefc4c0",
+      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
+      "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn’t add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why. appeared first on The…",
       "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
       "source": "The Intercept",
       "publishedAt": "2026-12-31T17:02:08.000Z",
@@ -1703,57 +2284,6 @@
         "investigations"
       ],
       "imageUrl": "https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-8b498f8e727f",
-      "title": "Que faire de son sapin de Noël après les Fêtes ?",
-      "summary": "Plusieurs villes du Québec organisent des collectes spéciales pour les sapins de Noël.",
-      "url": "https://www.ledevoir.com/actualites/environnement/1035752/faire-sapin-noel-apres-fetes",
-      "source": "Le Devoir",
-      "publishedAt": "2026-12-31T17:01:00.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-f18e9ef5e129",
-      "title": "From security to the superpeso: MND’s best CEO perspectives of 2026",
-      "summary": "From the future of news and Mexico’s security to Sheinbaum and the Mexican diaspora, these are some of the stories that had the greatest impact on Mexico in 2026, as seen through the lens of MND CEO Travis Bembenek. The post From security…",
-      "url": "https://mexiconewsdaily.com/ceo-corner/mexico-news-daily-ceo-perspective-2026/",
-      "source": "Mexico News Daily",
-      "publishedAt": "2026-12-31T17:00:30.000Z",
-      "category": "Angles morts",
-      "country": "MX",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-0fccdd013d97",
-      "title": "Latest news bulletin | December 31st, 2026 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this December 31st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening",
-      "source": "Euronews",
-      "publishedAt": "2026-12-31T17:00:26.000Z",
-      "category": "Habitudes",
-      "country": "EU",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -1830,6 +2360,23 @@
       "calmScore": 0
     },
     {
+      "id": "ang-5fb0b0b1db68",
+      "title": "Illusoire « souveraineté numérique »",
+      "summary": "Un mot d'ordre se propage en Europe à mesure que la marginalisation technologique du Vieux Continent apparaît au grand jour : « souveraineté numérique ! ». On le trouve en abondance dans les programmes de tous bords en vue de l'élection…",
+      "url": "https://www.monde-diplomatique.fr/2027/01/MOROZOV/70374",
+      "source": "Le Monde diplomatique",
+      "publishedAt": "2026-12-31T16:57:43.000Z",
+      "category": "Angles morts",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "geopolitics"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
       "id": "ang-69f620429169",
       "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
       "summary": "America’s strikes on Cuba show this administration’s desperation to score a win for empire. The post Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba. appeared first on The Intercept .",
@@ -1861,95 +2408,6 @@
       "topics": [
         "africa"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-c7944e1322f2",
-      "title": "China’s international person of the year is ... Mark Carney?",
-      "summary": "World Affairs, a publication of China’s Foreign Affairs Ministry, praises the Prime Minister for his ‘exceptional statesmanship’",
-      "url": "https://www.theglobeandmail.com/world/article-china-international-person-of-the-year-mark-carney/",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-31T16:51:59.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/AJCUVONXGFEIPC6C2OSWSICQDQ.JPG?auth=c3f8dc888f43cba9a9c059a40fcc9e31d98eeaefdbc430b0fdc1817c012bd93d&smart=true&width=8152&height=5260",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6caf357cb660",
-      "title": "Trump impose un nouveau droit de douane de 15 % sur les importations de cuivre raffiné",
-      "summary": "Le Québec «serait directement touché» par ce droit de douane qui débute le 1er janvier.",
-      "url": "https://www.ledevoir.com/economie/1035746/trump-impose-nouveau-droit-douane-15-importations-cuivre-raffine",
-      "source": "Le Devoir",
-      "publishedAt": "2026-12-31T16:45:52.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5b8735013772",
-      "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-      "summary": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and leaving others…",
-      "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-      "source": "France 24 EN",
-      "publishedAt": "2026-12-31T16:41:17.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/ee6ef68a-0537-11f2-b2eb-b345180e84f4/w:1024/p:16x9/Avalanche-Kashmir-10.png",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-31078126a59e",
-      "title": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
-      "summary": "Deux jours après les frappes américaines, qui ont visé une infrastructure militaire de La Havane, les premiers avions venus du Panama et de la Colombie ont atterri sur le tarmac de l’aéroport international José Martí ce mercredi 30…",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane",
-      "source": "RFI Monde",
-      "publishedAt": "2026-12-31T16:40:32.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/b476cc14-052d-11f2-b3e5-b345180e84f4/w:1024/p:16x9/AP26363820976029.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a5b33b8e37c7",
-      "title": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
-      "summary": "Selon une source policière au « Monde », cet homme, âgé de 51 ans, a déjà été hospitalisé pour des troubles psychiatriques. Laurent Nuñez a évoqué un fait « heureusement (…) sans conséquence ».",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
-      "source": "Le Monde",
-      "publishedAt": "2026-12-31T16:38:00.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2026/12/31/407/0/5934/2967/644/322/60/0/685b112_ftp-1-xcrnre3gj60x-afp-e3qd4fb.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1989,78 +2447,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-740563df747f",
-      "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "source": "Le Monde",
-      "publishedAt": "2026-12-31T16:30:55.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2026/12/31/436/0/5240/2620/644/322/60/0/1b35bc4_ftp-1-vuvofej922wt-afp-e3q727g.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-4bd5205b6eb9",
-      "title": "Les événements qui ont marqué l’actualité en 2026",
-      "summary": "Alors que 2026 touche à sa fin, France 24 vous propose de revenir sur les événements qui ont marqué l’actualité cette année.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
-      "source": "France 24 FR",
-      "publishedAt": "2026-12-31T16:27:30.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/46b17820-0530-11f2-a5d8-c96e65c7c051/w:1024/p:16x9/Montage-916-00-00-00-00-Still005.png",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-ba9f10d61ffe",
-      "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
-      "summary": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
-      "source": "France 24 FR",
-      "publishedAt": "2026-12-31T16:26:57.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/0365ec8c-0539-11f2-af96-595a5dbdf734/w:1024/p:16x9/capture-8cccbb96.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-05f348992f00",
-      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been…",
-      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
-      "source": "France 24 EN",
-      "publishedAt": "2026-12-31T16:26:03.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "nou-3808ae5c7e89",
       "title": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
       "summary": "2026 se termine avec une apothéose de failles et fuites de données, une déferlante que Flock a mis en image. On pourrait se rassurer en espérant que 2027 se passe mieux, mais évitons les cyber-sujets qui fâchent. Profitez au mieux de…",
@@ -2077,24 +2463,6 @@
       "imageUrl": "https://next.ink/wp-content/uploads/2026/12/Voeux1.webp",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-224a8bd47006",
-      "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
-      "summary": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
-      "url": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
-      "source": "Radio-Canada",
-      "publishedAt": "2026-12-31T16:19:26.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "ang-097b4444a8a3",
@@ -2203,58 +2571,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-84b94d79b3bb",
-      "title": "Australia ushers in the New Year with spectacular fireworks in Sydney",
-      "summary": "Sydney launched more than nine metric tons of fireworks into the night sky from the Sydney Harbour Bridge, Sydney Opera House, as well as other city landmarks and barges, organizers said.",
-      "url": "https://www.theglobeandmail.com/world/video-australia-ushers-in-the-new-year-with-spectacular-fireworks-in-sydney/",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-31T16:07:23.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-31-2026%2Ft_fda15d7b799d4369b41125c0dbb673c5_name_2cadab173d4e4c00a3c204be03fff8c1_thumbnail.jpg?auth=6edbe917a69df677aac626c2525ebbd6a2e82fe6c68dd447b1a0cefb9003117a&smart=true&width=1280&height=720",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-26f42d10a250",
-      "title": "Après dix ans, l’héritage inachevé du macronisme, cette aventure novatrice",
-      "summary": "En 2017, Emmanuel Macron promettait une offre politique innovante: dépasser le clivage gauche-droite, ouvrir la politique à la société civile… Dix ans, une génération d’élus révélés et un renouveau du spectre politique plus tard, le bilan…",
-      "url": "https://www.letemps.ch/monde/france/apres-dix-ans-l-heritage-inacheve-du-macronisme-cette-aventure-novatrice",
-      "source": "Le Temps",
-      "publishedAt": "2026-12-31T16:06:07.000Z",
-      "category": "Habitudes",
-      "country": "CH",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-02c7ff55efbf",
-      "title": "La ministre Anand a discuté des frappes américaines contre Cuba avec Marco Rubio",
-      "summary": "Le Canada souhaite que la diplomatie soit privilégiée et que toute nouvelle action militaire soit évitée.",
-      "url": "https://www.ledevoir.com/politique/canada/1035740/ministre-anand-discute-frappes-americaines-contre-cuba-marco-rubio",
-      "source": "Le Devoir",
-      "publishedAt": "2026-12-31T16:04:57.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "nou-9ea13129fa2f",
       "title": "Asia Needs Its Own Collective-Security Pact",
       "summary": "America’s growing unreliability and China’s expansionism are making smaller Asian countries wonder what bargains the two superpowers might strike at their expense. A regional security pact built around Japan would help Southeast Asian…",
@@ -2289,24 +2605,6 @@
       "imageUrl": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/d/a/7/da712822b6_50265372_les-tres-riches-heures-du-duc-de-berry-janvier-2.jpg",
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-74b8ebe65cf8",
-      "title": "UAE Lottery website to be offline for weeks over security issue",
-      "summary": "The UAE Lottery has taken its website offline as a precautionary measure after identifying a potential security issue. The website will be unavailable for several weeks as the company improves security, the operator said in a statement.…",
-      "url": "https://www.thenationalnews.com/news/uae/2026/12/31/uae-lottery-website-to-be-offline-for-weeks-over-security-issue/",
-      "source": "The National UAE",
-      "publishedAt": "2026-12-31T16:00:23.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/DXRC2W5I3ZDWDLUTSAJJKXWNL4.jpg?auth=3bf17005874ca3c46643f88539609106ce51ce0f97f7722099c17e5a47ff239d&smart=true&width=5472&height=3648",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "ang-9bdfb5ea1a74",
@@ -2375,24 +2673,6 @@
       "topics": [
         "cybersecurity"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-fe0766333006",
-      "title": "Trump signs bill to strengthen ties with Greece, Cyprus, Israel and Egypt",
-      "summary": "US President Donald Trump has signed a bill to strengthen partnerships with Greece, Cyprus, Israel and Egypt . The Eastern Mediterranean Gateway Act called it an area of “strategic importance to the United States and its allies”. The…",
-      "url": "https://www.thenationalnews.com/news/us/2026/12/31/us-eastern-med-gateway-israel/",
-      "source": "The National UAE",
-      "publishedAt": "2026-12-31T15:49:29.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/Z52HAEULVYV3KC4NRR6KPIZMDA.jpg?auth=4cbcb64aa6c55b80d21afce033841fcdc1a53ba48ed572795ed60831e8c9fdcc&smart=true&width=4721&height=3160",
       "calmMode": true,
       "calmScore": 0
     },
@@ -2522,24 +2802,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-c4ce2d2c15da",
-      "title": "Why has the US banned Chinese cars?",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T15:16:36.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "nou-1948db91b567",
       "title": "Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs",
       "summary": "Les « artistes » IA ont perdu des millions d’auditeurs sur Spotify en l’espace de six mois. Si le public s’est peut-être lassé de ces productions, la plateforme de streaming a elle aussi fait le nécessaire pour qu’on les entende beaucoup…",
@@ -2572,24 +2834,6 @@
         "asia-policy"
       ],
       "imageUrl": "https://images.thediplomat.com/v1/td-list-l-2/2026/05/thediplomat_2026-05-09-000214.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-deae2796c493",
-      "title": "2026: The year that was",
-      "summary": "More austerity, inflation slowing but wallets hurting, an economy in recession, empty factories, congressional victories, cabinet musical chairs, Adorni defiant then compliant, judicial drama, golden passports, a World Cup full of drama…",
-      "url": "https://www.batimes.com.ar/news/argentina/2026-the-year-that-was.phtml",
-      "source": "Buenos Aires Times",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
-      ],
-      "imageUrl": "https://fotos.perfil.com/2026/12/30/trim/540/304/2026-the-year-in-review-2382376.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -2700,23 +2944,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-9f6df16600cf",
-      "title": "The world celebrates Beethoven's bicentennial",
-      "summary": "The bicentennial of Beethoven's passing will be marked by extraordinary concerts, fresh perspectives, and an exploration of why the composer's music remains so compelling.",
-      "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf",
-      "source": "DW World",
-      "publishedAt": "2026-12-31T14:45:00.000Z",
-      "category": "Habitudes",
-      "country": "DE",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-d5c989bf6ddd",
       "title": "Trump signs bill banning Chinese car sales in US for 15 years",
       "summary": "The new bill is the second targeting China in recent weeks",
@@ -2764,23 +2991,6 @@
       "region": "Tech, Science & Sobriety",
       "topics": [
         "tech"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-f4a468a4f448",
-      "title": "Mexico’s educational crossroads: Why the learning dividend is a better deal for Mexico",
-      "summary": "In the latest installment of our \"Mexico's educational crossroads\" series, Jennifer D. Benavides looks at the benefits of linking education with internships and job training. The post Mexico’s educational crossroads: Why the learning…",
-      "url": "https://mexiconewsdaily.com/mnd-intelligence/deep-dives/mexicos-educational-crossroads-learning-dividend/",
-      "source": "Mexico News Daily",
-      "publishedAt": "2026-12-31T14:00:32.000Z",
-      "category": "Angles morts",
-      "country": "MX",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -2857,41 +3067,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-cdf8fed17c5b",
-      "title": "Jenniffer González Colón, governor of Puerto Rico: ‘Trump has given the Cuban people a great ray of hope’",
-      "summary": "The governor, an ally of the US president, supports the Republican’s actions on the island. Regarding Puerto Rico’s political future, she says she has no doubt ‘that it will become a state’ of the Union — an idea that Trump has ruled out",
-      "url": "https://english.elpais.com/international/2026-12-31/jenniffer-gonzalez-colon-governor-of-puerto-rico-trump-has-given-the-cuban-people-a-great-ray-of-hope.html",
-      "source": "El País English",
-      "publishedAt": "2026-12-31T13:46:08.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/6LZL253HQRGX3JWKHPD3XE6M5I.jpg?auth=b45e20c78ff805d67f3c89f67ce6019efc3fcac940b2e45da3a22b6955783b83",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "nou-ce8ec0568a38",
-      "title": "Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/currencies/yen-ends-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T13:45:17.156Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "nou-8b26ceb69bdd",
       "title": "10 Best Flyaway Wands for Smooth, Sleek Hair",
       "summary": "Plus, they're small enough to fit in your pocket, so you can smooth your style anytime.",
@@ -2910,41 +3085,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-14c5fc8d1d72",
-      "title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T13:20:17.156Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-b75a8c5c48b2",
-      "title": "President Xi Jinping’s 2027 New Year Message",
-      "summary": "On New Year’s Eve, President of China Xi Jinping delivered his 2027 New Year message through China Media Group and over the Internet. The following is the full text of the message: Greetings to everyone! As the seasons change, a new year…",
-      "url": "https://cphpost.dk/2026-12-31/global/president-xi-jinpings-2027-new-year-message/",
-      "source": "Copenhagen Post",
-      "publishedAt": "2026-12-31T13:19:46.000Z",
-      "category": "Habitudes",
-      "country": "DK",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "nordics"
-      ],
-      "imageUrl": "https://cphpost.dk/wp-content/uploads/2026/12/Xi.png",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-72388ba97566",
       "title": "Soleil noir des SS : un gendarme radié #1",
       "summary": "Histoire d’un symbole Le tribunal administratif de Nice a validé la rupture du contrat d’un gendarme en formation de sous-officier, après un signalement déontologique concernant un tatouage représentant un « soleil noir ». Comment un…",
@@ -2958,24 +3098,6 @@
       "topics": [
         "investigations"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-9274e757e832",
-      "title": "How champagne went from being a drink of the people to a luxury icon",
-      "summary": "Two books trace the history of this sparkling wine, touching upon myths, pioneering women, curiosities, and anecdotes",
-      "url": "https://english.elpais.com/lifestyle/2026-12-31/how-champagne-went-from-being-a-drink-of-the-people-to-a-luxury-icon.html",
-      "source": "El País English",
-      "publishedAt": "2026-12-31T13:01:53.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/XVLCV42DXVAXPAYOOTF3QGDROQ.jpg?auth=4888456f8381515b8bbbacc992ea56d547ddc4c0869e8bbf1a4311f5c379aa02",
       "calmMode": true,
       "calmScore": 0
     },
@@ -3015,58 +3137,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-6b8e5144ef63",
-      "title": "Fermented A2 Milk With Probiotics From Human Breast Milk Eased Constipation in Mice",
-      "summary": "A beneficial mix. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "url": "https://www.sciencealert.com/fermented-a2-milk-with-probiotics-from-human-breast-milk-eased-constipation-in-mice",
-      "source": "ScienceAlert",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Science, Nature & Climate",
-      "topics": [
-        "science"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "nou-a2325ac527ff",
-      "title": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T12:55:17.156Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-9c462f7b6a5e",
-      "title": "Trump meets with national security team as he weighs resuming war against Iran",
-      "summary": "Wednesday’s meeting at Mar-a-Lago came two days after the attack on Cuba and a day after another meeting between Vice President J.D. Vance and Israel’s national security adviser",
-      "url": "https://english.elpais.com/usa/2026-12-31/trump-meets-with-national-security-team-as-he-weighs-resuming-war-against-iran.html",
-      "source": "El País English",
-      "publishedAt": "2026-12-31T12:45:02.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/DMYCIS2X5VMJ5BVISKTHX35FLM.jpg?auth=dc449b1c0c3770ca47479dc81038ef235060e3e5e39a6d5262ba3e14e3233f39",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-9b528dc0ad2e",
       "title": "South Africa: 'Worse Than Crisis Point' - Hospitals Face January Blood Shortages As Festive Trauma Surges",
       "summary": "[Daily Maverick] With national blood supplies down to just three days -- and parts of the Eastern Cape and North West at a critical two -- the South African National Blood Service is urging donors to step forward.",
@@ -3097,24 +3167,6 @@
       "topics": [
         "africa"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-138803d07ce1",
-      "title": "Mali: le président de la Jeunesse Tabital Pulaaku appréhendé à son tour par la sécurité d'État",
-      "summary": "Au Mali, le président de l'organisation communautaire peule Jeunesse Tabital Pulaaku a été appréhendé à son tour par la sécurité d'État. Moussa Dicko est entre les mains des services maliens de renseignement depuis le 30 décembre au soir.…",
-      "url": "https://www.rfi.fr/fr/afrique/20261231-mali-le-pr%C3%A9sident-de-la-jeunesse-tabital-pulaaku-appr%C3%A9hend%C3%A9-%C3%A0-son-tour-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
-      "source": "RFI Afrique",
-      "publishedAt": "2026-12-31T12:35:50.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/35e24dec-fc56-11ea-8a78-005056a98db9/w:1024/p:16x9/gettyimages-1165137161_0.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -3172,23 +3224,6 @@
       "calmTitle": "Sustainable Fashion: Dunusa’s thrift culture survives evictions, but traders struggle to adapt"
     },
     {
-      "id": "nou-347f3cbd87c7",
-      "title": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers",
-      "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T12:30:17.156Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-d215409026a4",
       "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
       "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and…",
@@ -3226,10 +3261,10 @@
       "calmTitle": "Fighting Spirit: Proteas carry hard-won confidence into next Test after showing character under pressure"
     },
     {
-      "id": "ang-05b92898ef7d",
-      "title": "Gaza and West Bank: Palestinians still facing death and violence",
-      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "id": "ang-e409f31f3244",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
       "source": "UN News",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "category": "Angles morts",
@@ -3239,7 +3274,7 @@
       "topics": [
         "diplomacy"
       ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -3258,6 +3293,24 @@
         "tech-investigations"
       ],
       "imageUrl": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/data-src-image-d4125d1e-f4c9-473e-8598-5b247551dac2-1.jpeg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-05b92898ef7d",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
+      "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "source": "UN News",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "diplomacy"
+      ],
+      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/24-12-2026-UNICEF-Gaza-05.jpg/image560x340cropped.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -3294,24 +3347,6 @@
         "diplomacy"
       ],
       "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-01.jpg/image560x340cropped.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-4d1c7e55fd9b",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-      "source": "UN News",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "diplomacy"
-      ],
-      "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image560x340cropped.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -3617,24 +3652,6 @@
       "calmScore": 0
     },
     {
-      "id": "ang-5b0d3adaf4a5",
-      "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
-      "summary": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko…",
-      "url": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
-      "source": "Mongabay",
-      "publishedAt": "2026-12-31T09:23:05.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Science, Nature & Climate",
-      "topics": [
-        "biodiversity"
-      ],
-      "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30102243/20-1-768x512.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-5528b96a0f42",
       "title": "Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent",
       "summary": "L’Agence de la transition écologique (Ademe) a mené deux études sur la qualité de l’air dans les salles de sport municipales. Elle en tire plusieurs constats et des voies d’amélioration.",
@@ -3826,24 +3843,6 @@
         "design-lifestyle"
       ],
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/phTpduwAWfNXcvGmBz9VvF-1920-80.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-747a06fc1408",
-      "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
-      "summary": "From quiet streets to hastily organized demonstrations, Matanzas offers a glimpse of Cuban society confronting the aftermath of a U.S. military attack",
-      "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
-      "source": "Global Voices",
-      "publishedAt": "2026-12-31T06:09:33.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "society"
-      ],
-      "imageUrl": "https://globalvoices.org/wp-content/uploads/2026/12/Escenario-montado-en-la-Plaza-de-la-Vigia-952x600-1-400x300.webp",
       "calmMode": true,
       "calmScore": 0
     },
@@ -4041,24 +4040,6 @@
         "food"
       ],
       "imageUrl": "https://assets.bonappetit.com/photos/687fb47da36a491228fc132a/master/pass/7.21_BA_Best-Healthy-Meal-Delivery-Services.2.2.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-dcf92e2ed12c",
-      "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
-      "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
-      "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
-      "source": "Global Voices",
-      "publishedAt": "2026-12-30T20:13:00.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "society"
-      ],
-      "imageUrl": "https://globalvoices.org/wp-content/uploads/2026/12/Untitled-Design-33-400x300.webp",
       "calmMode": true,
       "calmScore": 0
     },
@@ -4728,6 +4709,23 @@
       "calmScore": 0
     },
     {
+      "id": "nou-9323e415e623",
+      "title": "Here are the climate highs and lows of 2026",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.…",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "category": "Nouveautés",
+      "country": "US",
+      "language": "en",
+      "region": "Tech, Science & Sobriety",
+      "topics": [
+        "tech"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
       "id": "ang-875065b00dbe",
       "title": "Jennifer Whiteside: ‘This Is a Marathon, Not a Sprint’",
       "summary": "The NDP’s interim leader on rebuilding the party. A Tyee interview.",
@@ -4746,24 +4744,6 @@
       "calmScore": 0
     },
     {
-      "id": "ang-c37b2be6e467",
-      "title": "Piecing Taiwan into the world, one puzzle at a time",
-      "summary": "Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles — sparking conversation, community, and agency.",
-      "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
-      "source": "Global Voices",
-      "publishedAt": "2026-12-30T08:27:05.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "society"
-      ],
-      "imageUrl": "https://globalvoices.org/wp-content/uploads/2026/12/Screenshot-2026-12-03-151556-400x300.webp",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-a54f25770406",
       "title": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
       "summary": "Nigeria’s hypemen are heirs to the praise-singers. The difference? Now anyone with cash can buy the praise.",
@@ -4777,6 +4757,24 @@
       "topics": [
         "africa"
       ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-4030b4ccba4a",
+      "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+      "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the world, lawmakers and…",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+      "source": "EFF Deeplinks",
+      "publishedAt": "2026-12-29T17:27:16.000Z",
+      "category": "Angles morts",
+      "country": "US",
+      "language": "en",
+      "region": "Tech, Science & Sobriety",
+      "topics": [
+        "digital-rights"
+      ],
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_free_speech.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -4914,6 +4912,23 @@
       "region": "Food, Health & Wellness",
       "topics": [
         "cuisine"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-2269734b277e",
+      "title": "Japan: National Plan Sidelines Safe Sport Center",
+      "summary": "(Tokyo) – Japan’s newly adopted Fourth Sport Basic Plan fails to include an independent Safe Sport Center, the Japan Safe Sport Project (JSSP), Sport for Creating Pathways Japan (S.C.P. Japan), Human Rights Watch, and Katsumi Mori,…",
+      "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
+      "source": "Human Rights Watch",
+      "publishedAt": "2026-12-24T17:10:00.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "human-rights"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -5119,23 +5134,6 @@
       "category": "Angles morts",
       "country": "GB",
       "language": "en",
-      "region": "Science, Nature & Climate",
-      "topics": [
-        "climate"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-b3e5b058d1ad",
-      "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
-      "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun…",
-      "url": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "source": "Bon Pote",
-      "publishedAt": "2026-12-18T07:45:49.000Z",
-      "category": "Angles morts",
-      "country": "FR",
-      "language": "fr",
       "region": "Science, Nature & Climate",
       "topics": [
         "climate"
