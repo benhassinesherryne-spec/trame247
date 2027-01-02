@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:28:20.645Z",
+  "generatedAt": "2027-01-02T05:16:50.981Z",
   "maxArticles": 300,
   "totalArticles": 300,
   "articles": [
@@ -9,7 +9,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
       "source": "Vogue",
-      "publishedAt": "2027-01-01T23:27:48.000Z",
+      "publishedAt": "2027-01-02T05:15:25.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -27,7 +27,7 @@
       "summary": "",
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
       "source": "Vogue",
-      "publishedAt": "2027-01-01T23:27:48.000Z",
+      "publishedAt": "2027-01-02T05:15:25.000Z",
       "category": "Nouveautés",
       "country": "US",
       "language": "en",
@@ -40,12 +40,12 @@
       "calmScore": 0
     },
     {
-      "id": "hab-a311542a832c",
-      "title": "N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
-      "summary": "North Korean leader Kim Jong-un has visited the mausoleum for his late father and grandfather in Pyongyang on New Year's Day to pay tribute to the country's late leaders, state media reported Saturday. Kim made the visit to the Kumsusan…",
-      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270102/n-korean-leader-kim-visits-mausoleum-to-honor-late-leaders-on-new-years-day",
+      "id": "hab-90a783adc79a",
+      "title": "Struggling with your New Year's resolution? Why you shouldn't give up too soon",
+      "summary": "Click here for more articles by Kormedi.com. \"This year, I'm definitely going to lose weight.\" You lace up your running shoes on New Year's Day, determined to get in shape. A few months later, however, those shoes are gathering dust in…",
+      "url": "https://www.koreatimes.co.kr/southkorea/health/20270102/struggling-with-your-new-years-resolution-why-you-shouldnt-give-up-too-soon",
       "source": "Korea Times",
-      "publishedAt": "2027-01-01T23:27:03.000Z",
+      "publishedAt": "2027-01-02T05:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -53,17 +53,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/02/8cf1efb4-df31-425f-9b39-1c86b5f2a2ef.jpg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/02/f8675cdd-b0b5-4f72-9761-b15f92a5438c.jpeg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-4e170db5ef87",
-      "title": "[NEW YEAR SPECIAL] What would S. Korean-led defense look like if OPCON is transferred?",
-      "summary": "Before a South Korean general can take wartime command of allied forces, officers from both South Korea and the United States have to decide which units would carry out the fight, how to reorganize the command structure and whether to…",
-      "url": "https://www.koreatimes.co.kr/southkorea/defense/20270102/new-year-special-what-would-s-korean-led-defense-look-like-if-opcon-is-transferred",
+      "id": "hab-345009ef818e",
+      "title": "Park Bo-young, Gong Myung spark 2027's 1st celebrity dating rumors",
+      "summary": "Actors Park Bo-young and Gong Myung have become the subjects of Korea's first major celebrity dating rumors of 2027, with their shared management agency saying it is looking into reports that the two are romantically involved. On…",
+      "url": "https://www.koreatimes.co.kr/entertainment/20270102/park-bo-young-gong-myung-spark-2027s-1st-celebrity-dating-rumors",
       "source": "Korea Times",
-      "publishedAt": "2027-01-01T23:27:03.000Z",
+      "publishedAt": "2027-01-02T05:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -71,18 +71,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/24/87c8a549-1532-40fc-adf0-97abdb359314.jpg",
-      "calmMode": false,
-      "calmScore": 36,
-      "calmTitle": "[NEW Year Special] What would S. Korean-led defense look like if Opcon is transferred?"
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/02/fee1377a-0343-41cd-baf9-0cbbed3b0c13.jpeg",
+      "calmMode": true,
+      "calmScore": 0
     },
     {
-      "id": "hab-ba2b1cb4996f",
-      "title": "Korea seeks to turn K-culture boom into growth for regional tourism",
-      "summary": "The global success of Netflix's 2025 series \"When Life Gives You Tangerines\" did more than introduce international audiences to the lives of people on Jeju Island. It also sparked overseas interest in the island's landscapes, food and…",
-      "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20270102/korea-seeks-to-turn-k-culture-boom-into-growth-for-regional-tourism",
+      "id": "hab-cf7644d1a673",
+      "title": "A brief, unnecessarily detailed examination of Korean rice cake soup",
+      "summary": "My nephew is currently doing his mandatory military service up at the border, holding a gun, keeping an eye out for landmines and, when not messaging his girlfriend, presumably hoping that the latest batch of wars being started by the…",
+      "url": "https://www.koreatimes.co.kr/opinion/20270102/a-brief-unnecessarily-detailed-examination-of-korean-rice-cake-soup",
       "source": "Korea Times",
-      "publishedAt": "2027-01-01T23:27:03.000Z",
+      "publishedAt": "2027-01-02T05:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -90,17 +89,17 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/17/12a81e5c-042e-4905-897a-e3ee5888cf09.jpeg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/02/623002cb-8d89-4a64-9984-4d1647378f46.png",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-c7ad5a32fce0",
-      "title": "Savings banks still face hidden project financing risks: KIS",
-      "summary": "Eight Korean savings banks could face an additional 196.2 billion won ($147 million) in losses from real estate development lending under a stress scenario, with most of the potential losses coming from investments in funds set up to…",
-      "url": "https://www.koreatimes.co.kr/economy/20270102/savings-banks-still-face-hidden-project-financing-risks-kis",
+      "id": "hab-7db32b358bc0",
+      "title": "Korea to hold meeting on nationals' safety amid US-Israeli strikes on Iran",
+      "summary": "Foreign Minister Lim Woongsoon is set to chair a meeting Saturday to discuss measures to protect South Korean nationals in the Middle East following U.S. and Israeli strikes on Iran, officials said. The meeting, scheduled for 2:30 p.m.,…",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/20270102/korea-to-hold-meeting-on-nationals-safety-amid-us-israeli-strikes-on-iran",
       "source": "Korea Times",
-      "publishedAt": "2027-01-01T23:27:03.000Z",
+      "publishedAt": "2027-01-02T05:12:03.000Z",
       "category": "Habitudes",
       "country": "INTL",
       "language": "en",
@@ -108,53 +107,35 @@
       "topics": [
         "asia"
       ],
-      "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/31/399d8ca2-c708-433a-9c0f-1b0d3edec574.jpeg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-a61456cd2e81",
-      "title": "Les États-Unis et Israël lancent des frappes sur l’Iran",
-      "summary": "Des explosions ont été entendues tôt samedi matin à Téhéran et dans plusieurs autres villes du pays.",
-      "url": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
-      "source": "Radio-Canada",
-      "publishedAt": "2027-01-01T23:23:33.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-mojtaba-khameinei.jpg",
+      "imageUrl": "https://newsimg.koreatimes.co.kr/2027/01/02/b40d46bb-be71-47fe-89ce-9a6f4afae6d4.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-2db6e4b59772",
-      "title": "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
-      "summary": "The latest strikes could bring about a return to wide-scale fighting that could further threaten regional stability.",
-      "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
-      "source": "PBS NewsHour",
-      "publishedAt": "2027-01-01T23:16:01.000Z",
+      "id": "hab-ca1f5733322d",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get…",
+      "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T05:07:30.000Z",
       "category": "Habitudes",
-      "country": "US",
+      "country": "IN",
       "language": "en",
-      "region": "North America",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "news"
+        "india"
       ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T231233Z_1427323015_RC2ZJPAUJGBM_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL-1024x683.jpg",
+      "imageUrl": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "ang-7d174259667c",
-      "title": "US and Israel launch major strikes on Iran",
-      "summary": "US and Israel launch major strikes on Iran Submitted by MEE staff on Fri, 01/01/2027 - 22:56 The strike on Mashad was an Israeli assassination attempt aimed at killing a senior Iranian leader, several news outlets reported Off The US and…",
-      "url": "https://www.middleeasteye.net/news/explosions-heard-irans-mashhad",
+      "id": "ang-56d68a82fd53",
+      "title": "Debris from 'air defence interception' falls on Dubai building, one killed",
+      "summary": "Debris from 'air defence interception' falls on Dubai building, one killed One person has been killed and two others injured after debris from an air defence interception fell on a building in Dubai’s Nad Al Sheba area, according to the…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-air-defence-interception-falls-dubai-building-one-killed",
       "source": "Middle East Eye",
-      "publishedAt": "2027-01-01T23:14:50.000Z",
+      "publishedAt": "2027-01-02T05:06:08.000Z",
       "category": "Angles morts",
       "country": "INTL",
       "language": "en",
@@ -166,12 +147,210 @@
       "calmScore": 0
     },
     {
-      "id": "hab-3e8ebf9b4f28",
-      "title": "Live: Explosions heard in Iran as Trump reportedly weighs strike",
-      "summary": "Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.",
-      "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+      "id": "hab-24f0ebae6bbf",
+      "title": "Trump cites alleged Iranian fentanyl threat to justify new airstrikes",
+      "summary": "Trump claims Tehran was planning to 'disperse aerosolized fentanyl over large population centers.' He provides no evidence to support the assertion.",
+      "url": "https://www.rappler.com/world/middle-east/trump-alleged-iranian-fentanyl-threat-justify-new-airstrikes/",
+      "source": "Rappler",
+      "publishedAt": "2027-01-02T05:05:29.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://www.rappler.com/tachyon/2027/01/tehran-iran-israel-us-strikes-january-2-2027-scaled.jpeg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3e74afc04e45",
+      "title": "Are the Villars saying goodbye to Starmall EDSA Shaw?",
+      "summary": "Tarpaulins teasing a 'brighter star' and a Facebook rebrand are the latest hints that Starmall EDSA-Shaw could be changing hands as the Villars scramble to settle mounting debts",
+      "url": "https://www.rappler.com/newsbreak/inside-track/villar-starmall-edsa-shaw-sale/",
+      "source": "Rappler",
+      "publishedAt": "2027-01-02T05:05:25.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://www.rappler.com/tachyon/2025/05/newsbreak-inside-track.jpeg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-8a8f297b5ddb",
+      "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new…",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-02T05:02:28.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a892d64953b8",
+      "title": "Que voir au théâtre en 2027 ? Notre sélection des spectacles les plus attendus",
+      "summary": "Un chef-d’œuvre de Joël Pommerat, le retour d’Isabelle Huppert chez Bob Wilson, mais aussi le “Maldoror” de Julien Gosselin… Créations ou reprises, voici les pièces de théâtre et les comédies musicales qui nous font très envie pour 2027.",
+      "url": "https://www.telerama.fr/theatre-spectacles/que-voir-au-theatre-en-2027-notre-selection-des-spectacles-les-plus-attendus-7034569.php",
+      "source": "Télérama",
+      "publishedAt": "2027-01-02T05:02:01.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Culture, Fashion & Lifestyle",
+      "topics": [
+        "culture"
+      ],
+      "imageUrl": "https://www.telerama.fr/dist/assets/img/logos/Loader.svg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-3c4ae62e905a",
+      "title": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+      "summary": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle. Dopées par les ventes de puces électroniques dont la demande mondiale ne cesse de progresser, les exportations du pays ont bondi, en 2026, de plus…",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+      "source": "RFI Monde",
+      "publishedAt": "2027-01-02T05:01:59.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-7700ec6c8f9d",
+      "title": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+      "summary": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par…",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+      "source": "Le Monde",
+      "publishedAt": "2027-01-02T05:00:11.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/22/309/0/4500/2250/644/322/60/0/b2232e8_upload-1-ksht3pmhh4oo-afp-20240418-34pp6cb-v1-highres-franceenvironmentindustrypollutionwaterhealth.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-9fea3afcecd9",
+      "title": "Aux Etats-Unis, un Congrès démocrate prêt à contrer Trump et la Maison-Blanche",
+      "summary": "L’euphorie de leurs victoires aux élections de mi-mandat – dont certaines historiques – est passée. Ce dimanche, les Démocrates ouvrent un nouveau chapitre parlementaire sous le spectre de probables bras de fer avec la Maison-Blanche et…",
+      "url": "https://www.lesoir.be/791280/article/2027-01-02/aux-etats-unis-un-congres-democrate-pret-contrer-trump-et-la-maison-blanche",
+      "source": "Le Soir",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/02/node_791280/33960663/public/2027/01/02/122866091.jpeg?itok=f18fZv1N1798866041",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "nou-988e41e43681",
+      "title": "Charlene Austin and Keesje Heldoorn shake up how we tell architecture stories",
+      "summary": "Charlene Austin and Keesje Heldoorn of Okra Agency are part of a coterie of architecture curators challenging the status quo on how architecture is experienced, exhibited and examined",
+      "url": "https://www.wallpaper.com/architecture/charlene-austin-and-keesje-heldoorn-okra-agency-curators",
+      "source": "Wallpaper*",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "category": "Nouveautés",
+      "country": "GB",
+      "language": "en",
+      "region": "Culture, Fashion & Lifestyle",
+      "topics": [
+        "design-lifestyle"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/kkmPhRBpGXjDXV9B3qWef4-1920-80.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-53ecf1b4254d",
+      "title": "Tournai, un basculement à droite non sans polémiques",
+      "summary": "Depuis deux ans, et dans un contexte budgétaire difficile, la ville de Tournai est dirigée par les libéraux. Face à une opposition socialiste musclée, la bourgmestre Marie-Christine Marghem trace sa route… pas toujours sans heurts.",
+      "url": "https://www.lesoir.be/791281/article/2027-01-02/tournai-un-basculement-droite-non-sans-polemiques",
+      "source": "Le Soir",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "category": "Habitudes",
+      "country": "BE",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/02/node_791281/33960671/public/2027/01/02/122658353.jpeg?itok=KKTo0yCv1798866049",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-4228cb34a430",
+      "title": "In the Holy Land, crusaders turned sugar into an industry. The world would never be the same",
+      "summary": "A new exhibition at the Israel Museum explores a forgotten chapter in the history of the Kingdom of Jerusalem and the rise of a commodity that transformed global trade and our diets",
+      "url": "https://www.haaretz.com/israel-news/culture/2027-01-02/ty-article-magazine/.highlight/crusaders-turned-sugar-into-an-industry-the-world-would-never-the-same/000001a2-c1a3-df37-aff6-dbb3af530000",
+      "source": "Haaretz",
+      "publishedAt": "2027-01-02T04:57:31.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-c1d6-d02c-affb-efd6c76a0000/6e/ea/d051cd29498a913f7df28385025b/54353453.jpg?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-325b4ec8eeea",
+      "title": "Oil prices expected to surge further after latest strikes on Iran",
+      "summary": "Oil prices are expected to surge when markets open on Monday after the US and Israel launched new strikes on Iran , analysts have said. “Crude had begun pricing in this eventuality in the final trading session of December but one can…",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+      "source": "The National UAE",
+      "publishedAt": "2027-01-02T04:57:29.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/VMP62THTC2UCZ6PYVXTEKATFSA.jpg?auth=dc1c1ed0ba89ce295073c7d544afcc5890c12eff150eff4e601dcbfe219aff03&smart=true&width=8192&height=5464",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-0914e6b8d7ef",
+      "title": "Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87",
+      "summary": "John Nicholls, the Australian Football Hall of Fame Legend who was widely regarded as one of the most skilful and brilliant players in the game's history, has died at the age of 87.",
+      "url": "https://www.abc.net.au/news/2027-01-02/afl-hall-of-fame-carlton-legend-john-nicholls-obituary/107551382",
       "source": "ABC News Australia",
-      "publishedAt": "2027-01-01T23:08:27.000Z",
+      "publishedAt": "2027-01-02T04:50:49.000Z",
       "category": "Habitudes",
       "country": "AU",
       "language": "en",
@@ -179,9 +358,1212 @@
       "topics": [
         "oceania"
       ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/3ab40ed7db551fa32ed1446101fe775c?impolicy=wcms_crop_resize&cropH=1987&cropW=3532&xPos=0&yPos=103&width=862&height=485",
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/bbcbfab219d5eb61491ff294314f30f4?impolicy=wcms_crop_resize&cropH=1089&cropW=1936&xPos=0&yPos=0&width=862&height=485",
       "calmMode": true,
       "calmScore": 0
+    },
+    {
+      "id": "hab-45b76f71a634",
+      "title": "Mojtaba Khamenei: Iran's supreme leader who has ruled from the shadows",
+      "summary": "Mojtaba Khamenei, who was reportedly killed in renewed US-Israeli strikes, has long been regarded as one of the most influential figures within Iran’s ruling establishment. He ruled from the shadows for less than a year, never appearing…",
+      "url": "https://www.thenationalnews.com/news/2027/01/02/mojtaba-khamenei-irans-supreme-leader-who-has-ruled-from-the-shadows/",
+      "source": "The National UAE",
+      "publishedAt": "2027-01-02T04:50:35.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/JERXTYOXLNGV7MNKTK6LFM56GU.JPG?auth=101fe8870b0f33611b7ab775a821f5e0fd78d8a818a00a805ad7a6553276209b&smart=true&width=3917&height=2611",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-c291fe9bf6be",
+      "title": "Iran calls for emergency UN Security Council meet to address 'aggression'",
+      "summary": "Iran calls for emergency UN Security Council meet to address 'aggression' Iran has called for an emergency meeting of the United Nations Security Council after the United States and Israel launched attacks across the country. \"In an…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-calls-emergency-un-security-council-meet-address-aggression",
+      "source": "Middle East Eye",
+      "publishedAt": "2027-01-02T04:49:25.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-cc2fc8ae80ef",
+      "title": "Being cynical is ruining your life. But there is a way out",
+      "summary": "Cynics tend to earn less, exercise poorer judgment and suffer from worse health. A growing body of research suggests that trusting others isn't nearly as naive as we think",
+      "url": "https://www.haaretz.com/science-and-health/2027-01-02/ty-article-magazine/being-cynical-is-ruining-your-life-but-there-is-a-way-out/000001a2-c0cd-d347-a7a3-c5cd76fb0000",
+      "source": "Haaretz",
+      "publishedAt": "2027-01-02T04:47:58.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://gif.haarets.co.il/bs/000001a2-c0ce-da8c-a9e3-dafe747e0000/0c/a7/bf020b524725885ef693c8139d4c/cynical-promotion.gif?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-f6f5a9bcb7d0",
+      "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+      "summary": "Le sud de la Californie a débuté 2027 avec jusqu'à 5 centimètres de pluie par heure dans certains endroits.",
+      "url": "https://ici.radio-canada.ca/article/info/2310838/pluies-inondations-glissements-terrain-californie",
+      "source": "Radio-Canada",
+      "publishedAt": "2027-01-02T04:44:22.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/californie-inondations-el-nino.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-7e4065a80e1b",
+      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+      "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures…",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-02T04:42:53.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-69144f956b00",
+      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+      "summary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United…",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "source": "France 24 EN",
+      "publishedAt": "2027-01-02T04:41:36.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-5a12a7688372",
+      "title": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE",
+      "summary": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE Joran says its forces intercepted seven missiles from Iran, while Saudi Arabia issues all-clear in two provinces after danger alerts as Iran continues to target…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae",
+      "source": "Middle East Eye",
+      "publishedAt": "2027-01-02T04:38:53.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": false,
+      "calmScore": 28,
+      "calmTitle": "Jordan says seven missiles intercepted as Irgc hits bases in Saudi, UAE"
+    },
+    {
+      "id": "hab-a961221f6ba2",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T04:35:53.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-7032e4fe0f3c",
+      "title": "Alleged New Year's assault victim wakes from coma",
+      "summary": "A man who was allegedly punched in the head in the early hours of New Year's Day while in Devonport has woken from a coma with multiple bone fractures in his skull and cheeks.",
+      "url": "https://www.abc.net.au/news/2027-01-02/devonport-nye-assault-victim-cody-medcraft-recovery/107551142",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-02T04:30:41.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/4db3a1f2b6563188ffa89c45048c7ffd?impolicy=wcms_crop_resize&cropH=412&cropW=733&xPos=0&yPos=121&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-fd52daa3c38b",
+      "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+      "summary": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+      "source": "Le Monde",
+      "publishedAt": "2027-01-02T04:30:12.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a24d175ea87c",
+      "title": "Frappes américano-israéliennes en Iran : le guide suprême ciblé",
+      "summary": "Donald Trump a déclaré au New York Times qu’une des attaques visait le guide suprême iranien Mojtaba Khamanei.",
+      "url": "https://ici.radio-canada.ca/info/en-direct/1014774/iran-explosions-teheran-machhad-trump",
+      "source": "Radio-Canada",
+      "publishedAt": "2027-01-02T04:24:45.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/iran-guide-supreme.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6fad6919ab52",
+      "title": "What we know so far about the renewed Iran war",
+      "summary": "The Iran war resumed as the US and Israel began a new bombing campaign against senior political and military leaders, as well as nuclear sites, in a major escalation of the 10-month conflict. Iran retaliated with missile and drone attacks…",
+      "url": "https://www.thenationalnews.com/news/mena/2027/01/02/what-we-know-so-far-about-the-renewed-iran-war/",
+      "source": "The National UAE",
+      "publishedAt": "2027-01-02T04:24:31.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/HQJDCUDTH6ZQXXZPFRRTM7DXFE.jpg?auth=a2f7075a43ae7ab4fb1e176473ba40e2b703e06fce3a6c7d9dc5ae2b6ef63eee&smart=true&width=5500&height=3667",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-12dcc6b507bc",
+      "title": "California storm disrupts New Year’s Day celebrations, triggers floods and mudslides",
+      "summary": "The storm closes major roads, submerges some neighborhoods in hip-deep water and leaves at least one person missing, with some flooding and mudslides affecting areas already scarred by recent wildfires",
+      "url": "https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/",
+      "source": "Rappler",
+      "publishedAt": "2027-01-02T04:21:37.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-9ea3d3af251f",
+      "title": "BMRDA launches app to verify approved layouts, plots before purchase",
+      "summary": "The app enables citizens to access layout approval details, approved layout plans, plot dimensions, developer information and available details of roads, parks and areas reserved for civic amenities",
+      "url": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T04:19:06.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "imageUrl": "https://th-i.thgim.com/public/incoming/qwul2m/article71880699.ece/alternates/LANDSCAPE_1200/Karnataka-High-GNVGFHLFP.3.jpg.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-12705d2610e6",
+      "title": "L’armée américaine a utilisé la « mère de toutes les bombes » contre l’Iran",
+      "summary": "La GBU-43 est une bombe à effet de souffle massif connue sous l’acronyme anglais MOAB.",
+      "url": "https://www.ledevoir.com/monde/moyen-orient/1035824/armee-americaine-utilise-mere-toutes-bombes-contre-iran",
+      "source": "Le Devoir",
+      "publishedAt": "2027-01-02T04:16:00.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-eed35d2a8a30",
+      "title": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+      "summary": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce revised provisions for cab services across the State.",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T04:15:40.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "imageUrl": "https://th-i.thgim.com/public/incoming/iodkdz/article71880796.ece/alternates/LANDSCAPE_1200/Bengaluru-commuGRQGIJ68J.3.jpg.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-c0a6744b2f5c",
+      "title": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+      "summary": "The deceased was identified as Polisetti Giri Babu of Krishna district",
+      "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-from-andhra-pradesh-dies-of-cardiac-arrest-at-pampa/article71882596.ece",
+      "source": "The Hindu",
+      "publishedAt": "2027-01-02T04:13:54.000Z",
+      "category": "Habitudes",
+      "country": "IN",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "india"
+      ],
+      "imageUrl": "https://th-i.thgim.com/public/incoming/8i9vdk/article71882627.ece/alternates/LANDSCAPE_1200/PTI12_31_2026_000024B.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-7b9fcf753b2d",
+      "title": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted",
+      "summary": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted The Islamic Revolutionary Guard Corps (IRGC) says its attacks destroyed Israel's Ministry of Defence and fuel depots at the Al Minhad US base in the United Arab…",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted",
+      "source": "Middle East Eye",
+      "publishedAt": "2027-01-02T04:13:21.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "calmMode": false,
+      "calmScore": 28,
+      "calmTitle": "Irgc says Israel's ministry of defence, US bases in Qatar and UAE targeted"
+    },
+    {
+      "id": "hab-c39567f8c8b7",
+      "title": "Community in shock after woman killed in random roadside attack",
+      "summary": "A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.",
+      "url": "https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-02T04:07:10.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/4a7e0ee1f0ab6d45644af34b98ee7dea?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-1761559b81d8",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T04:03:12.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-f09b41bfecee",
+      "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
+      "summary": "The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.",
+      "url": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
+      "source": "ABC News Australia",
+      "publishedAt": "2027-01-02T04:01:47.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "oceania"
+      ],
+      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/ebb8f985ce325f8aa0f724e87e77b4d5?impolicy=wcms_crop_resize&cropH=2009&cropW=3571&xPos=0&yPos=0&width=862&height=485",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-7a54280815b5",
+      "title": "Nos conseils de documentaires à voir en replay : Mory Sacko, la « Justine » de Sade, Marcello Mastroianni…",
+      "summary": "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé. Aujourd’hui, notamment, une relecture post-#MeToo de l’œuvre du marquis de Sade.",
+      "url": "https://www.lemonde.fr/culture/article/2027/01/02/nos-conseils-de-documentaires-a-voir-en-replay-mory-sacko-la-justine-de-sade-marcello-mastroianni_6827441_3246.html",
+      "source": "Le Monde",
+      "publishedAt": "2027-01-02T04:00:12.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Europe",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://img.lemde.fr/2026/12/02/13/0/3168/1584/644/322/60/0/8abc1ee_upload-1-z097ofxjjsey-le-marquis-de-sade-ou-les-malheurs-de-justine.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-7789f8c0280e",
+      "title": "Marco Rubio stakes his political future and Cuba’s on the same gamble",
+      "summary": "The US secretary of state, the son of Cuban immigrants, favors a surgical military operation that would not jeopardize a potential presidential bid",
+      "url": "https://english.elpais.com/usa/2027-01-02/marco-rubio-stakes-his-political-future-and-cubas-on-the-same-gamble.html",
+      "source": "El País English",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "Habitudes",
+      "country": "ES",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "imageUrl": "https://images.english.elpais.com/resizer/v2/2GPSH6WZWNLF7CTPMDGQZLQYGA.jpg?auth=a3a8d0f9e4d23c58b7758c01f3c34957e3ea553cc7879f91325d04bb395dd54a",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6863a43fdcf4",
+      "title": "The Gulf's next LNG challenge is confidence, not capacity",
+      "summary": "The next liquefied natural gas cycle will not be won on the cost of gas alone. The Gulf's low-cost resources remain a major advantage, but the events of 2026 have raised new questions about the dependability of supply, and buyers are now…",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/the-gulfs-next-lng-challenge-is-confidence-not-capacity/",
+      "source": "The National UAE",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "Habitudes",
+      "country": "AE",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://www.thenationalnews.com/resizer/v2/AWWOWRLVMYS5IE74A5WN3SHC5I.jpg?auth=e53f92a64ddcc167d6a30c1371abfb56431576cd0f34650faac21338ccb4fe2f&smart=true&width=462&height=308",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-dfa65820a98e",
+      "title": "Epstein’s ghost haunts Trump until the end of his term",
+      "summary": "Congress is setting the stage for a showdown with the president after overturning his veto of a law that requires the government release two million pending documents related to the case of the pedophile financier",
+      "url": "https://english.elpais.com/usa/2027-01-02/epsteins-ghost-haunts-trump-until-the-end-of-his-term.html",
+      "source": "El País English",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "Habitudes",
+      "country": "ES",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "imageUrl": "https://images.english.elpais.com/resizer/v2/KBFUYMPCOVEXREQADMLTRJVYWA.JPG?auth=a830a22526cf76631ecdd57848c0e6cd0013b141066597d9676b4f06db95bf61",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6a0a2d395fad",
+      "title": "Joseph Asunka, from Afrobarometer: ‘Africans have become disillusioned with the old colonial powers, which is why they see China very positively’",
+      "summary": "Citizens across Africa are frustrated with the erosion of rights and freedoms in their countries, according to the director of the institution that tracks attitudes on the continent",
+      "url": "https://english.elpais.com/international/2027-01-02/joseph-asunka-from-afrobarometer-africans-have-become-disillusioned-with-the-old-colonial-powers-which-is-why-they-see-china-very-positively.html",
+      "source": "El País English",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "Habitudes",
+      "country": "ES",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "imageUrl": "https://images.english.elpais.com/resizer/v2/BBP463LAKJG5ZLJCB5EVKVWA4U.jpg?auth=bbed9ce916c804216602fe3b649fa662d47972819af0509b4297accf6a258c21",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-de9f9b966592",
+      "title": "Saudi Arabia suffers biggest economic setback in five years due to the Strait of Hormuz and Houthi attacks",
+      "summary": "The economy will decline significantly this year, and the regime is seeing its grandiose dreams scaled back, postponed, or even abandoned",
+      "url": "https://english.elpais.com/economy-and-business/2027-01-02/saudi-arabia-suffers-biggest-economic-setback-in-five-years-due-to-the-strait-of-hormuz-and-houthi-attacks.html",
+      "source": "El País English",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "category": "Habitudes",
+      "country": "ES",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "imageUrl": "https://images.english.elpais.com/resizer/v2/MWGALAD5P5N3PO5IPJCTMIGOAU.jpg?auth=ff3489a50d413e1305c21fe4b3be41476b8a3f802bac2f25c76d5afa464a9844",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ee938c646a5e",
+      "title": "Les États-Unis et Israël frappent à nouveau l’Iran",
+      "summary": "Ces frappes interviennent à la veille de la prise de contrôle du Congrès américain par les démocrates.",
+      "url": "https://ici.radio-canada.ca/article/info/2310840/iran-frappes-israel-etats-unis-explosions",
+      "source": "Radio-Canada",
+      "publishedAt": "2027-01-02T03:58:04.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/teheran-iran-missile.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-a295a1ca6cb4",
+      "title": "Niger: le président Tiani accorde un délai supplémentaire d'une semaine à la communauté Mahamid pour quitter le pays",
+      "summary": "Annoncé dans la soirée du jeudi 31 décembre, à quelques heures seulement de la fin du délai initial fixé par les autorités nigériennes, ce report accordé à la demande de l'Algérie intervient alors que l'exode en cours de la communauté…",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-niger-le-pr%C3%A9sident-tiani-accorde-un-d%C3%A9lai-suppl%C3%A9mentaire-d-une-semaine-%C3%A0-la-communaut%C3%A9-mahamid-pour-quitter-le-pays",
+      "source": "RFI Afrique",
+      "publishedAt": "2027-01-02T03:52:38.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/03631796-e7e3-11f1-b780-ebb478925cf0/w:1024/p:16x9/Photo-3-Daboua.png",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-98731292a686",
+      "title": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+      "summary": "Au Burkina Faso, une vingtaine de civils - dont plusieurs enfants - ont été tués par l'armée burkinabè lundi 28 décembre à Tataye, dans le nord du pays, près de la frontière malienne, selon des informations vérifiées par la rédaction en…",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+      "source": "RFI Afrique",
+      "publishedAt": "2027-01-02T03:52:24.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/0639fb52-0439-11f2-9a88-b345180e84f4/w:1024/p:16x9/2024-09-02-lundi-Burkina-Faso-carte-du-pays-FMM-Studio-graphique.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-15b4afc1e8e2",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T03:52:07.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-daa1808d85c9",
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an…",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-02T03:52:06.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-83b9c9bbb4fe",
+      "title": "Mali: Assimi Goïta annonce pour la seconde fois des concertations sur les partis politiques",
+      "summary": "Au Mali, le président de transition, le général Assimi Goïta, a promis lors de ses voeux à la nation, jeudi 31 décembre, que des concertations nationales seraient organisées pour préparer un avant-projet de loi sur les conditions de…",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-mali-assimi-go%C3%AFta-annonce-pour-la-seconde-fois-des-concertations-sur-les-partis-politiques",
+      "source": "RFI Afrique",
+      "publishedAt": "2027-01-02T03:51:53.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/317f56a8-a546-11ef-a515-005056a90284/w:1024/p:16x9/FMM%20Studio%20graphique%20-%20RFI%20archive%20Carte%20pays%20Afrique%20-%20Mali%20et%20sa%20capitale%20Bamako%20avec%20logo%20RFI.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-da4406036f5d",
+      "title": "En frappant l’Iran, Trump engage la confrontation avec le nouveau Congrès démocrate",
+      "summary": "Le chef des démocrates à la Chambre des représentants assure qu’ils présenteront une loi pour stopper le conflit.",
+      "url": "https://www.ledevoir.com/monde/etats-unis/1035821/frappant-iran-trump-engage-confrontation-nouveau-congres-democrate",
+      "source": "Le Devoir",
+      "publishedAt": "2027-01-02T03:40:36.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ecb2bfdda975",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "source": "NPR News",
+      "publishedAt": "2027-01-02T03:38:24.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-928c2495987d",
+      "title": "Eyewitness footage captures smoke and explosion in northeastern Iran",
+      "summary": "An eyewitness captured smoke rising into the night sky followed by an explosion in the Iranian city of Mashhad on Saturday as the U.S. and Israel struck targets in the country.",
+      "url": "https://www.theglobeandmail.com/world/video-eyewitness-footage-captures-smoke-and-explosion-in-northeastern-iran/",
+      "source": "The Globe and Mail",
+      "publishedAt": "2027-01-02T03:30:19.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F01-02-2027%2Ft_5466b2ae0e22474982c85d78c775f8b5_name_2027_01_02T030720Z_2_LOV869602012027RP1_RTRMADV_STREAM_5128_16X9__jpg_IRAN_CRISIS_MASHHAD_UGC_CAPTIONED_.jpg?auth=291c94dac61c73e672622c307618a40bd565159b24f6b8ee20cc3172f6784615&smart=true&width=1280&height=720",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-ce11c3a86e79",
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "summary": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in public since, even in a photograph or audio recording",
+      "url": "https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/",
+      "source": "Rappler",
+      "publishedAt": "2027-01-02T03:28:28.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://www.rappler.com/tachyon/2026/03/2026-03-08T233924Z_612463084_RC2N0KAV6O4X_RTRMADP_3_IRAN-CRISIS-LEADER-scaled.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-157dc110b8d0",
+      "title": "Ruée aux abris à Tel-Aviv sous les tirs de missiles iraniens",
+      "summary": "Les habitants se sont rués vers les abris antiaériens au son des sirènes alertant de tirs de missiles iraniens.",
+      "url": "https://www.ledevoir.com/monde/moyen-orient/1035818/ruee-abris-tel-aviv-sous-tirs-missiles-iraniens",
+      "source": "Le Devoir",
+      "publishedAt": "2027-01-02T03:17:51.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-41993b096e7b",
+      "title": "A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds",
+      "summary": "It's all in the angle. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "url": "https://www.sciencealert.com/a-small-change-to-the-way-you-walk-could-help-protect-your-knees-from-osteoarthritis-study-finds",
+      "source": "ScienceAlert",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Science, Nature & Climate",
+      "topics": [
+        "science"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-940d61fe21e5",
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T02:47:19.000Z",
+      "category": "Habitudes",
+      "country": "QA",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-3771a42c2980",
+      "title": "US and Israel launch strikes on Iran",
+      "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "source": "France 24 EN",
+      "publishedAt": "2027-01-02T02:29:23.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-cfd023ce6af8",
+      "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+      "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-02T02:25:34.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg",
+      "calmMode": false,
+      "calmScore": 28,
+      "calmTitle": "Watch Live: Trump speaks after new U.S.-Israel strikes on Iran"
+    },
+    {
+      "id": "hab-d3b983f5e60e",
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory…",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian World",
+      "publishedAt": "2027-01-02T02:24:40.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-f19fb07f98fb",
+      "title": "IDF officials: Iran offensive aims to further weaken regime, nuclear program",
+      "summary": "IDF officials confirmed that the opening strikes targeted the Iranian regime's leadership. A source familiar with the details said a target struck in Mashhad was Iran's supreme leader, Mojtaba Khamenei. The fates of the leaders remains…",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/.premium/idf-officials-iran-offensive-aims-to-further-weaken-regime-nuclear-program/000001a2-d414-d295-a7ef-dedd1b160000",
+      "source": "Haaretz",
+      "publishedAt": "2027-01-02T02:10:50.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d383-d295-a7ef-dfcb94650001/8d/b3/421edcac46f991a0e809a48287cf/whatsapp-image-2027-01-02-at-00-18-52.webp?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-f55543ac81c8",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears…",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "source": "France 24 EN",
+      "publishedAt": "2027-01-02T02:04:40.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2321413282a4",
+      "title": "Something Strange Is Happening to Lightning Around China's Offshore Wind Farms",
+      "summary": "A change in weather. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "url": "https://www.sciencealert.com/something-strange-is-happening-to-lightning-around-chinas-offshore-wind-farms",
+      "source": "ScienceAlert",
+      "publishedAt": "2027-01-02T02:00:00.000Z",
+      "category": "Habitudes",
+      "country": "AU",
+      "language": "en",
+      "region": "Science, Nature & Climate",
+      "topics": [
+        "science"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-8b0a6aa9fe81",
+      "title": "Iran airstrikes condemned by U.S. Democrats, who vow to use majority in Congress to end war",
+      "summary": "Hakeem Jeffries and Chuck Schumer say they'll 'deploy every tool available' to stop the war when new Congress convenes Sunday. Republicans, AIPAC issue statements in support of Trump",
+      "url": "https://www.haaretz.com/us-news/2027-01-02/ty-article/.premium/iran-strikes-bashed-by-democrats-who-vow-to-use-congress-majority-to-end-war/000001a2-d405-d295-a7ef-decd8f130000",
+      "source": "Haaretz",
+      "publishedAt": "2027-01-02T01:55:41.000Z",
+      "category": "Habitudes",
+      "country": "IL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "middle-east"
+      ],
+      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d40a-dc56-a5ef-d73b28dc0000/4b/5c/d4b80d0a4b949f0c66578b780ae5/634174.jpg?width=108&height=81",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-73a9767cdada",
+      "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+      "summary": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau social. Il…",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+      "source": "France 24 FR",
+      "publishedAt": "2027-01-02T01:48:04.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.france24.com/media/display/64a292fc-064c-11f2-b734-dda51d11c6f2/w:1024/p:16x9/NW332026-O-01-20270102-01.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-7af08efb973c",
+      "title": "Democrats vow to challenge Trump’s tariffs on Canada as they prepare to take control of Congress",
+      "summary": "U.S. President may be trying to secure leverage in trade negotiations before legislators seek to curb his powers",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-canada-us-tariffs-trump-carney-january-1/",
+      "source": "The Globe and Mail",
+      "publishedAt": "2027-01-02T01:25:37.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/34BP2D3V5ZGYNNI7SVMVH3IV6U.jpg?auth=7463ad58df69d821fb2907376a5a32748de109853c68f975e5598e692d119454&smart=true&width=5165&height=3443",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-86e7d51a963e",
+      "title": "Iran military launch missile, drone attacks against US military infrastructure",
+      "summary": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
+      "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2027-01-02T01:21:00.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--epnfHdVJ--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/Iran_US_War_66761.jpg?itok=B5cg_4Qs",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-564d09578b3b",
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "source": "NPR News",
+      "publishedAt": "2027-01-02T01:13:46.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-b11823b32a0f",
+      "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
+      "summary": "One official told The Intercept the Trump administration targeted Iran’s supreme leader, Mojtaba Khamenei, as it did his father. The post U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes” appeared first on The…",
+      "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
+      "source": "The Intercept",
+      "publishedAt": "2027-01-02T00:43:35.000Z",
+      "category": "Angles morts",
+      "country": "US",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "investigations"
+      ],
+      "imageUrl": "https://theintercept.com/wp-content/uploads/2027/01/GettyImages-2311921509-e1798850391955.jpg?fit=3500%2C1750",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-e62e51e294cd",
+      "title": "🔴 En direct : les États-Unis et Israël frappent l'Iran, Téhéran avertit de \"lourdes conséquences\"",
+      "summary": "",
+      "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+      "source": "France 24 FR",
+      "publishedAt": "2027-01-02T00:35:23.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-42fcfd511b56",
+      "title": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+      "summary": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the DR Congo government in Kinshasa and a…",
+      "url": "https://allafrica.com/stories/202701020001.html",
+      "source": "AllAfrica",
+      "publishedAt": "2027-01-02T00:26:39.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-af43ce0efa96",
+      "title": "Live updates: U.S., Israel launch new strikes against Iran",
+      "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+      "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-02T00:00:21.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T235002Z_2116230135_RC2ZJPATNU9X_RTRMADP_3_IRAN-CRISIS-USA-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-a7a029425db5",
+      "title": "The Who to release first new album since 2019, says guitarist Pete Townshend",
+      "summary": "The 81-year-old musician revealed that the legendary British rock band has signed a new record deal, with a collection of songs due for delivery in late spring 2027.",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246",
+      "source": "Channel NewsAsia",
+      "publishedAt": "2027-01-01T23:58:43.000Z",
+      "category": "Habitudes",
+      "country": "INTL",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia"
+      ],
+      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--L1zPYEff--/c_crop,h_1125,w_2000,x_0,y_85/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/02/the-who-new-album-2027-pete-townshend.jpg?itok=pz4vgDIf",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "ang-9efc4eae079c",
+      "title": "Congo-Kinshasa: DR Congo - UN Chief Urges All Sides to Honour One-Month 'Humanitarian Pause'",
+      "summary": "[UN News] The UN's new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month \"humanitarian pause\" in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties and their allies to respect…",
+      "url": "https://allafrica.com/stories/202701010257.html",
+      "source": "AllAfrica",
+      "publishedAt": "2027-01-01T23:58:36.000Z",
+      "category": "Angles morts",
+      "country": "INTL",
+      "language": "en",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-2e67b78e4f68",
+      "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+      "summary": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions…",
+      "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T23:56:36.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/iran-1024x683.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-fc550f87aa9f",
+      "title": "Storm system brings flooding, tornadoes to Southern California",
+      "summary": "Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William Brangham reports.",
+      "url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+      "source": "PBS NewsHour",
+      "publishedAt": "2027-01-01T23:55:56.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/california-1024x576.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-616efb29a452",
+      "title": "«Entre chiens et louves»: le Cirque Le Roux entre en piste au théâtre des Champs-Elysées",
+      "summary": "C'est une première historique sous les dorures du théâtre des Champs-Élysées à Paris. Le temple de la musique classique s'ouvre aux arts du cirque. Connus pour leurs spectacles oniriques, à la croisée du drame et de la comédie, de la…",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20270101-entre-chiens-et-louves-le-cirque-le-roux-entre-en-piste-au-th%C3%A9%C3%A2tre-des-champs-elys%C3%A9es",
+      "source": "RFI Monde",
+      "publishedAt": "2027-01-01T23:53:24.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/c6bb67f0-05fe-11f2-92ad-595a5dbdf734/w:1024/p:16x9/TCE-Entre-Chiens-et-louves.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-6ea6a82d8674",
+      "title": "US, Israel launch new strikes on Iran",
+      "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
+      "source": "DW World",
+      "publishedAt": "2027-01-01T23:52:00.000Z",
+      "category": "Habitudes",
+      "country": "DE",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-5ee5dd0da3e5",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "source": "NPR News",
+      "publishedAt": "2027-01-01T23:48:46.000Z",
+      "category": "Habitudes",
+      "country": "US",
+      "language": "en",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-16e916dabbd8",
+      "title": "US, Israel launch new major combat operations against Iran as war spreads across region",
+      "summary": "Iran reports explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Saudi Arabia, Kuwait, Jordan and Iraq report Iranian attacks. Air…",
+      "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+      "source": "Euronews",
+      "publishedAt": "2027-01-01T23:43:42.000Z",
+      "category": "Habitudes",
+      "country": "EU",
+      "language": "en",
+      "region": "Europe",
+      "topics": [
+        "europe"
+      ],
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-593d52797f07",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T23:42:46.000Z",
+      "category": "Habitudes",
+      "country": "GB",
+      "language": "en",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-28b065167d24",
+      "title": "L'IA et la 3D au secours des amputés de Tanzanie: «J'ai l'impression de marcher sur de l'air»",
+      "summary": "En Tanzanie, l'intelligence artificielle et l'impression 3D ouvrent de nouvelles perspectives pour les patients amputés. Une entreprise à Dar es Salaam a développé une gamme de produits imprimés en totalité ou en partie en 3D. Une…",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20270101-l-ia-et-la-3d-au-secours-des-amput%C3%A9s-de-tanzanie-j-ai-l-impression-de-marcher-sur-de-l-air",
+      "source": "RFI Afrique",
+      "publishedAt": "2027-01-01T23:42:02.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "Middle East & Africa",
+      "topics": [
+        "africa"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/a361ad6e-0635-11f2-9de9-59ec80bf33d0/w:1024/p:16x9/protheseTazanie.jpg",
+      "calmMode": true,
+      "calmScore": 14
+    },
+    {
+      "id": "hab-fb55eed62cd7",
+      "title": "Les États-Unis et Israël frappent l’Iran",
+      "summary": "L’Iran a répliqué en jurant de « mettre à genoux » ses ennemis.",
+      "url": "https://www.ledevoir.com/monde/1035815/etats-unis-israel-frappent-iran",
+      "source": "Le Devoir",
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "category": "Habitudes",
+      "country": "CA",
+      "language": "fr",
+      "region": "North America",
+      "topics": [
+        "news"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "nou-60e265ac71c6",
+      "title": "Nepal offers insurance to help farmers coexist with wildlife",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/insurance/nepal-offers-insurance-to-help-farmers-coexist-with-wildlife",
+      "source": "Nikkei Asia",
+      "publishedAt": "2027-01-01T23:16:36.549Z",
+      "category": "Nouveautés",
+      "country": "JP",
+      "language": "en",
+      "region": "Asia-Pacific & Latin America",
+      "topics": [
+        "asia-economy"
+      ],
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-be2feec09431",
+      "title": "L'ancrage africain de TV5 Monde",
+      "summary": "TV5 Monde, la chaîne francophone qui rassemble 66 millions de téléspectateurs chaque semaine, renforce son ancrage sur le continent africain.",
+      "url": "https://www.rfi.fr/fr/podcasts/chronique-des-m%C3%A9dias/20270101-l-ancrage-africain-de-tv5-monde",
+      "source": "RFI Monde",
+      "publishedAt": "2027-01-01T23:10:10.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/d6e967e2-da22-11f1-a668-bf1914cabd52/w:1024/p:16x9/Kim-Younes-TV5-RFI-Studio32-c-Anthony-Ravera-7403.jpg",
+      "calmMode": true,
+      "calmScore": 14
     },
     {
       "id": "hab-79ee890d9150",
@@ -198,24 +1580,6 @@
         "news"
       ],
       "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-tele/16x9/zebre-nature.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-39c89640cf4b",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2027-01-01T23:06:33.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -256,10 +1620,28 @@
       "calmScore": 0
     },
     {
-      "id": "hab-c223547cb0df",
-      "title": "Les États-Unis et Israël frappent l’Iran",
+      "id": "hab-234ee3c9f3c9",
+      "title": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pays de riches»",
+      "summary": "Cela fait presqu'un an que Nicolas Maduro ne gouverne plus le Venezuela. Dans la nuit du 2 au 3 janvier 2026, il était capturé par des troupes d'élite américaines. Une opération spectaculaire et l'espoir pour des millions de Vénézuéliens…",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20270101-venezuela-un-an-apr%C3%A8s-la-chute-de-maduro-on-vit-comme-des-pauvres-dans-un-pays-de-riches",
+      "source": "RFI Monde",
+      "publishedAt": "2027-01-01T23:02:55.000Z",
+      "category": "Habitudes",
+      "country": "FR",
+      "language": "fr",
+      "region": "World",
+      "topics": [
+        "world"
+      ],
+      "imageUrl": "https://s.rfi.fr/media/display/eaecb7c4-062f-11f2-8b4a-b345180e84f4/w:1024/p:16x9/AP26008512494458.jpg",
+      "calmMode": true,
+      "calmScore": 0
+    },
+    {
+      "id": "hab-4ad7432d2df5",
+      "title": "Guerre en Iran : les États-Unis et Israël lancent «une attaque rarement vue dans l’ère militaire moderne»",
       "summary": "Plusieurs explosions ont été entendues à Téhéran et dans plusieurs autres villes d’Iran, selon des journalistes de l’AFP sur place et les médias officiels iraniens.",
-      "url": "https://www.lesoir.be/791271/article/2027-01-02/les-etats-unis-et-israel-frappent-liran",
+      "url": "https://www.lesoir.be/791271/article/2027-01-02/guerre-en-iran-les-etats-unis-et-israel-lancent-une-attaque-rarement-vue-dans",
       "source": "Le Soir",
       "publishedAt": "2027-01-01T23:02:45.000Z",
       "category": "Habitudes",
@@ -269,7 +1651,7 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/02/node_791271/33960368/public/2027/01/02/122925984.jpeg?itok=2cnEs0Nm1798845872",
+      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/02/node_791271/33960393/public/2027/01/02/122929813.jpeg?itok=6EsnEz_q1798849086",
       "calmMode": true,
       "calmScore": 0
     },
@@ -292,170 +1674,27 @@
       "calmScore": 0
     },
     {
-      "id": "hab-cb21bab499e0",
-      "title": "EN DIRECT - Iran: des explosions entendues dans le centre de Téhéran, à Machhad et à Ispahan",
-      "summary": "Une série d'explosions a été entendue dans le centre de Téhéran tôt samedi 2 janvier au matin. Le souffle des déflagrations a fait trembler les fenêtres des immeubles. Trois explosions ont été entendues un peu plus tôt à Machhad, la…",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
-      "source": "RFI Monde",
-      "publishedAt": "2027-01-01T23:01:42.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/e95a82ce-fdec-11f1-a4b0-dda51d11c6f2/w:1024/p:16x9/AP26320428549489-1.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-ec5504f8e480",
-      "title": "These kelpies and their owners are training for success",
-      "summary": "On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.",
-      "url": "https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604",
-      "source": "ABC News Australia",
-      "publishedAt": "2027-01-01T23:00:32.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/2a34a94d9498db71490e87ce1ae5d1c1?impolicy=wcms_crop_resize&cropH=3397&cropW=6040&xPos=365&yPos=104&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-500357049455",
-      "title": "Fake reviews can sound more human than human. Here's how to spot them",
-      "summary": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.",
-      "url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
-      "source": "ABC News Australia",
-      "publishedAt": "2027-01-01T23:00:00.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/faace37f9ce6bfc67fc3c6b17b72d43e?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=158&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-f2ead1b157d6",
-      "title": "Explosions reported in Iranian cities after Trump meets with security aides",
-      "summary": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions were not immediately clear. Continue reading...",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "source": "The Guardian World",
-      "publishedAt": "2027-01-01T22:58:36.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/e01bb42c9859a7020b0813b2d6f900c6104889d5/1000_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=008b284e2541d1eaa10eec0d97a9fc4e",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-e4cc2a25672e",
-      "title": "UK migrant crossings fall to lowest level in six years in 2026",
-      "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T22:52:42.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-6b666bd54a79",
-      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-      "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli source.",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-launch-fresh-strikes-iran-axios-reporter-says",
-      "source": "Middle East Eye",
-      "publishedAt": "2027-01-01T22:50:47.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-1430071742d6",
-      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-      "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the…",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "source": "The Guardian World",
-      "publishedAt": "2027-01-01T22:48:52.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-4a2915a2b037",
-      "title": "US-Israeli forces launch fresh military strikes against Iran",
+      "id": "nou-4df966ff0828",
+      "title": "Taiwan's trendy spots send Czech designer down Asian route",
       "summary": "",
-      "url": "https://www.channelnewsasia.com/world/us-israeli-forces-launch-fresh-military-strikes-against-iran-6746186",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2027-01-01T22:48:00.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
+      "url": "https://asia.nikkei.com/business/travel-leisure/taiwan-s-trendy-spots-send-czech-designer-down-asian-route",
+      "source": "Nikkei Asia",
+      "publishedAt": "2027-01-01T22:51:36.549Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "asia"
+        "asia-economy"
       ],
-      "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JT0smZ_j--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2027-01-01T222838Z_1_LYNXMPEN001K1_RTROPTP_3_IRAN-CRISIS.JPG?itok=5jtVRFGG",
       "calmMode": true,
       "calmScore": 0
     },
     {
-      "id": "hab-a9b013c6cdd5",
-      "title": "Alcaraz 'feeling ready' to defend Australian Open crown",
-      "summary": "Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.",
-      "url": "https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050",
-      "source": "ABC News Australia",
-      "publishedAt": "2027-01-01T22:46:40.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "oceania"
-      ],
-      "imageUrl": "https://live-production.wcms.abc-cdn.net.au/333aa2381331402fa3562b6e91283652?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-cec3d907035d",
-      "title": "Iran: Explosions hit Tehran, Mashhad — state media",
+      "id": "hab-448ea427136c",
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
       "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
-      "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
       "source": "DW World",
       "publishedAt": "2027-01-01T22:46:00.000Z",
       "category": "Habitudes",
@@ -466,12 +1705,12 @@
         "world"
       ],
       "calmMode": true,
-      "calmScore": 0
+      "calmScore": 14
     },
     {
-      "id": "hab-9eeb76eb6546",
-      "title": "EN DIRECT, Iran : des explosions entendues dans plusieurs villes dont Téhéran ; Israël active des sirènes d’alerte anti-aérienne sur son territoire",
-      "summary": "La préparation, par l’administration de Donald Trump, d’une nouvelle offensive d’ampleur contre l’Iran était évoquée depuis plusieurs jours dans les médias américains, mais Washington n’a pas communiqué pour l’instant.",
+      "id": "hab-6602b6341dda",
+      "title": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
+      "summary": "Les frappes visent les capacités nucléaires et militaires de l’Iran, a dit le premier ministre israélien, Gadi Eisenkot. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus audacieuse de…",
       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
       "source": "Le Monde",
       "publishedAt": "2027-01-01T22:45:31.000Z",
@@ -482,14 +1721,14 @@
       "topics": [
         "news"
       ],
-      "imageUrl": "https://img.lemde.fr/2027/01/01/720/0/8640/4320/644/322/60/0/c00d078_ftp-1-gbmiz42dvlkk-e5dac28aa0764212b08ca29ab0b91b4e-0-d010ade7ee2c4f718ef4086dc82a98cb.jpg",
+      "imageUrl": "https://img.lemde.fr/2027/01/02/500/0/6000/3000/644/322/60/0/2bdedb5_ftp-1-jwwxqqvbi0vj-1abe1ff2ee7c4c2386dff2f588c7ca28-0-4159d4cdbecc45b2be74275faf61ba6c.jpg",
       "calmMode": true,
       "calmScore": 14
     },
     {
-      "id": "hab-fd643b0a59b2",
-      "title": "U.S. strikes Iran in missile, aerial and drone attack, Trump says",
-      "summary": "Blasts rock Tehran and other cities after months of stalemate in the conflict",
+      "id": "hab-75308e02f8ee",
+      "title": "U.S., Israel launch joint strikes on Iran",
+      "summary": "Iran’s Supreme Leader, other senior leaders reportedly targeted in Israeli strikes",
       "url": "https://www.theglobeandmail.com/world/article-iran-threats-global-economy-us-strikes-january-1/",
       "source": "The Globe and Mail",
       "publishedAt": "2027-01-01T22:44:08.000Z",
@@ -500,7 +1739,7 @@
       "topics": [
         "world"
       ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/OYL7YAW2HZDHHFDW6SB2FX7KF4.JPG?auth=533e451e138733f5c1bfc489ba6dd0748d4851c8e06538cbe27888e77a2e3fa8&smart=true&width=5628&height=3752",
+      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/D4IGNNSTWBD75AIST5UOHR7TJ4.jpg?auth=70f81a4fee732f814dfe9215980854bbd6877b56a87a3619406f45bfc57699db&smart=true&width=3500&height=2334",
       "calmMode": true,
       "calmScore": 14
     },
@@ -513,23 +1752,6 @@
       "publishedAt": "2027-01-01T22:38:00.000Z",
       "category": "Habitudes",
       "country": "DE",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-0afb8d584b9c",
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T22:32:50.000Z",
-      "category": "Habitudes",
-      "country": "QA",
       "language": "en",
       "region": "World",
       "topics": [
@@ -557,58 +1779,21 @@
       "calmScore": 0
     },
     {
-      "id": "ang-eb2146d515cc",
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire",
-      "summary": "Turkey condemns Israel attacks on Gaza amid ceasefire Turkey has condemned Israel’s attacks on Gaza in a statement released by the country’s foreign ministry. “It is unacceptable that, despite the ceasefire, our brothers and sisters in…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire",
-      "source": "Middle East Eye",
-      "publishedAt": "2027-01-01T22:26:52.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
+      "id": "nou-b7662388de39",
+      "title": "'Conservatism no longer exists in Japan,' political scientist Katayama says",
+      "summary": "",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/conservatism-no-longer-exists-in-japan-political-scientist-katayama-says",
+      "source": "Nikkei Asia",
+      "publishedAt": "2027-01-01T22:26:36.549Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
-      "region": "Middle East & Africa",
+      "region": "Asia-Pacific & Latin America",
       "topics": [
-        "middle-east"
+        "asia-economy"
       ],
       "calmMode": true,
       "calmScore": 0
-    },
-    {
-      "id": "hab-7b4ae1bdc04f",
-      "title": "Israel, U.S. launch strikes on Iran; IDF orders Israelis to stay near shelters",
-      "summary": "",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000",
-      "source": "Haaretz",
-      "publishedAt": "2027-01-01T22:24:06.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d383-d295-a7ef-dfcb94650001/8d/b3/421edcac46f991a0e809a48287cf/whatsapp-image-2027-01-02-at-00-18-52.webp?width=108&height=81",
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "Israel, U.S. launch strikes on Iran; IDF orders Israelis to stay near shelters"
-    },
-    {
-      "id": "hab-01ef50967050",
-      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-      "summary": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
-      "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
-      "source": "Le Monde",
-      "publishedAt": "2027-01-01T22:24:04.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2027/01/01/615/0/7438/3719/644/322/60/0/0036a82_ftp-1-iysp0w8a6crd-afp-e3t86cq.jpg",
-      "calmMode": true,
-      "calmScore": 14
     },
     {
       "id": "hab-e6b1f6eb82dc",
@@ -625,41 +1810,6 @@
         "world"
       ],
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-b3ceedc9daae",
-      "title": "Haïti : 47 000 personnes déplacées depuis le début des affrontements avec les gangs",
-      "summary": "2500 soldats salvadoriens participent aux offensives contre les groupes criminels.",
-      "url": "https://ici.radio-canada.ca/article/info/2310831/haiti-47000-personnes-deplacees-gangs",
-      "source": "Radio-Canada",
-      "publishedAt": "2027-01-01T22:15:02.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/haiti-deplaces-carrefour.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-131c252077d9",
-      "title": "NBA-Davis says he fits Warriors style perfectly after blockbuster trade",
-      "summary": "",
-      "url": "https://www.channelnewsasia.com/sport/nba-davis-says-he-fits-warriors-style-perfectly-after-blockbuster-trade-6746176",
-      "source": "Channel NewsAsia",
-      "publishedAt": "2027-01-01T22:08:59.000Z",
-      "category": "Habitudes",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -682,23 +1832,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-7c2eacbd12d2",
-      "title": "Le condamné de la série «Making a Murderer» pourra sortir de prison 12 ans plus tôt",
-      "summary": "À 16 ans, Brendan Dassey a avoué avoir aidé son oncle à violer, tuer et incinérer une photographe au Wisconsin.",
-      "url": "https://www.ledevoir.com/actualites/justice/1035812/condamne-serie-making-murderer-pourra-sortir-prison-12-ans-plus-tot",
-      "source": "Le Devoir",
-      "publishedAt": "2027-01-01T22:03:33.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-131c5bbedd66",
       "title": "Plusieurs blessés, des milliers de foyers privés d’électricité… la France frappée par la tempête Eric",
       "summary": "Cinq personnes au moins ont été blessées par les intempéries de la tempête Eric ce vendredi en France, alors que deux départements ont été placés en vigilance rouge.",
@@ -717,18 +1850,18 @@
       "calmScore": 0
     },
     {
-      "id": "hab-aece87659e6d",
-      "title": "Karnataka gets new Chief Justice",
-      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T22:02:19.000Z",
-      "category": "Habitudes",
-      "country": "IN",
+      "id": "nou-933efffb1591",
+      "title": "Indian educator known for his 'Super 30' program takes math crusade online",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/education/indian-educator-known-for-his-super-30-program-takes-math-crusade-online",
+      "source": "Nikkei Asia",
+      "publishedAt": "2027-01-01T22:01:36.549Z",
+      "category": "Nouveautés",
+      "country": "JP",
       "language": "en",
       "region": "Asia-Pacific & Latin America",
       "topics": [
-        "india"
+        "asia-economy"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -748,60 +1881,6 @@
         "world"
       ],
       "imageUrl": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-35b2e7fa610c",
-      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
-      "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after…",
-      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
-      "source": "The Guardian World",
-      "publishedAt": "2027-01-01T21:59:00.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=140&quality=85&auto=format&fit=max&s=b9e8139fd5d6fa75e25b84380aea635f",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-c2818bd7c61a",
-      "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
-      "summary": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la…",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
-      "source": "France 24 FR",
-      "publishedAt": "2027-01-01T21:57:37.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-0ef8ebb9b76e",
-      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-      "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was…",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-      "source": "The Guardian World",
-      "publishedAt": "2027-01-01T21:54:17.000Z",
-      "category": "Habitudes",
-      "country": "GB",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4",
       "calmMode": true,
       "calmScore": 0
     },
@@ -840,23 +1919,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-273145ed72a8",
-      "title": "Several injured after truck explodes in New York",
-      "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T21:49:52.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-8efce3126942",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
@@ -875,112 +1937,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-9954e460a9b5",
-      "title": "New year storm hits California",
-      "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T21:46:06.000Z",
-      "category": "Habitudes",
-      "country": "QA",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-86ac54bd1f85",
-      "title": "Palestinian dies in Israeli custody after 19 months without charge or trial",
-      "summary": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on Friday after 19 months in detention,…",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-dies-israeli-custody-after-19-months-without-charge-or-trial",
-      "source": "Middle East Eye",
-      "publishedAt": "2027-01-01T21:43:23.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-e2a130952ff6",
-      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-      "summary": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18.",
-      "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
-      "source": "PBS NewsHour",
-      "publishedAt": "2027-01-01T21:42:50.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2020/01/RTX6XBWV-1024x715.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-d275415f3cc7",
-      "title": "Newsom opts California into federal school choice program dividing Democrats",
-      "summary": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states.",
-      "url": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
-      "source": "PBS NewsHour",
-      "publishedAt": "2027-01-01T21:33:12.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/deathrow-1024x683.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-8071a3b4b796",
-      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
-      "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply…",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
-      "source": "France 24 EN",
-      "publishedAt": "2027-01-01T21:31:53.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-ba1a27de0c2c",
-      "title": "Les grands disparus canadiens de 2026",
-      "summary": "De nombreuses personnalités canadiennes et québécoises nous ont quittés en 2026.Tour d'horizon des grands disparus de la dernière année.",
-      "url": "https://ici.radio-canada.ca/videos/1-10846238/grands-disparus-canadiens-2026",
-      "source": "Radio-Canada",
-      "publishedAt": "2027-01-01T21:23:10.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ohara-pumanaw-dead-71-home-alone-culkin-canadian.png",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-e0e3ab2b9d05",
       "title": "Senegal president wishes for 'less difficult' 2027 in New Year's address",
       "summary": "Senegal's President Bassirou Diomaye Faye said he had \"reasons to believe\" 2027 would be \"less difficult\" than 2026, in his New Year's address to the nation on Thursday.",
@@ -995,77 +1951,6 @@
         "africa"
       ],
       "imageUrl": "http://images.euronews.com/articles/stories/10/05/52/25/640x360_cmsv2_80273ceb-c63d-553d-8a2d-98b60bc00b41-10055225.jpg?1798829477",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-2c052fdeb5f5",
-      "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-      "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T21:22:17.000Z",
-      "category": "Habitudes",
-      "country": "IN",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "india"
-      ],
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works"
-    },
-    {
-      "id": "hab-bb630a30f66d",
-      "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-      "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
-      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T21:21:52.000Z",
-      "category": "Habitudes",
-      "country": "IN",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "india"
-      ],
-      "imageUrl": "https://th-i.thgim.com/public/incoming/pex8t2/article71881527.ece/alternates/LANDSCAPE_1200/MEDICINE_BOXES_AND_DRUG_WAREHOUSE_04.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-3df914449014",
-      "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
-      "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
-      "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
-      "source": "The Hindu",
-      "publishedAt": "2027-01-01T21:18:22.000Z",
-      "category": "Habitudes",
-      "country": "IN",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "india"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-0efc98886e5a",
-      "title": "Nathalie Baye, Loana, Kavinsky, Dolly Parton… ils et elles nous ont quittés en 2026",
-      "summary": "De nombreuses personnalités issues des domaines culturel, artistique, politique ou encore sportif nous ont quittés cette année. Retour sur ces décès qui ont marqué l’année 2026, et sur leur parcours parfois atypique.",
-      "url": "https://www.lesoir.be/791267/article/2027-01-01/nathalie-baye-loana-kavinsky-dolly-parton-ils-et-elles-nous-ont-quittes-en-2026",
-      "source": "Le Soir",
-      "publishedAt": "2027-01-01T21:11:42.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2027/01/01/node_791267/33960232/public/2027/01/01/122910768.png?itok=YArLoZrS1798843614",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1193,60 +2078,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-a7de1a5aec69",
-      "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-      "summary": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.",
-      "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
-      "source": "PBS NewsHour",
-      "publishedAt": "2027-01-01T20:38:24.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/06/2025-06-30T043554Z_287931145_RC2GCFA9SSTD_RTRMADP_3_USA-TRUMP-PARKS-1024x683.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-7a1b7940ade6",
-      "title": "Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
-      "summary": "En France, l'année 2026 aura été celle du rebond pour le secteur automobile. Après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse : +6,55% en un an, soit 1 739 059 voitures particulières immatriculées…",
-      "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
-      "source": "RFI Monde",
-      "publishedAt": "2027-01-01T20:37:26.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/f0cdd34c-0622-11f2-8f64-dda51d11c6f2/w:1024/p:16x9/FRANCE-AUTOMOBILE-BYD-VOITURES-ELECTRIQUES.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6ebd8ec84883",
-      "title": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
-      "summary": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations.",
-      "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
-      "source": "Le Monde",
-      "publishedAt": "2027-01-01T20:35:02.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2027/01/01/0/0/3902/1951/644/322/60/0/f46ab11_upload-1-aeu6geyq9ms7-afp-20150917-488739002-v4-highres-16thannualamericanamusicfestivalconferenceday.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-d6893acbe966",
       "title": "Louie Pérez, cofondateur de Los Lobos et batteur du tube «La Bamba», est mort à 73 ans",
       "summary": "Le musicien américain, compositeur et batteur du groupe de Los Angeles, est décédé jeudi. Avec Los Lobos, il a exploré l’identité mexicaine-américaine à travers un mélange de rock, blues et musiques latines Louie Pérez, co-fondateur du…",
@@ -1278,42 +2109,6 @@
         "fashion"
       ],
       "imageUrl": "https://assets.vogue.com/photos/66c0d55d9c02316218f129e5/master/pass/Lympatic%20Drainage.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-d9e2c693ac39",
-      "title": "U.S. intel agencies provide no evidence Cuba was planning imminent drone attack in brief to Congress",
-      "summary": "Cuba has denied it has any weapons that pose a threat and called American strikes an ‘international crime’",
-      "url": "https://www.theglobeandmail.com/world/article-us-intel-agencies-congress-cuba-drone-attack/",
-      "source": "The Globe and Mail",
-      "publishedAt": "2027-01-01T20:27:26.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/Q53YJII7ZFEMPNOK2QSN4VGG5Y.jpg?auth=0bebef87dd164a808c96aa3170149d41f9dbe9f0e029808d6a38fda446a6694a&smart=true&width=8115&height=5410",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-2eaa1e610cab",
-      "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
-      "summary": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
-      "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "source": "France 24 FR",
-      "publishedAt": "2027-01-01T20:15:15.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1353,58 +2148,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-68c22d9279b9",
-      "title": "Storm Eric disrupts New Year travel, cuts power across France",
-      "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
-      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
-      "source": "DW World",
-      "publishedAt": "2027-01-01T20:04:00.000Z",
-      "category": "Habitudes",
-      "country": "DE",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-903632c31cb6",
-      "title": "Une boîte de nuit bruxelloise ferme ses portes après 40 ans d’activité",
-      "summary": "Le Cactus Club à Bruxelles fermera ses portes après une dernière soirée ce samedi 2 janvier 2027.",
-      "url": "https://www.lesoir.be/791253/article/2027-01-01/une-boite-de-nuit-bruxelloise-ferme-ses-portes-apres-40-ans-dactivite",
-      "source": "Le Soir",
-      "publishedAt": "2027-01-01T20:03:50.000Z",
-      "category": "Habitudes",
-      "country": "BE",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://leseng.rosselcdn.net/sites/default/files/dpistyles_v2/ena_16_9_extra_big/2026/02/24/node_791253/33302333/public/2026/02/24/64699410.jpeg?itok=v2My4DgG1798833849",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-0114f252197c",
-      "title": "Louie Pérez, cofondateur du groupe Los Lobos, décède à l’âge de 73 ans",
-      "summary": "Le groupe Los Lobos se produit en tournée et enregistre des albums depuis les années 1970.",
-      "url": "https://www.ledevoir.com/culture/musique/1035809/louie-perez-cofondateur-groupe-los-lobos-decede-age-73-ans",
-      "source": "Le Devoir",
-      "publishedAt": "2027-01-01T20:01:11.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-7eb8fb1f45ee",
       "title": "El Jalapeño: Expat wearing red underwear for New Year’s Eve was unaware he also needed to wear pants",
       "summary": "The Mexican tradition of wearing red or other colorful underwear on New Year's Eve was misconstrued by a newly arrived expat, with awkward results. The post El Jalapeño: Expat wearing red underwear for New Year’s Eve was unaware he also…",
@@ -1418,42 +2161,6 @@
       "topics": [
         "latin-america"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-2576f34c02a9",
-      "title": "New Year’s storm batters California with drenching rains, blizzard in the mountains",
-      "summary": "Officials postponed until Saturday both the 138th Rose Parade and the Rose Bowl, a famous college football game",
-      "url": "https://www.theglobeandmail.com/world/article-california-new-years-storm-los-angeles-rose-bowl/",
-      "source": "The Globe and Mail",
-      "publishedAt": "2027-01-01T19:59:48.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://www.theglobeandmail.com/resizer/v2/TO7GZVPX5VCWFADWPNCPWZBRG4.jpg?auth=1dba6f65fb677c69ae9346c29c5e812e6e9e99e274dde87bfb3c69a23400de95&smart=true&width=8256&height=5504",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a45e7304697d",
-      "title": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
-      "summary": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la…",
-      "url": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
-      "source": "RFI Monde",
-      "publishedAt": "2027-01-01T19:51:34.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/f8916424-0616-11f2-be02-c96e65c7c051/w:1024/p:16x9/Blank-3-Grids-Collage-2.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1476,24 +2183,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-6d66654fa6b5",
-      "title": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
-      "summary": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
-      "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
-      "source": "Le Monde",
-      "publishedAt": "2027-01-01T19:41:31.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Europe",
-      "topics": [
-        "news"
-      ],
-      "imageUrl": "https://img.lemde.fr/2027/01/01/454/0/5448/2724/644/322/60/0/5ebdbcd_upload-1-dki5leh8dkro-afp-20131115-188073357-v3-highres-roundtablegenderinitaliancinemathe8thromefilm.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-adf0c00c33ca",
       "title": "A l’occasion des 50 ans de ses «Happy Diamonds», Chopard a fêté ses noces d’or avec la joaillerie",
       "summary": "Avec ses diamants se déplaçant librement, la collection «Happy Diamonds» est l’un des best-sellers de Chopard. Mais plus qu’un succès commercial, cette ligne qui a fêté en 2026 son jubilé témoigne de la trajectoire horlogère et joaillière…",
@@ -1507,77 +2196,6 @@
       "topics": [
         "news"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-7e8ffffdae50",
-      "title": "Un zèbre en fuite retrouvé sain et sauf",
-      "summary": "L’animal était en cours de transport vers une destination située hors de la province, lorsqu’il s’est enfui.",
-      "url": "https://www.ledevoir.com/actualites/1035806/zebre-fuite-region-hamilton-selon-police",
-      "source": "Le Devoir",
-      "publishedAt": "2027-01-01T19:19:00.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-94a199f8a52f",
-      "title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests",
-      "summary": "Hezbollah has been protesting for weeks against government restrictions on its military activities. Hezbollah leader Naim Qassem has vowed to continue demonstrations",
-      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2027-01-01/ty-article/lebanon-says-24-security-personnel-were-wounded-in-new-years-eve-protests/000001a2-d1eb-d304-a5e7-f9efd84e0000",
-      "source": "Haaretz",
-      "publishedAt": "2027-01-01T19:04:41.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d1f0-d304-a5e7-f9f7e04c0000/30/8f/e0fb1468442680e727a75780de0d/627977.jpg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-70cbda2514b8",
-      "title": "Al Nassr v Al Hilal ratings: Cristiano Ronaldo 5, Joao Felix 6; Ruben Neves 8, Ollie Watkins 5",
-      "summary": "In a game full of stars of world football, the Riyadh derby was settled by a Saudi Pro League veteran summoned from the bench by Al Hilal boss Simone Inzaghi. Al Hilal fans would have been disappointed to see their €70 million winger…",
-      "url": "https://www.thenationalnews.com/sport/football/2027/01/01/al-nassr-v-al-hilal-ratings-cristiano-ronaldo-5-joao-felix-6-ruben-neves-8-ollie-watkins-5/",
-      "source": "The National UAE",
-      "publishedAt": "2027-01-01T19:02:28.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/PSZZ7ONWNRFSNHUINHZ2XLFKYU?auth=3b4636c4ded35ffd9b77fc401ba7d76df503afbab4287fc22eeb11dd25d2e10c&smart=true&width=2157&height=1213",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-7c0497a090c4",
-      "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
-      "summary": "Au Mali, 15 civils ont été tués, mardi 29 décembre, par une frappe de drone de l'armée dans la région de Ménaka. L'Etat-major n'a pas communiqué sur cette frappe, mais c'est ce que RFI a pu recouper auprès de nombreuses sources locales.…",
-      "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
-      "source": "RFI Afrique",
-      "publishedAt": "2027-01-01T19:02:22.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/45b18960-d635-11ee-adbb-005056a97e36/w:1024/p:16x9/000_8VX6MA.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1630,41 +2248,6 @@
       "region": "Science, Nature & Climate",
       "topics": [
         "science"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-088c77009723",
-      "title": "Netanyahu and his loyalists have forgotten what it means to be Jewish",
-      "summary": "No member of the Jewish people has the right to undermine Israel's stability and endanger its existence",
-      "url": "https://www.haaretz.com/opinion/2027-01-01/ty-article-opinion/.premium/netanyahu-and-his-loyalists-have-forgotten-what-it-means-to-be-jewish/000001a2-d20f-d295-a7ef-decfdb230000",
-      "source": "Haaretz",
-      "publishedAt": "2027-01-01T18:45:27.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d22f-d304-a5e7-fbef77e80000/a6/10/5503933546ac8448d514bdb40aa0/569275.jpg?width=108&height=81",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-e556dfebd83f",
-      "title": "Quel avenir pour les relations entre le Canada et les États-Unis ?",
-      "summary": "Les dirigeants démocrates ont mentionné que mettre fin à la guerre commerciale avec le Canada serait une priorité absolue.",
-      "url": "https://www.ledevoir.com/economie/1035803/quel-avenir-relations-entre-canada-etats-unis",
-      "source": "Le Devoir",
-      "publishedAt": "2027-01-01T18:33:00.000Z",
-      "category": "Habitudes",
-      "country": "CA",
-      "language": "fr",
-      "region": "North America",
-      "topics": [
-        "news"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -1741,60 +2324,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-1da5dc38098a",
-      "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-      "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche…",
-      "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-      "source": "France 24 EN",
-      "publishedAt": "2027-01-01T18:02:14.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-6ce2c9a6344b",
-      "title": "My Dubai Salary: 'I went from earning Dh750 to Dh75,000, but it took 30 years’",
-      "summary": "Gurmeet Singh was 21 years old and wandering the streets of Delhi with friends when a chance encounter with a recruitment agent changed the course of his life. His father – earning 3,000 rupees a month – borrowed 25,000 rupees from…",
-      "url": "https://www.thenationalnews.com/business/money/2027/01/01/my-dubai-salary-i-went-from-earning-dh750-to-dh75000-but-it-took-30-years/",
-      "source": "The National UAE",
-      "publishedAt": "2027-01-01T18:02:00.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/GWN7XUN3PFCG5P7EDTXRAPWGDU.jpg?auth=893613ee7a129d32b5bbd67b3d4eed0cd3cbdf0e88b97401acb743641f0d31f3&smart=true&width=6000&height=4000",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5cbec5f4763b",
-      "title": "Dubai aims to become a global centre for sports and talent development",
-      "summary": "",
-      "url": "https://www.thenationalnews.com/sport/2027/01/01/dubai-aims-to-become-a-global-centre-for-sports-and-talent-development/",
-      "source": "The National UAE",
-      "publishedAt": "2027-01-01T18:02:00.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/JJ5Y3BPMK5GPNAGFP5R664EG7A.jpg?auth=5c57ef0cd6bf5509d57e165e1fda815ba406ad669ea19ae3f6ed1721e098e502&smart=true&width=720&height=405",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-738164872cb7",
       "title": "New humanitarian pause in DR Congo already undermined by accusations",
       "summary": "The one-month humanitarian pause agreed upon between the Congolese government and the Front for the Refoundation of the Nation is already facing its first tensions.",
@@ -1813,40 +2342,21 @@
       "calmScore": 0
     },
     {
-      "id": "hab-4c48b749664f",
-      "title": "Pictures of the week: From fireworks at Burj Khalifa to the Revolving Library at Lulu Island",
-      "summary": "",
-      "url": "https://www.thenationalnews.com/news/2027/01/01/pictures-of-the-week-from-fireworks-at-burj-khalifa-to-the-revolving-library-at-lulu-island/",
-      "source": "The National UAE",
-      "publishedAt": "2027-01-01T18:01:00.000Z",
-      "category": "Habitudes",
-      "country": "AE",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://www.thenationalnews.com/resizer/v2/ZG7TR2MIQ5CBZDKLGGFWZHYFOY.jpg?auth=a7782a248f69429159c9f941d53cc4fe3a4b3d070eaaf60c527c89dce240ecdf&smart=true&width=5472&height=3648",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-76e4fb8786c0",
-      "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
-      "summary": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du…",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
-      "source": "France 24 FR",
-      "publishedAt": "2027-01-01T17:58:07.000Z",
-      "category": "Habitudes",
+      "id": "ang-a1fb0231edc5",
+      "title": "Comment gagner le bras de fer contre la finance ?",
+      "summary": "Peu à peu, le tsunami se forme à l'horizon : celui d'une crise financière qui pourrait faire regretter les précédentes. D'ordinaire, quand la vague déferle, l'État protège les fortunés. Mais, pour la première fois depuis longtemps, on ne…",
+      "url": "https://www.monde-diplomatique.fr/2027/01/LORDON/70357",
+      "source": "Le Monde diplomatique",
+      "publishedAt": "2027-01-01T17:57:46.000Z",
+      "category": "Angles morts",
       "country": "FR",
       "language": "fr",
       "region": "World",
       "topics": [
-        "world"
+        "geopolitics"
       ],
-      "imageUrl": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg",
       "calmMode": true,
-      "calmScore": 14
+      "calmScore": 0
     },
     {
       "id": "hab-619233d5d43e",
@@ -1863,24 +2373,6 @@
         "middle-east"
       ],
       "imageUrl": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1932903.jpeg.webp?VersionId=_qPFZJmlmJQiWZLmvR7Ws5s_B79LhWAl",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a74ecd982af6",
-      "title": "Danish PM promises welfare expansion, tougher immigration policies and new tech regulation",
-      "summary": "In her New Year’s address, Prime Minister Mette Frederiksen outlined the government’s priorities for 2027, including free dental care, lower business taxes, a new deportation centre in Rwanda and greater democratic control over artificial…",
-      "url": "https://cphpost.dk/2027-01-01/news/danish-pm-promises-welfare-expansion-tougher-immigration-policies-and-new-tech-regulation-2/",
-      "source": "Copenhagen Post",
-      "publishedAt": "2027-01-01T17:54:47.000Z",
-      "category": "Habitudes",
-      "country": "DK",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "nordics"
-      ],
-      "imageUrl": "https://cphpost.dk/wp-content/uploads/2027/01/DANISH_NEWS_IN_ENGLISH_1503422.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -1992,41 +2484,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-1f05c168cbf0",
-      "title": "Arthur Sales, joueur du Mamelodi Sundowns, est mort deux semaines après un choc violent à l'entraînement",
-      "summary": "Le club de football sud-africain du Mamelodi Sundowns se retrouve encore endeuillé. Il a annoncé, vendredi 1er janvier 2027, la mort d'Arthur Sales, qui était hospitalisé depuis deux semaines après un violent choc à la tête lors d'une…",
-      "url": "https://www.rfi.fr/fr/afrique-foot/20270101-arthur-sales-joueur-du-mamelodi-sundowns-est-mort-deux-semaines-apr%C3%A8s-un-choc-violent-%C3%A0-l-entra%C3%AEnement",
-      "source": "RFI Afrique",
-      "publishedAt": "2027-01-01T17:30:39.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/04a152f6-0608-11f2-bd5a-595a5dbdf734/w:1024/p:16x9/AP25168839995282.jpg",
-      "calmMode": true,
-      "calmScore": 24
-    },
-    {
-      "id": "nou-fed1b4c1e2b8",
-      "title": "China's BYD relies on foreign markets to notch 6th straight year of growth",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth",
-      "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T17:28:05.536Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "hab-f39f88c0786b",
       "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
       "summary": "A resident said fares from Metema to Kokit had risen sharply, adding that families were losing their homes, livelihoods and loved ones.",
@@ -2058,24 +2515,6 @@
       "topics": [
         "news"
       ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-1af8d8baea7d",
-      "title": "Israeli defense official: Decision on war with Iran rests entirely with Trump",
-      "summary": "The U.K. announced that it had evacuated its diplomatic staff from Iran due to the security situation, while Axios reported that Eisenkot and Trump spoke last night. Trump is reportedly expected to convene another meeting on the matter…",
-      "url": "https://www.haaretz.com/middle-east-news/iran/2027-01-01/ty-article/.premium/u-k-says-it-evacuated-diplomatic-staff-from-iran-over-security-situation/000001a2-d246-dc56-a5ef-d777c5540000",
-      "source": "Haaretz",
-      "publishedAt": "2027-01-01T17:23:03.000Z",
-      "category": "Habitudes",
-      "country": "IL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "middle-east"
-      ],
-      "imageUrl": "https://img.haarets.co.il/bs/000001a2-d24c-dc56-a5ef-d77d4fea0000/93/1c/f4e09d5c42fba8386d6a323feb0e/413866.jpg?width=108&height=81",
       "calmMode": true,
       "calmScore": 0
     },
@@ -2167,23 +2606,6 @@
       "calmScore": 14
     },
     {
-      "id": "nou-5f9c5236eb5b",
-      "title": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers",
-      "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T17:03:05.536Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-42bf5e85413f",
       "title": "Tens of thousands ring in 2027 at Mexico City’s Angel of Independence",
       "summary": "Salsa, drones and a midnight shower of lentils: Here's how the capital, and the rest of the country, welcomed the new year. The post Tens of thousands ring in 2027 at Mexico City’s Angel of Independence appeared first on Mexico News Daily",
@@ -2219,41 +2641,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-8b9991308d45",
-      "title": "Menteur",
-      "summary": "Le réalisateur des “Tuche” signe un remake bâclé d’une comédie québécoise inédite en France, où les personnages sont réduits à leur fonction.",
-      "url": "https://www.telerama.fr/cinema/menteur-d-olivier-baroux-la-verite-c-est-une-cata-0106_cri-7022875.php",
-      "source": "Télérama",
-      "publishedAt": "2027-01-01T17:01:06.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Culture, Fashion & Lifestyle",
-      "topics": [
-        "culture"
-      ],
-      "imageUrl": "https://focus.telerama.fr/2024/10/03/0/0/1200/800/968/546/60/0/0c21028_1727965869384-meteur.jpeg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-127c4fb914c3",
-      "title": "Latest news bulletin | January 1st, 2027 – Evening",
-      "summary": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening",
-      "source": "Euronews",
-      "publishedAt": "2027-01-01T17:00:26.000Z",
-      "category": "Habitudes",
-      "country": "EU",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-d97aa3a24ee9",
       "title": "Les femmes ont souvent plus froid que les hommes : une étude sur des souris pointe le rôle d'une hormone en particulier",
       "summary": "Avez-vous déjà remarqué que dans une même pièce, les femmes réclament souvent un pull quand les hommes transpirent ? Ce phénomène agace, fait rire, mais cache une vraie biologie. Une étude publiée en octobre 2026 dans le Journal of…",
@@ -2268,24 +2655,6 @@
         "science"
       ],
       "imageUrl": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/2/8/2/282f92f434_50265212_froid-homme-femme.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5f3f65d18180",
-      "title": "Russia, Ukraine accuse each other of ceasefire violations",
-      "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect,…",
-      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-      "source": "France 24 EN",
-      "publishedAt": "2027-01-01T16:50:24.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "world"
-      ],
-      "imageUrl": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -2308,23 +2677,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-4db08a3249ba",
-      "title": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
-      "summary": "",
-      "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year",
-      "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T16:38:05.536Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
       "id": "hab-abbdef2177b7",
       "title": "Sunny Dancer",
       "summary": "Une jeune fille atteinte de leucémie est envoyée par ses parents dans un camp d’été pour ados malades. Un film au plus près des émotions de ses personnages, porté par un excellent casting.",
@@ -2343,23 +2695,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-8050dce2344d",
-      "title": "Walmart faces critical year in India with new Flipkart leadership",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/retail/walmart-faces-critical-year-in-india-with-new-flipkart-leadership",
-      "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T16:13:05.536Z",
-      "category": "Nouveautés",
-      "country": "JP",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "asia-economy"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "hab-d155e0b8409d",
       "title": "Des fontaines de lave plus hautes que la tour Eiffel : deux ans et 59 épisodes d'éruptions à Hawaï en vidéo",
       "summary": "Depuis le 23 décembre 2024, le Kilauea, l'un des volcans les plus actifs de la planète, offre un spectacle exceptionnel sur l'île d'Hawaï. En deux ans, 59 épisodes éruptifs se sont succédé dans sa caldeira sommitale, avec des fontaines de…",
@@ -2374,40 +2709,6 @@
         "science"
       ],
       "imageUrl": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/6/c/d/6cde7390d6_50257291_photo-4-kilauea-20251206-usgs.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-f8f662da3e24",
-      "title": "Congo-Kinshasa: Kinshasa, FRN Agree to Humanitarian Pause",
-      "summary": "[New Times] The government of DR Congo and the Front for the Refoundation of the Nation (FRN) have agreed to a one-month humanitarian pause in hostilities, effective Thursday, December 31.",
-      "url": "https://allafrica.com/stories/202701010199.html",
-      "source": "AllAfrica",
-      "publishedAt": "2027-01-01T15:52:07.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "ang-9a309bfa93b7",
-      "title": "Burundi: Fact-Checking Ndayishimiye's Remarks On DR Congo and Frn",
-      "summary": "[New Times] Burundian President Evariste Ndayishimiye's recent denial that his country is fighting the Front for the Refoundation of the Nation (FRN) in eastern DR Congo contradicts the record of Burundi's military involvement in the…",
-      "url": "https://allafrica.com/stories/202701010198.html",
-      "source": "AllAfrica",
-      "publishedAt": "2027-01-01T15:51:31.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
@@ -2446,184 +2747,6 @@
       "calmScore": 0
     },
     {
-      "id": "hab-469d1e9f01ab",
-      "title": "EU ban on Russian LNG imports comes into effect",
-      "summary": "The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully wean itself off Russian energy imports following Moscow's invasion of Ukraine.",
-      "url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
-      "source": "The Local Sweden",
-      "publishedAt": "2027-01-01T15:23:11.000Z",
-      "category": "Habitudes",
-      "country": "SE",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "nordics"
-      ],
-      "imageUrl": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2027/01/AFP__20230627__33L86TB__v1__MidRes__FranceEnvironmentIndustryEconomyEnergyGasShippin.jpg@webp",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-4a0b38e55112",
-      "title": "Fragile truce between Ukraine and Russia appears to hold",
-      "summary": "The truce ends late on New Year’s Day and Ukraine has accused Russia of violations",
-      "url": "https://www.rapporteur.com/news/fragile-truce-between-ukraine-and-russia-appears-to-hold/",
-      "source": "Euractiv",
-      "publishedAt": "2027-01-01T15:11:20.000Z",
-      "category": "Habitudes",
-      "country": "EU",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "policy"
-      ],
-      "imageUrl": "https://www.rapporteur.com/content/uploads/2027/01/GettyImages-2311752025.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-a0ef3bc35ce8",
-      "title": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
-      "summary": "La maladie d’Alzheimer, c’est plus de 35,6 millions de personnes touchées dans le monde, près de 10 millions de nouveaux cas diagnostiqués chaque année et un nouveau malade toutes les 3 secondes. Des chercheurs suédois utilisent l’IA pour…",
-      "url": "https://www.futura-sciences.com/sante/actualites/cerveau-tous-ages-70-ans-ils-passent-irm-cerebrale-intelligence-artificielle-met-lumiere-differences-liees-leur-etat-sante-120170/",
-      "source": "Futura Sciences",
-      "publishedAt": "2027-01-01T15:08:39.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Science, Nature & Climate",
-      "topics": [
-        "science"
-      ],
-      "imageUrl": "https://cdn8.futura-sciences.com/buildsv6/images/wide1920/b/2/f/b2f5386b2b_50265369_irm-cerveau-ia.jpg",
-      "calmMode": true,
-      "calmScore": 14
-    },
-    {
-      "id": "hab-6f0cc0fb311d",
-      "title": "Five facts to understand what’s coming in 2027 with El Niño in Latin America",
-      "summary": "This has been the most intense climate phenomenon on record. And, in the coming year, it could generate losses equivalent to 2% of the region’s GDP, while increasing the risk of dengue being transmitted. It could also put national…",
-      "url": "https://english.elpais.com/climate/2027-01-01/five-facts-to-understand-whats-coming-in-2027-with-el-nino-in-latin-america.html",
-      "source": "El País English",
-      "publishedAt": "2027-01-01T15:06:45.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/DUHDOKWJD5IJVD7YLBQPG7Z6DM.jpg?auth=1ca666a9ab1e954cddc62291d0cb0a01014d8f257f700b184107a6491604ae04",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-d7eccf2ea262",
-      "title": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
-      "summary": "Après des mois d’incertitude, le Tribunal arbitral du sport a décidé en novembre d’annuler la décision de la Confédération africaine de football et de rendre le titre aux Lions de la Teranga, victorieux sur le terrain en janvier dernier.…",
-      "url": "https://www.rfi.fr/fr/sports/20270101-r%C3%A9trospective-2026-can-2025-joj-une-ann%C3%A9e-exceptionnelle-pour-le-sport-s%C3%A9n%C3%A9galais",
-      "source": "RFI Afrique",
-      "publishedAt": "2027-01-01T15:00:15.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/a3f9a9ca-e849-11f1-bc6f-1991d4929b54/w:1024/p:16x9/FOOTBALL-SENEGAL-CAN2025-DAKAR.jpg",
-      "calmMode": false,
-      "calmScore": 28,
-      "calmTitle": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais"
-    },
-    {
-      "id": "hab-607fb8f1c6c4",
-      "title": "How Disappearing Beavers May Have Spread a Human Language",
-      "summary": "Following the beaver... ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "url": "https://www.sciencealert.com/how-disappearing-beavers-may-have-spread-a-human-language",
-      "source": "ScienceAlert",
-      "publishedAt": "2027-01-01T15:00:00.000Z",
-      "category": "Habitudes",
-      "country": "AU",
-      "language": "en",
-      "region": "Science, Nature & Climate",
-      "topics": [
-        "science"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-97d434c5604b",
-      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-      "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-      "source": "NPR News",
-      "publishedAt": "2027-01-01T14:44:40.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-3eee23c9a6a8",
-      "title": "Les 10 séries et nouveautés manga que l’on attend le plus en 2027",
-      "summary": "Shōnen, shōjo ou seinen, 2027 s'annonce riche en nouveautés pour les amateurs de manga. Entre nouvelles séries, grands classiques réédités et éditions Deluxe, voici les dix mangas que l'on attend le plus en France cette année.",
-      "url": "https://www.numerama.com/pop-culture/2409901-les-10-series-et-nouveautes-manga-que-lon-attend-le-plus-en-2027.html",
-      "source": "Numerama",
-      "publishedAt": "2027-01-01T14:16:00.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Tech, Science & Sobriety",
-      "topics": [
-        "tech"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-5a857f2e6db6",
-      "title": "Rügen, the German island where myth and history meet",
-      "summary": "Germany’s largest island rises from the Baltic Sea with the beauty and allure of a Greek island. But its appeal goes beyond its dramatic cliffs and grand seaside resorts: it also bears the mark of one of the darkest chapters in European…",
-      "url": "https://english.elpais.com/travel/2027-01-01/rugen-the-german-island-where-myth-and-history-meet.html",
-      "source": "El País English",
-      "publishedAt": "2027-01-01T14:05:01.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/U77ZDFG74NEKJMR4VPXFBA6T3E.jpg?auth=ed225bd62807f6ad126309219655c7066fa6cf7ca66b640b7b82124cb0163569",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-82e2d9601427",
-      "title": "Ten stories of hope in a world in crisis",
-      "summary": "As 2026 draws to a close, here is a look at the good news from the year: acts of resistance in the face of daily horrors, safe havens where people can live more freely, examples of courageous women and initiatives that defy the odds amid…",
-      "url": "https://english.elpais.com/international/2027-01-01/ten-stories-of-hope-in-a-world-in-crisis.html",
-      "source": "El País English",
-      "publishedAt": "2027-01-01T14:04:58.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/W267OODDPZBFRLZIVBJKQVPTQ4.gif?auth=408d2fa31d04090ebd080b38c84e2c8e2c7f502ecdfce57f18bd0f47f43b26e1",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-4eb38f4500c7",
       "title": "El Viejo: The Veracruz tradition that sends the old year up in flames",
       "summary": "Andrea Fischer takes us inside El Viejo, the unique labor protest-turned New Year's tradition that sets Veracruz aflame through costumes, effigies, song, dance and communal spirit. The post El Viejo: The Veracruz tradition that sends the…",
@@ -2641,21 +2764,22 @@
       "calmScore": 0
     },
     {
-      "id": "hab-19d6ec03cddd",
-      "title": "Sotto vows he won’t be a burden to Marcos | The wRap",
-      "summary": "Today’s headlines: Tito Sotto, HIV in the Philippines, Donald Trump",
-      "url": "https://www.rappler.com/video/daily-wrap/january-1-2027/",
-      "source": "Rappler",
-      "publishedAt": "2027-01-01T14:00:00.000Z",
-      "category": "Habitudes",
+      "id": "nou-fae623827ded",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two…",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "publishedAt": "2027-01-01T14:00:02.000Z",
+      "category": "Nouveautés",
       "country": "INTL",
       "language": "en",
-      "region": "Asia-Pacific & Latin America",
+      "region": "Tech, Science & Sobriety",
       "topics": [
-        "asia"
+        "engineering"
       ],
+      "imageUrl": "https://spectrum.ieee.org/media-library/colorful-upward-arrows-behind-bold-r-d-letters-on-a-black-chart-background.png?id=68976372&width=980",
       "calmMode": true,
-      "calmScore": 0
+      "calmScore": 14
     },
     {
       "id": "nou-da0c85fde0ad",
@@ -2728,24 +2852,6 @@
       "calmScore": 14
     },
     {
-      "id": "hab-2b5216f534c7",
-      "title": "Maduro was set to remove Delcy Rodríguez two days after the attack that ousted him",
-      "summary": "The now-interim president had been considering resigning. The US raid on Caracas on January 3 derailed the autocrat’s plans",
-      "url": "https://english.elpais.com/international/2027-01-01/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-attack-that-ousted-him.html",
-      "source": "El País English",
-      "publishedAt": "2027-01-01T13:13:52.000Z",
-      "category": "Habitudes",
-      "country": "ES",
-      "language": "en",
-      "region": "Europe",
-      "topics": [
-        "europe"
-      ],
-      "imageUrl": "https://images.english.elpais.com/resizer/v2/Y7FABIHFGJFVRHNNGDYOCTXI7A.jpg?auth=d120a6b3f9c35c30c77bdddd20689cb3417feb33a788406a7457ddbe0d210c3c",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "nou-3a5092cd76a4",
       "title": "Cocktail of the week: Tavern’s pickleback martini – recipe | The good mixer",
       "summary": "Inspired by the pickleback shot, this chilli-infused pick-me-up has a welcome savoury, spicy edge Pickles are having a real moment, which shows no sign of going anywhere soon. Leaning into that trend, we’ve come up with this savoury take…",
@@ -2796,24 +2902,6 @@
         "beauty"
       ],
       "imageUrl": "https://media.allure.com/photos/67b8a2429772d0e9029d2979/master/pass/AdobeStock_1077605161.jpeg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-2bee3f473122",
-      "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
-      "summary": "À Zanzibar, en Tanzanie, un nouveau pont de 2,2 km construit par des entreprises chinoises est inauguré lundi 4 janvier. Il permet aux habitants de l’île d’Uzi de rejoindre l’île principale, quelle que soit la marée. Du Mozambique au…",
-      "url": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
-      "source": "RFI Afrique",
-      "publishedAt": "2027-01-01T12:48:32.000Z",
-      "category": "Habitudes",
-      "country": "FR",
-      "language": "fr",
-      "region": "Middle East & Africa",
-      "topics": [
-        "africa"
-      ],
-      "imageUrl": "https://s.rfi.fr/media/display/d155f1b0-05ce-11f2-a5dd-c96e65c7c051/w:1024/p:16x9/AFP-20211024-XxjpbeE007531-20211024-PEPFN0A001-v1-MidRes-XinhuaHeadlines50Years.jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -2898,23 +2986,6 @@
       "region": "North America",
       "topics": [
         "politics"
-      ],
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "hab-57115ea4dd73",
-      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-      "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-      "source": "NPR News",
-      "publishedAt": "2027-01-01T12:23:19.000Z",
-      "category": "Habitudes",
-      "country": "US",
-      "language": "en",
-      "region": "North America",
-      "topics": [
-        "news"
       ],
       "calmMode": true,
       "calmScore": 0
@@ -3435,24 +3506,6 @@
       "calmScore": 0
     },
     {
-      "id": "nou-ca7673da575f",
-      "title": "Tour the world’s new cities, from Indonesia to Qatar – and even Mars",
-      "summary": "Architects have been dreaming up new cities for centuries; here are a few of the most exciting urban projects currently in the making across the world",
-      "url": "https://www.wallpaper.com/architecture/new-cities-of-the-world",
-      "source": "Wallpaper*",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "category": "Nouveautés",
-      "country": "GB",
-      "language": "en",
-      "region": "Culture, Fashion & Lifestyle",
-      "topics": [
-        "design-lifestyle"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/j6AbnUDpCkAWsfU4Nj5wdf-1920-80.jpg",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
       "id": "ang-b1c37508b3eb",
       "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
       "summary": "This interview with Narendra Raj Prasai, a prominent Nepali writer, biographer, literary critic, and cultural organiser, explores why preserving Nepal’s literary heritage and promoting its international recognition are important.",
@@ -3575,24 +3628,6 @@
         "ecology"
       ],
       "imageUrl": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20251225__xxjpbee000448_20251225_pepfn0a001__v1__highres__chinaguangdongaitoyin-9e218.jpg?1798737027",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-46ae7aefc4c0",
-      "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
-      "summary": "Authorities say a “confrontation” led an officer to shoot and kill 26-year-old Katie Timmerman. But their story doesn’t add up. The post A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why. appeared first on The…",
-      "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
-      "source": "The Intercept",
-      "publishedAt": "2026-12-31T17:02:08.000Z",
-      "category": "Angles morts",
-      "country": "US",
-      "language": "en",
-      "region": "World",
-      "topics": [
-        "investigations"
-      ],
-      "imageUrl": "https://theintercept.com/wp-content/uploads/2026/12/timmerman-e1798670347411.jpg?fit=1510%2C755",
       "calmMode": true,
       "calmScore": 0
     },
@@ -4752,37 +4787,20 @@
       "calmScore": 0
     },
     {
-      "id": "nou-e63529f6d575",
-      "title": "Top Tech 2027",
-      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI…",
-      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
-      "source": "IEEE Spectrum",
-      "publishedAt": "2026-12-30T13:51:35.000Z",
+      "id": "nou-90dc96e19a85",
+      "title": "8 Best Sunscreens for Melasma to Support a More Even Complexion",
+      "summary": "Swipe these on to keep UV damage—and melasma flare-ups—at bay.",
+      "url": "https://www.allure.com/story/sunscreens-for-melasma",
+      "source": "Allure",
+      "publishedAt": "2026-12-30T13:30:00.000Z",
       "category": "Nouveautés",
-      "country": "INTL",
+      "country": "US",
       "language": "en",
-      "region": "Tech, Science & Sobriety",
+      "region": "Culture, Fashion & Lifestyle",
       "topics": [
-        "engineering"
+        "beauty"
       ],
-      "imageUrl": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "ang-6c0f2aa7de20",
-      "title": "Cuba and the year ahead",
-      "summary": "To view this content, you must be a member of Colombia Reports's Patreon at $1 or more - Click \"Read more\" to unlock this content at the source The post Cuba and the year ahead appeared first on Colombia News .",
-      "url": "https://colombiareports.com/cuba-and-the-year-ahead/",
-      "source": "Colombia Reports",
-      "publishedAt": "2026-12-30T13:39:44.000Z",
-      "category": "Angles morts",
-      "country": "INTL",
-      "language": "en",
-      "region": "Asia-Pacific & Latin America",
-      "topics": [
-        "latin-america"
-      ],
+      "imageUrl": "https://media.allure.com/photos/6b25aed711fa072a7700fca7/master/pass/IMG_5022%20(1).jpg",
       "calmMode": true,
       "calmScore": 0
     },
@@ -4819,23 +4837,6 @@
         "science"
       ],
       "imageUrl": "https://lejournal.cnrs.fr/sites/default/files/styles/social/public/assets/images/adobestock_273428553_vp.jpg?itok=0Fs3penF",
-      "calmMode": true,
-      "calmScore": 0
-    },
-    {
-      "id": "nou-ca32b879a60b",
-      "title": "Une cure de détox pour être au top après les fêtes, vraiment ?",
-      "summary": "Entre Noël, le jour de l’an et les repas à répétition, les fêtes de fin d’année sont une période intense pour notre organisme. Celui-ci carbure à plein régime et produit, nous dit-on, une multitude de « toxines ». Pas de panique… les…",
-      "url": "https://presse.inserm.fr/canal-detox/cures-detox-apres-les-fetes/",
-      "source": "Inserm",
-      "publishedAt": "2026-12-29T08:26:34.000Z",
-      "category": "Nouveautés",
-      "country": "FR",
-      "language": "fr",
-      "region": "Food, Health & Wellness",
-      "topics": [
-        "medical-research"
-      ],
       "calmMode": true,
       "calmScore": 0
     },
